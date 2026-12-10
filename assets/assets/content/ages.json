@@ -1,0 +1,5 @@
+{
+  "3": { "cards": 3, "maxLevel": 1, "similarAfter": 99, "hintAfter": 1, "idle": 9000,  "memPairs": 3, "rounds": 10 },
+  "5": { "cards": 4, "maxLevel": 2, "similarAfter": 3,  "hintAfter": 2, "idle": 14000, "memPairs": 4, "rounds": 10 },
+  "7": { "cards": 6, "maxLevel": 3, "similarAfter": 1,  "hintAfter": 3, "idle": 0,     "memPairs": 6, "rounds": 10 }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dog",
+    "icon": "dog-face",
+    "group": "pets",
+    "level": 1,
+    "words": { "nl": { "word": "hond", "article": "de" }, "en": { "word": "dog" } }
+  },
+  {
+    "id": "cat",
+    "icon": "cat-face",
+    "group": "pets",
+    "level": 1,
+    "words": { "nl": { "word": "kat", "article": "de" }, "en": { "word": "cat" } }
+  },
+  {
+    "id": "cow",
+    "icon": "cow-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "koe", "article": "de" }, "en": { "word": "cow" } }
+  },
+  {
+    "id": "horse",
+    "icon": "horse-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "paard", "article": "het" }, "en": { "word": "horse" } }
+  },
+  {
+    "id": "hedgehog",
+    "icon": "hedgehog",
+    "group": "wild",
+    "level": 2,
+    "words": { "nl": { "word": "egel", "article": "de" }, "en": { "word": "hedgehog" } }
+  },
+  {
+    "id": "pig",
+    "icon": "pig-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "varken", "article": "het" }, "en": { "word": "pig" } }
+  },
+  {
+    "id": "sheep",
+    "icon": "sheep-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "schaap", "article": "het" }, "en": { "word": "sheep" } }
+  },
+  {
+    "id": "goat",
+    "icon": "goat-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "geit", "article": "de" }, "en": { "word": "goat" } }
+  },
+  {
+    "id": "chick",
+    "icon": "chick-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "kuiken", "article": "het" }, "en": { "word": "chick" } }
+  },
+  {
+    "id": "duck",
+    "icon": "duck-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "eend", "article": "de" }, "en": { "word": "duck" } }
+  }
+]
