@@ -9,19 +9,8 @@
     <circle cx="196" cy="160" r="19" fill="#FBEFBE"></circle>
     <path d="M0 232V196C20 150 50 150 66 182C80 132 120 128 136 178C150 160 170 164 180 196V232Z" fill="#D3ECFC"></path>
     <path d="M240 232V206C252 170 284 162 296 192C310 144 350 138 364 186C372 174 390 176 390 182V232Z" fill="#D3ECFC"></path>
+    <path d="M150 232V210C170 184 230 184 262 212V232Z" fill="#D3ECFC"></path>
     <path d="M0 232V214C14 196 40 196 54 216L62 232Z" fill="#BEE3FB"></path>
     <path d="M296 232C306 210 334 202 348 222C358 212 380 210 390 220V232Z" fill="#BEE3FB"></path>
     <rect x="0" y="230" width="390" height="614" fill="url(#sea6)"></rect>
-    <g opacity="0.7" fill="#FFFFFF">
-      <ellipse cx="90" cy="232" rx="130" ry="11"></ellipse>
-      <ellipse cx="310" cy="234" rx="120" ry="9"></ellipse>
-    </g>
-    <g opacity="0.8" fill="#FFFFFF">
-      <rect x="180" y="300" width="22" height="3" rx="1.5"></rect>
-      <rect x="30" y="500" width="26" height="3" rx="1.5"></rect>
-      <rect x="320" y="560" width="24" height="3" rx="1.5"></rect>
-      <rect x="170" y="700" width="20" height="3" rx="1.5"></rect>
-      <rect x="70" y="822" width="26" height="3" rx="1.5"></rect>
-    </g>
-    <path d="M300 302C296 330 220 304 200 340C186 370 204 420 196 470C190 560 200 680 196 820" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="0 14" fill="none" opacity="0.9"></path>
     </svg>
