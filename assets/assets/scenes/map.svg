@@ -5,8 +5,6 @@
         <stop offset="1" stop-color="#9AD3FB"></stop>
       </linearGradient>
     </defs>
-    <circle cx="196" cy="160" r="30" fill="#FEF8E5"></circle>
-    <circle cx="196" cy="160" r="19" fill="#FBEFBE"></circle>
     <path d="M0 232V196C20 150 50 150 66 182C80 132 120 128 136 178C150 160 170 164 180 196V232Z" fill="#D3ECFC"></path>
     <path d="M240 232V206C252 170 284 162 296 192C310 144 350 138 364 186C372 174 390 176 390 182V232Z" fill="#D3ECFC"></path>
     <path d="M150 232V210C170 184 230 184 262 212V232Z" fill="#D3ECFC"></path>
