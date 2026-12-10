@@ -1,19 +1,95 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
-    <defs>
-      <linearGradient id="sea3" x1="0" y1="470" x2="0" y2="844" gradientUnits="userSpaceOnUse">
-        <stop stop-color="#E8F5FD"/>
-        <stop offset="1" stop-color="#9AD3FB"/>
-      </linearGradient>
-    </defs>
-    <path d="M0 472V430C20 380 50 380 66 416C80 360 120 356 136 412C150 390 170 394 180 430V472Z" fill="#D3ECFC"/>
-    <path d="M240 472V442C252 402 284 394 296 426C310 372 350 366 364 420C372 406 390 408 390 416V472Z" fill="#D3ECFC"/>
-    <rect x="0" y="470" width="390" height="374" fill="url(#sea3)"/>
-    <g opacity="0.7" fill="#FFFFFF">
-      <ellipse cx="90" cy="472" rx="130" ry="12"/>
-      <ellipse cx="310" cy="474" rx="120" ry="10"/>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BEE2F7"/>
+      <stop offset="1" stop-color="#EAF6FC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="195" cy="420" r="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFBEA" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FFFBEA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="470" x2="0" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9E8A6"/>
+      <stop offset="1" stop-color="#A8D88C"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="700" x2="0" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9D98E"/>
+      <stop offset="1" stop-color="#93CC7C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="390" height="844" fill="url(#sky)"/>
+  <rect width="390" height="844" fill="url(#glow)"/>
+
+  <!-- clouds -->
+  <g fill="#FFFFFF">
+    <path d="M222 158C222 144 234 134 248 136C254 120 280 116 292 132C306 124 324 134 322 150C334 152 338 170 324 172H230C220 172 216 162 222 158Z" opacity=".95"/>
+    <path d="M-20 278C-20 262 -4 252 12 256C20 238 50 236 60 254C74 248 90 258 88 272C100 274 102 292 88 294H-10C-22 294 -26 284 -20 278Z" opacity=".9"/>
+    <path d="M300 300C300 288 312 280 324 284C332 270 356 268 366 282C378 278 392 286 390 300C398 302 400 316 390 318H306C296 318 292 308 300 300Z" opacity=".85"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#FFFFFF">
+    <path d="M82 166C83 174 85 176 93 177C85 178 83 180 82 188C81 180 79 178 71 177C79 176 81 174 82 166Z"/>
+    <path d="M300 268C301 274 302 275 308 276C302 277 301 278 300 284C299 278 298 277 292 276C298 275 299 274 300 268Z"/>
+    <circle cx="58" cy="206" r="2.5" opacity=".9"/>
+    <circle cx="335" cy="226" r="2.5" opacity=".9"/>
+    <circle cx="120" cy="296" r="2" opacity=".8"/>
+    <circle cx="255" cy="310" r="2" opacity=".8"/>
+  </g>
+
+  <!-- far mountains -->
+  <path d="M-10 420C20 380 46 352 74 352C100 352 116 380 138 392C160 360 186 340 210 344C236 348 252 380 276 384C300 356 322 338 348 340C372 342 392 372 400 392V470H-10Z" fill="#D2D3F1"/>
+  <path d="M-10 432C26 408 56 396 86 404C112 410 126 424 150 426C176 410 208 404 236 412C262 420 280 432 304 430C330 416 360 410 400 420V470H-10Z" fill="#BFE0EA"/>
+
+  <!-- bushes on the far hill -->
+  <g fill="#A6D58F">
+    <circle cx="18" cy="452" r="26"/><circle cx="48" cy="446" r="20"/><circle cx="72" cy="456" r="16"/>
+    <circle cx="372" cy="450" r="26"/><circle cx="342" cy="446" r="19"/><circle cx="318" cy="456" r="15"/>
+  </g>
+  <g fill="#93CB7C">
+    <circle cx="30" cy="464" r="18"/><circle cx="360" cy="464" r="18"/>
+  </g>
+
+  <!-- hills -->
+  <path d="M-10 470C60 446 130 440 200 446C270 452 330 446 400 458V844H-10Z" fill="#D7EFB9"/>
+  <path d="M-10 520C70 486 140 478 196 480C256 482 330 492 400 512V844H-10Z" fill="url(#hill)"/>
+  <!-- soft light patch where Pompie stands -->
+  <ellipse cx="195" cy="508" rx="130" ry="26" fill="#E3F4C6" opacity=".8"/>
+  <path d="M-10 720C80 694 160 690 230 698C300 706 350 716 400 712V844H-10Z" fill="url(#front)"/>
+
+  <!-- grass tufts -->
+  <g stroke="#8CC774" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M150 518Q152 508 156 504M158 520Q158 510 160 502M166 520Q168 512 174 508"/>
+    <path d="M232 522Q234 512 238 508M240 524Q240 514 242 506M248 524Q250 516 256 512"/>
+    <path d="M24 570Q26 560 30 556M32 572Q32 562 34 554"/>
+    <path d="M350 586Q352 576 356 572M358 588Q358 578 360 570"/>
+  </g>
+  <g stroke="#7FBF68" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7">
+    <path d="M44 800Q48 776 58 764M58 804Q60 780 66 768M70 806Q74 788 84 778"/>
+    <path d="M320 800Q324 776 334 764M334 804Q336 780 342 768M346 806Q350 788 360 778"/>
+  </g>
+
+  <!-- flowers -->
+  <g>
+    <path d="M52 572Q54 556 50 542" stroke="#7FBF68" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M72 578Q72 560 76 548" stroke="#7FBF68" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M324 574Q324 558 320 546" stroke="#7FBF68" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M342 578Q344 562 348 550" stroke="#7FBF68" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <g fill="#FFF8E6">
+      <circle cx="44" cy="540" r="5"/><circle cx="56" cy="540" r="5"/><circle cx="50" cy="533" r="5"/><circle cx="50" cy="547" r="5"/>
+      <circle cx="70" cy="548" r="4"/><circle cx="82" cy="548" r="4"/><circle cx="76" cy="542" r="4"/><circle cx="76" cy="554" r="4"/>
+      <circle cx="314" cy="544" r="5"/><circle cx="326" cy="544" r="5"/><circle cx="320" cy="537" r="5"/><circle cx="320" cy="551" r="5"/>
+      <circle cx="342" cy="550" r="4"/><circle cx="354" cy="550" r="4"/><circle cx="348" cy="544" r="4"/><circle cx="348" cy="556" r="4"/>
     </g>
-    <ellipse cx="195" cy="582" rx="140" ry="22" fill="#F5C554" opacity="0.22"/>
-    <path d="M60 576C80 546 132 532 195 532C258 532 310 546 330 576Z" fill="#FCE9BD"/>
-    <ellipse cx="195" cy="580" rx="146" ry="8" fill="#FFFFFF" opacity="0.6"/>
-    <ellipse cx="195" cy="568" rx="78" ry="10" fill="#1C3E57" opacity="0.08"/>
-  </svg>
+    <g fill="#F7C948">
+      <circle cx="50" cy="540" r="3.4"/><circle cx="76" cy="548" r="2.8"/><circle cx="320" cy="544" r="3.4"/><circle cx="348" cy="550" r="2.8"/>
+    </g>
+    <g fill="#F7B3C2" opacity=".9">
+      <circle cx="104" cy="472" r="3"/><circle cx="286" cy="476" r="3"/>
+    </g>
+    <g fill="#FFF8E6" opacity=".9">
+      <circle cx="122" cy="462" r="3"/><circle cx="268" cy="464" r="3"/>
+    </g>
+  </g>
+</svg>
