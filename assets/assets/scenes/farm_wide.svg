@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-585 0 1560 844" width="1560" height="844">
+<defs><clipPath id="tileClip"><rect x="0" y="0" width="390" height="844"/></clipPath></defs>
+<g transform="translate(-780,0)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
+  
+</g></g></g>
+<g transform="translate(0,0) scale(-1,1)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
+  
+</g></g></g>
+<g transform="translate(780,0) scale(-1,1)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
+  
+</g></g></g>
+<g transform="translate(780,0)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
+  
+</g></g></g>
+<g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
+  
+</g></g>
+</svg>

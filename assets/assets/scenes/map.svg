@@ -11,4 +11,5 @@
     <path d="M0 232V214C14 196 40 196 54 216L62 232Z" fill="#BEE3FB"></path>
     <path d="M296 232C306 210 334 202 348 222C358 212 380 210 390 220V232Z" fill="#BEE3FB"></path>
     <rect x="0" y="230" width="390" height="614" fill="url(#sea6)"></rect>
+    <g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M40 318q7 -6 14 0t14 0"/><path d="M334 262q7 -6 14 0t14 0"/><path d="M206 356q7 -6 14 0t14 0"/><path d="M268 470q7 -6 14 0t14 0"/><path d="M120 402q7 -6 14 0t14 0"/><path d="M322 396q7 -6 14 0t14 0"/><path d="M214 584q7 -6 14 0t14 0"/><path d="M60 660q7 -6 14 0t14 0"/><path d="M150 520q7 -6 14 0t14 0"/><path d="M330 740q7 -6 14 0t14 0"/><path d="M210 790q7 -6 14 0t14 0"/><path d="M96 806q7 -6 14 0t14 0"/><path d="M300 648q7 -6 14 0t14 0"/><path d="M36 540q7 -6 14 0t14 0"/></g>
     </svg>
