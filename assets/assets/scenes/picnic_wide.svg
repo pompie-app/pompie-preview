@@ -1,27 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-585 0 1560 844" width="1560" height="844">
 <defs><clipPath id="tileClip"><rect x="0" y="0" width="390" height="844"/></clipPath></defs>
 <g transform="translate(-780,0)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
-<rect width="390" height="844" fill="#E8F5FD" />
 <path d="M0 600C60 560 140 556 200 580C260 604 330 590 390 560V844H0Z" fill="#DDF0CC" />
 <path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
 </g></g></g>
 <g transform="translate(0,0) scale(-1,1)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
-<rect width="390" height="844" fill="#E8F5FD" />
 <path d="M0 600C60 560 140 556 200 580C260 604 330 590 390 560V844H0Z" fill="#DDF0CC" />
 <path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
 </g></g></g>
 <g transform="translate(780,0) scale(-1,1)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
-<rect width="390" height="844" fill="#E8F5FD" />
 <path d="M0 600C60 560 140 556 200 580C260 604 330 590 390 560V844H0Z" fill="#DDF0CC" />
 <path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
 </g></g></g>
 <g transform="translate(780,0)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
-<rect width="390" height="844" fill="#E8F5FD" />
 <path d="M0 600C60 560 140 556 200 580C260 604 330 590 390 560V844H0Z" fill="#DDF0CC" />
 <path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
 </g></g></g>
 <g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
-<rect width="390" height="844" fill="#E8F5FD" />
 <path d="M0 600C60 560 140 556 200 580C260 604 330 590 390 560V844H0Z" fill="#DDF0CC" />
 <path d="M0 660C80 630 180 628 260 648C320 664 360 660 390 650V844H0Z" fill="#CDE8B4" />
 <path id="blanket" d="M34 784C124 775 266 775 356 784C368 786 376 791 381 801L396 844H-6L9 801C14 791 22 786 34 784Z" fill="#F0867B" />
