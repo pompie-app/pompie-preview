@@ -4,57 +4,6 @@
 <linearGradient id="sea" x1="0" y1="232" x2="0" y2="844" gradientUnits="userSpaceOnUse"><stop stop-color="#E8F5FD"/><stop offset="1" stop-color="#98D1FA"/></linearGradient>
 </defs>
 <rect width="1560" height="236" fill="url(#sky)"/>
-<g transform="translate(683.5 62) scale(0.9)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(206.5 176) scale(1.1)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(420.5 192) scale(0.7)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(1035 174) scale(1.0)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(1238 188) scale(1.2)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(-25 172) scale(1.0)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(1443.5 180) scale(0.9)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<g transform="translate(789 198) scale(0.6)" fill="#FFFFFF" opacity=".9">
-<rect x="0" y="0" width="170" height="36" rx="18"/>
-<circle cx="46" cy="4" r="26"/>
-<circle cx="92" cy="-6" r="34"/>
-<circle cx="132" cy="6" r="22"/>
-</g>
-<path d="M710 104q7 -8 14 0q7 -8 14 0" fill="none" stroke="#9CC4E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M742 124q5.6 -6.4 11.2 0q5.6 -6.4 11.2 0" fill="none" stroke="#9CC4E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M870 92q4.9 -5.6 9.8 0q4.9 -5.6 9.8 0" fill="none" stroke="#9CC4E6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-82.5 232a80 61.2 0 0 1 160 0Z" fill="#D3ECFC"/>
 <path d="M15.2 232a60 27.2 0 0 1 120.1 0Z" fill="#D3ECFC"/>
 <path d="M111.3 232a102.3 42.7 0 0 1 204.6 0Z" fill="#D3ECFC"/>
