@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
 <defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="232" gradientUnits="userSpaceOnUse"><stop stop-color="#E3F3FD"/><stop offset="1" stop-color="#F1F9FE"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="232" gradientUnits="userSpaceOnUse"><stop stop-color="#BEE2F7"/><stop offset="1" stop-color="#EAF6FC"/></linearGradient>
 <linearGradient id="sea" x1="0" y1="232" x2="0" y2="844" gradientUnits="userSpaceOnUse"><stop stop-color="#E8F5FD"/><stop offset="1" stop-color="#98D1FA"/></linearGradient>
 </defs>
 <rect width="390" height="236" fill="url(#sky)"/>
