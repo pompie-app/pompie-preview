@@ -387,7 +387,7 @@ break
 default:s=null}s=A.U(s,t.N)
 return s},
 bko(){var s=A.dN().b,r=s==null?null:s.canvasKitVariant
-s=A.bnS(A.bde(B.VR,r==null?"auto":r))
+s=A.bnS(A.bde(B.VS,r==null?"auto":r))
 return new A.a7(s,new A.aRk(),A.Z(s).i("a7<1,h>"))},
 bmY(a,b){return b+a},
 aat(){var s=0,r=A.H(t.m),q,p,o,n
@@ -8496,13 +8496,13 @@ b_a(a){var s,r,q,p,o,n,m,l,k="avAudioSessionCategory",j=null,i="avAudioSessionCa
 if(a.h(0,k)==null)s=j
 else{s=B.Zm.h(0,A.bz(a.h(0,k)))
 s.toString}r=a.h(0,i)==null?j:new A.QL(A.c1(a.h(0,i)))
-q=a.h(0,h)==null?j:B.Vd[A.c1(a.h(0,h))]
-p=a.h(0,g)==null?j:B.UV[A.c1(a.h(0,g))]
+q=a.h(0,h)==null?j:B.Vc[A.c1(a.h(0,h))]
+p=a.h(0,g)==null?j:B.UU[A.c1(a.h(0,g))]
 o=a.h(0,f)==null?j:new A.QM(A.c1(a.h(0,f)))
 if(a.h(0,e)==null)n=j
 else{n=t.G.a(a.h(0,e)).iT(0,t.N,t.z)
 m=A.eB(n.h(0,"contentType"))
-m=m!=null&&m<5?B.WM[m]:B.rp
+m=m!=null&&m<5?B.WN[m]:B.rp
 l=A.c1(n.h(0,"flags"))
 n=B.Zg.h(0,A.eB(n.h(0,"usage")))
 if(n==null)n=B.rv
@@ -15094,7 +15094,7 @@ r.toString
 A.h0(r)
 q=a.h(0,"swipeEdge")
 q.toString
-return new A.qT(s,r,B.VE[A.c1(q)])},
+return new A.qT(s,r,B.VF[A.c1(q)])},
 Jh:function Jh(a,b){this.a=a
 this.b=b},
 qT:function qT(a,b,c){this.a=a
@@ -23828,8 +23828,8 @@ break
 case 5:s=l.a
 s===$&&A.b()
 s=A.bS(A.G8(s+240),40)
-r=A.bS(A.afO(l,B.vQ,B.Xf),24)
-q=A.bS(A.afO(l,B.vQ,B.Xg),32)
+r=A.bS(A.afO(l,B.vQ,B.Xg),24)
+q=A.bS(A.afO(l,B.vQ,B.Xh),32)
 p=A.bS(l.a+15,8)
 o=A.bS(l.a+15,12)
 l.d===$&&A.b()
@@ -29237,7 +29237,7 @@ this.c=c},
 aiT:function aiT(a){this.a=a},
 aiG:function aiG(a){this.a=a},
 b7_(a){var s,r,q=A.a([],t.Yy)
-for(s=0;s<20;++s){r=B.Xu[s]
+for(s=0;s<20;++s){r=B.Xv[s]
 if(r.d===a)q.push(r)}return q},
 ec:function ec(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q){var _=this
 _.a=a
@@ -29414,10 +29414,10 @@ case 10:s=r.acS(j,n)
 break
 default:s=null}return new A.U0(a,s)},
 aT5:function aT5(a){this.a=a},
-aYo(a,b){return a===b||B.b.cM(B.Xm,new A.aT3(a,b))},
+aYo(a,b){return a===b||B.b.cM(B.Xn,new A.aT3(a,b))},
 th(a,b){var s,r,q=b==="nl",p=q?a.e:a.f,o=p.toLowerCase()
 if(o.length===0)return null
-s=q?B.Xk:B.Vy
+s=q?B.Xl:B.Vz
 if(B.b.cM(s,B.d.gad5(o)))return null
 r=o[0]
 q=q?B.db:B.dc
@@ -29519,7 +29519,7 @@ else{m=!1===(n?q:f)
 r=m}else r=!1
 if(r){r="walking"
 break A}r=g}return r},
-aal(a,b){return a!==b&&B.b.cM(B.Xr,new A.aSt(a,b))},
+aal(a,b){return a!==b&&B.b.cM(B.Xs,new A.aSt(a,b))},
 b6Z(a,b,c){var s,r,q,p,o,n=A.a([],t.s)
 for(s=a.length,r=c!=null,q=0;q<a.length;a.length===s||(0,A.p)(a),++q){p=a[q]
 if(n.length>=b)break
@@ -30008,7 +30008,7 @@ q=a.h(0,"weak")
 p=a.h(0,"stage")
 o=s.$1(a.h(0,"first"))
 n=A.eT(p)
-if(n&&p>=0&&p<5)m=B.Xp[p]
+if(n&&p>=0&&p<5)m=B.Xq[p]
 else if(o>=2)m=B.dw
 else{l=o===1?B.eO:B.h1
 m=l}l=s.$1(a.h(0,"shown"))
@@ -30868,12 +30868,12 @@ A:{if(B.ft===a){s=B.a51
 break A}if(B.Bl===a){s=B.FI
 break A}if(B.Bm===a){s=B.Fw
 break A}if(B.kE===a||B.p0===a||B.p1===a||B.p2===a){s=B.aal
-break A}if(B.fv===a||B.p_===a||B.kz===a||B.kA===a){s=B.aai
+break A}if(B.fv===a||B.p_===a||B.kz===a||B.kA===a){s=B.aaj
 break A}if(B.fu===a){s=B.a4Z
 break A}if(B.kB===a){s=B.a5U
 break A}if(B.kC===a){s=B.a5Y
 break A}if(B.kD===a){s=B.a6_
-break A}if(B.oZ===a||B.i5===a){s=B.a9u
+break A}if(B.oZ===a||B.i5===a){s=B.a9v
 break A}s=null}return s},
 b6H(a){var s
 switch(a.a){case 0:s=B.ZY
@@ -31184,10 +31184,10 @@ case 2:s=A.cm(b,1800,0)
 s.toString
 r=t.f
 q=A.bD(s,A.a([B.ac,B.a71,B.a6p,B.an],r),B.o)
-return new A.ft([0,A.bD(s,A.a([B.aU,B.a42,B.a7S,B.FE,B.b6],r),B.o),A.bD(s,A.a([B.aU,B.aa8,B.aa0,B.FE,B.b6],r),B.o),0,q])
+return new A.ft([0,A.bD(s,A.a([B.aU,B.a42,B.a7T,B.FE,B.b6],r),B.o),A.bD(s,A.a([B.aU,B.aa9,B.aa1,B.FE,B.b6],r),B.o),0,q])
 case 3:s=A.cm(b,2400,0)
 s.toString
-return new A.ft([A.bD(s,A.a([B.ac,B.a8o,B.an],t.f),B.o),1,1,0,0])
+return new A.ft([A.bD(s,A.a([B.ac,B.a8p,B.an],t.f),B.o),1,1,0,0])
 case 4:s=A.cm(b,1600,0)
 s.toString
 r=t.f
@@ -31195,41 +31195,41 @@ return new A.ft([A.bD(s,A.a([B.ac,B.Fx,B.an],r),B.o),1,1,A.bD(s,A.a([B.ac,B.pq,B
 case 5:s=A.cm(b,1600,0)
 s.toString
 r=t.f
-q=A.bD(s,A.a([B.ac,B.a9S,B.a8O,B.FF,B.a9R,B.a9U,B.a64,B.an],r),B.o)
-return new A.ft([0,A.bD(s,A.a([B.aU,B.a7m,B.a8w,B.aac,B.FB,B.b6],r),B.o),A.bD(s,A.a([B.aU,B.a8p,B.a7H,B.a9D,B.FB,B.b6],r),B.o),0,q])
+q=A.bD(s,A.a([B.ac,B.a9T,B.a8Q,B.FF,B.a9S,B.a9V,B.a64,B.an],r),B.o)
+return new A.ft([0,A.bD(s,A.a([B.aU,B.a7o,B.a8x,B.aad,B.FB,B.b6],r),B.o),A.bD(s,A.a([B.aU,B.a8q,B.a7I,B.a9E,B.FB,B.b6],r),B.o),0,q])
 case 6:s=A.cm(b,2400,0)
 s.toString
 return A.bkb(s)
 case 7:s=A.cm(b,4000,0)
 s.toString
 r=t.f
-q=A.bD(s,A.a([B.aU,B.aa9,B.b6],r),B.o)
-p=A.bD(s,A.a([B.aU,B.a8M,B.b6],r),B.o)
+q=A.bD(s,A.a([B.aU,B.aaa,B.b6],r),B.o)
+p=A.bD(s,A.a([B.aU,B.a8O,B.b6],r),B.o)
 return new A.ft([A.bD(s,A.a([B.ac,B.Fz,B.an],r),B.o),q,p,0,0])
 case 8:s=A.cm(b,4800,0)
 s.toString
 r=t.f
-return new A.ft([0,A.bD(s,A.a([B.aU,B.a77,B.b6],r),B.o),A.bD(s,A.a([B.aU,B.a8u,B.b6],r),B.o),0,0])
+return new A.ft([0,A.bD(s,A.a([B.aU,B.a77,B.b6],r),B.o),A.bD(s,A.a([B.aU,B.a8v,B.b6],r),B.o),0,0])
 case 9:s=A.cm(b,3600,0)
 s.toString
 r=t.f
-q=A.bD(s,A.a([B.aU,B.a9M,B.b6],r),B.o)
+q=A.bD(s,A.a([B.aU,B.a9N,B.b6],r),B.o)
 return new A.ft([A.bD(s,A.a([B.ac,B.Fy,B.an],r),B.o),1,q,0,0])
 case 10:s=A.cm(b,2800,0)
 s.toString
 r=t.f
-return new A.ft([A.bD(s,A.a([B.a7t,B.Fz,B.a7K],r),B.o),1,1,A.bD(s,A.a([B.a47,B.Fy,B.a5b],r),B.o),0])
+return new A.ft([A.bD(s,A.a([B.a7v,B.Fz,B.a7L],r),B.o),1,1,A.bD(s,A.a([B.a47,B.Fy,B.a5b],r),B.o),0])
 case 11:s=A.cm(b,2600,0)
 s.toString
 r=t.f
-q=A.bD(s,A.a([B.ac,B.a8j,B.an],r),B.o)
-return new A.ft([0,A.bD(s,A.a([B.aU,B.pr,B.b6],r),B.o),A.bD(s,A.a([B.a7z,B.a9f,B.a63],r),B.o),0,q])
+q=A.bD(s,A.a([B.ac,B.a8k,B.an],r),B.o)
+return new A.ft([0,A.bD(s,A.a([B.aU,B.pr,B.b6],r),B.o),A.bD(s,A.a([B.a7B,B.a9g,B.a63],r),B.o),0,q])
 case 12:s=A.cm(b,1400,0)
 s.toString
 o=B.e.am(s*1.6,0,1)
 n=s<0.625?Math.sin(o*6*3.141592653589793):0
 r=0.012*n
-return new A.ft([1.5*n,1+r,1-r,0,A.bD(s,A.a([B.ac,B.a91,B.a90,B.an],t.f),B.o)])
+return new A.ft([1.5*n,1+r,1-r,0,A.bD(s,A.a([B.ac,B.a93,B.a92,B.an],t.f),B.o)])
 case 14:s=A.cm(b,800,0)
 s.toString
 r=A.cm(b,3200,0)
@@ -31237,14 +31237,14 @@ r.toString
 m=r<0.5?-1:1
 l=(B.e.h8(b/800)&1)===0?1:-1
 q=t.f
-p=A.bD(s,A.a([B.Fm,B.a8G,B.a8T,B.a7P,B.a5a],q),B.o)
-k=A.bD(s,A.a([B.a7g,B.aaf,B.a81,B.pp,B.a6o],q),B.o)
-j=A.bD(s,A.a([B.a7Y,B.a6j,B.aad,B.pp,B.a7Q],q),B.o)
-return new A.ft([m*6*A.bD(B.e.bb(r,0.5)*2,A.a([B.ac,B.a9k,B.a99,B.an],q),B.o),k,j,l*4*Math.sin(s*3.141592653589793),p])
+p=A.bD(s,A.a([B.Fm,B.a8I,B.a8V,B.a7Q,B.a5a],q),B.o)
+k=A.bD(s,A.a([B.a7h,B.aag,B.a82,B.pp,B.a6o],q),B.o)
+j=A.bD(s,A.a([B.a7Z,B.a6j,B.aae,B.pp,B.a7R],q),B.o)
+return new A.ft([m*6*A.bD(B.e.bb(r,0.5)*2,A.a([B.ac,B.a9l,B.a9a,B.an],q),B.o),k,j,l*4*Math.sin(s*3.141592653589793),p])
 case 15:i=b/1200*2*3.141592653589793
 s=A.cm(b,4800,0)
 s.toString
-h=A.bD(s,A.a([B.ac,B.aaa,B.FH,B.an],t.f),B.o)
+h=A.bD(s,A.a([B.ac,B.aab,B.FH,B.an],t.f),B.o)
 s=Math.sin(2*i)
 r=0.03*h
 q=Math.cos(i)
@@ -31262,7 +31262,7 @@ break A}if(a<0.35){s=5*Math.sin((a-0.3)/0.05*3.141592653589793)
 break A}if(a<0.53){s=q.$3(0.35,0.53,44)
 break A}if(a<0.6){s=6*Math.sin((a-0.53)/0.07*3.141592653589793)
 break A}s=0
-break A}r=A.bD(a,A.a([B.aU,B.a6K,B.a9z,B.a8L,B.a7y,B.a8U,B.a48,B.Fv,B.a97,B.a7W,B.a9T,B.a8a,B.a9m,B.a7r,B.a9Z,B.b6],t.f),B.ax)
+break A}r=A.bD(a,A.a([B.aU,B.a6K,B.a9A,B.a8N,B.a7A,B.a8W,B.a48,B.Fv,B.a98,B.a7X,B.a9U,B.a8b,B.a9n,B.a7t,B.aa_,B.b6],t.f),B.ax)
 return new A.ft([0,2-r,r,0,s])},
 bk7(a,b){var s
 switch(a.a){case 0:s=A.cm(b,3200,0)
@@ -31271,15 +31271,15 @@ s=new A.f(A.bD(s,A.a([B.Fn,B.Fx,B.a5c],t.f),B.o),1)
 break
 case 1:s=A.cm(b,1800,0)
 s.toString
-s=new A.f(0,A.bD(s,A.a([B.aU,B.a8l,B.a9G,B.a7Z,B.FH,B.b6],t.f),B.o))
+s=new A.f(0,A.bD(s,A.a([B.aU,B.a8m,B.a9H,B.a8_,B.FH,B.b6],t.f),B.o))
 break
 case 3:s=A.cm(b,2400,0)
 s.toString
-s=new A.f(0,A.bD(s,A.a([B.aU,B.a9O,B.a6R,B.a8D,B.aa2,B.a7u,B.Fv,B.a8s,B.a93,B.aa_,B.a7h,B.pp,B.b6],t.f),B.o))
+s=new A.f(0,A.bD(s,A.a([B.aU,B.a9P,B.a6R,B.a8F,B.aa3,B.a7w,B.Fv,B.a8t,B.a95,B.aa0,B.a7i,B.pp,B.b6],t.f),B.o))
 break
 case 2:s=A.cm(b,1000,0)
 s.toString
-s=new A.f(A.bD(s,A.a([B.ac,B.a9B,B.a6T,B.an],t.f),B.o),1)
+s=new A.f(A.bD(s,A.a([B.ac,B.a9C,B.a6T,B.an],t.f),B.o),1)
 break
 default:s=null}return s},
 b5_(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=new A.aR5(a,new A.aR4(b)),d=a===B.qY
@@ -31300,7 +31300,7 @@ if(d||a===B.qV){e=A.cm(b,3200,0)
 e.toString
 if(d)l=e
 else l=B.e.bb(e+0.5,1)
-k=A.bD(l,A.a([B.ac,B.a74,B.a7O,B.a5R,B.Fq,B.an],t.f),B.ax)
+k=A.bD(l,A.a([B.ac,B.a74,B.a7P,B.a5R,B.Fq,B.an],t.f),B.ax)
 j=k+(k>60?8*Math.sin(b/800*2*3.141592653589793):0)
 m=k/120*34
 return d?new A.f(j,m):new A.f(-j,-m)}d=a===B.qW
@@ -31370,10 +31370,10 @@ continue}}n=l[r]
 o=B.Zu.h(0,n)
 if(o!=null)k.push(new A.f(o,B.Gm.m(0,o)?120:90))
 else{m=A.c3("[a-z]",!0,!1)
-if(m.b.test(n))k.push(B.a8C)
-else if(n===",")k.push(B.a8z)
-else if(B.d.m(".!?",n))k.push(B.a8A)
-else k.push(B.a8B)}r=q}k.push(B.a8y)
+if(m.b.test(n))k.push(B.a8E)
+else if(n===",")k.push(B.a8B)
+else if(B.d.m(".!?",n))k.push(B.a8C)
+else k.push(B.a8D)}r=q}k.push(B.a8A)
 return k},
 aY8(a0,a1,a2){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=A.aS0(a0),a=new A.ix([0,0,0,0,0,0,0])
 for(s=b>0,r=0;r<4;++r){q=B.UG[r]
@@ -31441,16 +31441,16 @@ e=k[m]+1}h.$2(B.b.fZ(s,e),q-f)}else h.$2(s,q-r)
 i.push(new A.f(B.bZ,Math.max(0,a3-q)))
 return i},
 bkz(a,b){var s,r,q,p,o=new A.aRx(a)
-for(s=b+30,r=0,q=0;q<4;++q){p=B.V3[q]
+for(s=b+30,r=0,q=0;q<4;++q){p=B.V2[q]
 r+=o.$1(s+p.a)*p.b}return r/6},
 bk5(a0,a1,a2,a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a
 if(B.kS===a0){s=A.cm(a1,3600,0)
 s.toString
 r=t.f
-q=A.bD(s,A.a([B.aU,B.a8Q,B.a7p,B.a7A,B.FF,B.Fr,B.a7C,B.b6],r),B.o)
-p=A.bD(s,A.a([B.a7s,B.a9o,B.a9y,B.a44,B.a8W,B.a5n,B.aam,B.a7J],r),B.o)
-o=A.bD(s,A.a([B.ac,B.a9P,B.a6h,B.a7N,B.a8r,B.a6V,B.a43,B.a9g,B.an],r),B.o)
-n=A.bD(s,A.a([B.ac,B.a8d,B.a9p,B.Fq,B.an],r),B.o)
+q=A.bD(s,A.a([B.aU,B.a8S,B.a7r,B.a7C,B.FF,B.Fr,B.a7E,B.b6],r),B.o)
+p=A.bD(s,A.a([B.a7u,B.a9p,B.a9z,B.a44,B.a8Y,B.a5n,B.aam,B.a7K],r),B.o)
+o=A.bD(s,A.a([B.ac,B.a9Q,B.a6h,B.a7O,B.a8s,B.a6V,B.a43,B.a9h,B.an],r),B.o)
+n=A.bD(s,A.a([B.ac,B.a8e,B.a9q,B.Fq,B.an],r),B.o)
 r=26*n
 return a2.a44(a2.r*(1-0.15*n),a2.f+10*n,a2.a-3*B.e.am(o,0,2),q,q,a2.c-4*o,p,p,a2.w+r,a2.x-r,a2.d*(1-0.04*o),a2.e*(1+0.05*o))}if(B.kT===a0){s=A.cm(a1,2800,0)
 s.toString
@@ -31464,9 +31464,9 @@ l=10*m
 return a2.aDB(a2.r*(1+0.12*m),a2.cy*r,a2.db*r,a2.c-12*m,0.4+s,0.35+0.35*m,a2.w+l,a2.x-l,a2.d*(1-0.03*m),a2.e*(1+0.04*m))}if(B.kU===a0){s=A.cm(a1,3400,0)
 s.toString
 r=t.f
-k=A.bD(s,A.a([B.ac,B.a6i,B.a7U,B.a7i,B.a8t,B.a8H,B.an],r),B.o)
-j=A.bD(s,A.a([B.ac,B.a65,B.a88,B.Fu,B.an],r),B.o)
-q=A.bD(s,A.a([B.aU,B.a9Q,B.a62,B.a9j,B.a9q,B.b6],r),B.o)
+k=A.bD(s,A.a([B.ac,B.a6i,B.a7V,B.a7j,B.a8u,B.a8J,B.an],r),B.o)
+j=A.bD(s,A.a([B.ac,B.a65,B.a89,B.Fu,B.an],r),B.o)
+q=A.bD(s,A.a([B.aU,B.a9R,B.a62,B.a9k,B.a9r,B.b6],r),B.o)
 if(s>0.76&&s<0.9){s=(s-0.76)/0.14
 i=Math.sin(s*3*3.141592653589793)*(1-s)}else i=0
 s=95*j
@@ -31510,7 +31510,7 @@ s=b+c
 if(a<s)return 0
 if(a<s+d)return B.ax.Y((a-b-c)/d)
 return 1},
-aWB(a){return new A.WF(B.a9x,a,A.q(t.K,t.v6),B.a3K,A.q(t.N,t.i),B.vX)},
+aWB(a){return new A.WF(B.a9y,a,A.q(t.K,t.v6),B.a3K,A.q(t.N,t.i),B.vX)},
 b5Q(a){return a*a*(3-2*a)},
 ar6:function ar6(){var _=this
 _.a=1
@@ -34198,7 +34198,7 @@ ajR(a){var s=a/100
 return(s<=0.0031308?s*12.92:1.055*Math.pow(s,0.4166666666666667)-0.055)*255},
 aVV(a){var s=Math.pow(Math.abs(a),0.42)
 return A.uR(a)*400*s/(s+27.13)},
-aVW(a){var s=A.aWl(a,B.Xd),r=A.aVV(s[0]),q=A.aVV(s[1]),p=A.aVV(s[2])
+aVW(a){var s=A.aWl(a,B.Xe),r=A.aVV(s[0]),q=A.aVV(s[1]),p=A.aVV(s[2])
 return Math.atan2((r+q-2*p)/9,(11*r+-12*q+p)/11)},
 bdS(a,b){var s,r,q,p,o,n=B.f.bb(b,4)<=1?0:100,m=(b&1)===0?0:100
 if(b<4){s=(a-n*0.7152-m*0.0722)/0.2126
@@ -34449,7 +34449,7 @@ B.b.F(r,m)
 r.push(B.oo)
 for(q=r.length,p=!0,o=1;o<q;++o)if(r[o]===r[o-1])p=!1
 if(p)return r}n=A.a([B.cj],n)
-B.b.F(n,A.es(B.V_,1,null,t.VT))
+B.b.F(n,A.es(B.UZ,1,null,t.VT))
 return n},
 bon(){return A.x8(B.oh)},
 bov(a){var s,r=a.h(0,"schema")
@@ -36286,7 +36286,7 @@ l.push(new A.fq(n[0],n[1],n[2],n[3],B.oA[m]))}return l},
 dL(a){var s,r,q=this.a
 q===$&&A.b()
 s=q.a.getGlyphPositionAtCoordinate(a.a,a.b)
-r=B.VH[J.an(s.affinity.value)]
+r=B.VI[J.an(s.affinity.value)]
 return new A.aj(J.an(s.pos),r)},
 RO(a){var s=this.a
 s===$&&A.b()
@@ -37071,7 +37071,7 @@ awV(a,b,c){var s,r,q,p,o,n,m,l=this.anG(c.c)
 for(s=l.length,r=A.Z(a).i("aG<1>"),q=r.i("J.E"),p=0;p<s;++p){o=A.U(new A.aG(a,new A.ahI(l[p],b),r),q)
 if(o.length!==0)return B.b.gN(this.WB(o,b))}n=this.WB(a,b)
 if(n.length===1)return B.b.gN(n)
-for(p=0;p<7;++p){m=A.bdo(n,new A.ahJ(B.UY[p]))
+for(p=0;p<7;++p){m=A.bdo(n,new A.ahJ(B.UX[p]))
 if(m!=null)return m}return B.b.gN(n)},
 anG(a){var s,r,q
 if(B.kx.aj(a)){s=B.kx.h(0,a)
@@ -42222,7 +42222,7 @@ ant(){var s=this,r=s.r
 if(r==null){r=s.r=new A.QV(s.c)
 r.d=new A.ahk(s)}return r},
 QD(a){var s,r=this
-if(B.b.m(B.Xv,a.type)){s=r.ant()
+if(B.b.m(B.Xw,a.type)){s=r.ant()
 s.toString
 s.saEl(r.c.$0().I5(5e5))
 if(r.f!==B.ve){r.f=B.ve
@@ -53293,7 +53293,7 @@ q=A.hb(B.a1w,B.j,q==null?1:q)
 q.toString
 p=o.Y(p.gp())
 if(p==null)p=1
-return A.wq(A.b2i(null,B.n,new A.z0(p,B.Vw,new A.dC(B.Ki,this.e)),r,1,B.afD),q)}}
+return A.wq(A.b2i(null,B.n,new A.z0(p,B.Vx,new A.dC(B.Ki,this.e)),r,1,B.afD),q)}}
 A.Pj.prototype={
 l(){var s=this,r=s.b8$
 if(r!=null)r.L(s.geX())
@@ -63474,9 +63474,9 @@ for(q=q.pM(k),m=q.length,i=0;i<q.length;q.length===m||(0,A.p)(q),++i){h=q[i]
 j.push(new A.y(h.a,h.b,h.c,h.d))}A:{if(a0){q=B.a5S
 break A}q=l
 g=q
-if(q){q=B.aa7
+if(q){q=B.aa8
 break A}q=!1===g
-if(q){q=B.a8X
+if(q){q=B.a8Z
 break A}q=a}f=q.a
 e=a
 d=q.b
@@ -70203,7 +70203,7 @@ eq(a){return this.c.$1(a)}}
 A.ab2.prototype={
 a6v(a,b,c){return a.wY(b,c)},
 aI9(a,b,c){if(a.wZ(b,c))return new A.f(!0,a.wY(b,c))
-return B.a9b}}
+return B.a9c}}
 A.tp.prototype={
 ag(){return new A.KB(A.am(t.od),new A.D())}}
 A.ab3.prototype={
@@ -74734,13 +74734,13 @@ A.Bg.prototype={}
 A.a1s.prototype={}
 A.af7.prototype={
 a5n(a,b){var s,r,q={},p=a.gms().gt0().e1(0),o=q.a=q.b=null
-switch(b){case B.dr:o=B.aa4
+switch(b){case B.dr:o=B.aa5
 break
-case B.dt:o=B.aa5
+case B.dt:o=B.aa6
 break
-case B.du:o=B.a9a
+case B.du:o=B.a9b
 break
-case B.ds:o=B.a9c
+case B.ds:o=B.a9d
 break}s=o.a
 q.b=s
 r=o.b
@@ -81183,13 +81183,13 @@ return!1}return!0},
 y_(){this.fr.y_()
 this.Mc()},
 Mc(){var s,r,q,p,o,n,m=this,l=m.w
-switch(l.a.c.a){case 0:s=B.a9L
+switch(l.a.c.a){case 0:s=B.a9M
 break
-case 2:s=B.a9h
+case 2:s=B.a9i
 break
-case 3:s=B.a98
+case 3:s=B.a99
 break
-case 1:s=B.a92
+case 1:s=B.a94
 break
 default:s=null}r=s.a
 q=null
@@ -88746,7 +88746,7 @@ o=a.e
 if(o!=null){s=q.a.xr
 r=s.e.b!==B.B?s.gp():p
 r.toString
-s.B(0,r.aDh(B.X5[o.a]))}o=a.f
+s.B(0,r.aDh(B.X6[o.a]))}o=a.f
 if(o!=null){s=q.a.xr
 r=s.e.b!==B.B?s.gp():p
 r.toString
@@ -88769,7 +88769,7 @@ k=J.c4(s,j).d}else{s=s.e.b!==B.B?s.gp():l
 s.toString
 J.c4(s,j).d=k}}s=m.a
 r=s.aw
-r=(r&&a.a!==B.eE?s.aw=!1:r)?B.kX:B.UW[a.a.a]
+r=(r&&a.a!==B.eE?s.aw=!1:r)?B.kX:B.UV[a.a.a]
 q=a.f
 if(q==null)q=l
 else{p=q.a
@@ -89620,7 +89620,7 @@ break
 case 1:return A.F(q,r)}})
 return A.G($async$ma,r)}}
 A.aom.prototype={
-$1(a){var s,r,q,p=null,o="duration",n="icyMetadata",m=B.X1[A.c1(a.h(0,"processingState"))],l=A.aeM(A.c1(a.h(0,"updateTime")),0),k=A.bY(0,A.c1(a.h(0,"updatePosition")),0,0),j=A.bY(0,A.c1(a.h(0,"bufferedPosition")),0,0),i=a.h(0,o)==null||A.c1(a.h(0,o))<0?p:A.bY(0,A.c1(a.h(0,o)),0,0)
+$1(a){var s,r,q,p=null,o="duration",n="icyMetadata",m=B.X2[A.c1(a.h(0,"processingState"))],l=A.aeM(A.c1(a.h(0,"updateTime")),0),k=A.bY(0,A.c1(a.h(0,"updatePosition")),0,0),j=A.bY(0,A.c1(a.h(0,"bufferedPosition")),0,0),i=a.h(0,o)==null||A.c1(a.h(0,o))<0?p:A.bY(0,A.c1(a.h(0,o)),0,0)
 if(a.h(0,n)==null)s=p
 else{s=t.G
 r=s.a(a.h(0,n))
@@ -89638,7 +89638,7 @@ r=A.x4(a.h(0,"volume"))
 q=A.x4(a.h(0,"speed"))
 p=A.x4(a.h(0,"pitch"))
 o=a.h(0,n)!=null?B.vT[A.c1(a.h(0,n))]:null
-return new A.mI(s,r,q,p,o,a.h(0,m)!=null?B.Vc[A.c1(a.h(0,m))]:null)},
+return new A.mI(s,r,q,p,o,a.h(0,m)!=null?B.Vb[A.c1(a.h(0,m))]:null)},
 $S:536}
 A.al5.prototype={
 ro(a){return this.aHV(a)},
@@ -92271,7 +92271,7 @@ A.aM3.prototype={
 $2(a,b){return this.a.C$.cp(a,this.b)},
 $S:21}
 A.a0u.prototype={
-gHs(){return B.UX},
+gHs(){return B.UW},
 N8(a){var s
 switch(a.a){case 0:s=this.d.b
 break
@@ -96113,7 +96113,7 @@ r.toString
 a.$1(r)}},
 akH(a,b,c){var s,r,q,p,o,n,m,l,k,j,i=null,h=this.c6$,g=h.h(0,B.cF)
 A:{if(g instanceof A.L){g=new A.f(c.$2(g,a),b.$2(g,a))
-break A}if(g==null){g=B.a8m
+break A}if(g==null){g=B.a8n
 break A}g=i}s=g.a
 r=i
 q=g.b
@@ -96590,7 +96590,7 @@ A.aMi.prototype={
 $0(){return A.a([],t.q1)},
 $S:594}
 A.a1h.prototype={
-gHs(){return B.Vb},
+gHs(){return B.Va},
 N8(a){var s,r=this
 switch(a.a){case 0:s=r.d.ax
 break
@@ -97101,7 +97101,7 @@ return s.b}}
 A.lT.prototype={
 H(){return"_ListTileSlot."+this.b}}
 A.a39.prototype={
-gHs(){return B.VT},
+gHs(){return B.VU},
 N8(a){var s,r=this
 switch(a.a){case 0:s=r.d
 break
@@ -97449,7 +97449,7 @@ r.f=s.d},
 $S:0}
 A.Vy.prototype={
 J(a){var s=this.c.S(0,new A.i(0,40.95))
-return A.b2i(A.la(null,B.Pf,!0),B.N,new A.z0(1,B.WQ,new A.dC(B.Kg,B.G)),s,1.25,B.afE)}}
+return A.b2i(A.la(null,B.Pf,!0),B.N,new A.z0(1,B.WR,new A.dC(B.Kg,B.G)),s,1.25,B.afE)}}
 A.PS.prototype={
 l(){var s=this,r=s.b8$
 if(r!=null)r.L(s.geX())
@@ -97893,7 +97893,7 @@ $R:3,
 $S:246}
 A.Wc.prototype={
 aiY(a){var s=t.Tr
-s=A.U(new A.a7(B.VY,new A.apu(a),s),s.i("ak.E"))
+s=A.U(new A.a7(B.VZ,new A.apu(a),s),s.i("ak.E"))
 return s},
 j(a,b){if(b==null)return!1
 if(this===b)return!0
@@ -101298,7 +101298,7 @@ gds(){return new A.aO(new A.aOx(this),t.mN)},
 gCZ(){return 14},
 gEW(){return 14},
 gFP(){return 14},
-gGe(){return B.Xq},
+gGe(){return B.Xr},
 gvC(){return 31},
 gvE(){return 51},
 gGr(){return B.GQ},
@@ -103755,7 +103755,7 @@ s=q.c
 s.toString
 r=A.b8(s,B.h8,t.w).w.a.geT()<600
 if(r!==q.y){q.y=r
-A.ayf(r?B.US:B.Wm)}},
+A.ayf(r?B.UR:B.Wm)}},
 awo(){var s=this.gbi(),r=s.aM($.h3(),t.R)
 if(r.r==null)return
 s.aM($.bE().ghc(),t.n9).c1(new A.aH9(r))},
@@ -103995,7 +103995,7 @@ wp(){var s=0,r=A.H(t.H),q=1,p=[],o=this,n,m,l,k,j,i,h,g,f
 var $async$wp=A.I(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:k=t.DG,j=o.c,i=0
 case 2:if(!(i<5)){s=4
-break}n=B.Vz[i]
+break}n=B.VA[i]
 m=A.b_9()
 q=6
 h=n.b
@@ -104353,7 +104353,7 @@ k=l.a
 if(!o.B(0,k))d.push(m+k+'"')
 j=l.d
 if(j<1||j>3)d.push(n+k+": level "+j+" not in 1\u20133")
-for(l=l.e,k=n+k,j=k+': missing "',i=0;i<2;++i){h=B.X2[i]
+for(l=l.e,k=n+k,j=k+': missing "',i=0;i<2;++i){h=B.X3[i]
 g=l.h(0,h)
 if(g==null||B.d.dF(g.a).length===0)d.push(j+h+'" word')}f=l.h(0,"nl")
 if(f!=null){l=f.b
@@ -104540,7 +104540,7 @@ b0="Oops, "+("the "+a5.f)+" "+b0+" "+a7.e+"."
 a5=b0}a2.push(new A.jL(a6+"_"+a7.b,new A.c5(a6,B.R,a8),1,b2,a9,a5))}A:{if(g<=3){f=B.Mi
 break A}if(4===g){f=B.mF
 break A}f=B.tg
-break A}a3=p?"Zoek de kleur":"Find the colour"
+break A}a3=p?"Zoek de kleur":"Find the color"
 e=e[2]
 s.push(new A.hC(!1,!0,new A.eV(a3,p?e.c:e.e,""),c,a0,b,a1+"_"+d.b,a2,f,B.eV,b2,b2,b2,b2))}return s},
 aFg(b5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=this,b2=null,b3='No words for thing "',b4=B.ZG.h(0,b1.f)
@@ -104872,7 +104872,7 @@ while(d2.t()){c1=d2.d
 c9[c1==null?c7.a(c1):c1]=!0}c1=b7?b8+1:b9
 d3=Math.max(b9,c1)
 d4=B.ZL.h(0,h)
-if(d4==null)d4=B.a8Y
+if(d4==null)d4=B.a9_
 c1=e4.a_S(j)
 c6=n?0.2:0.25
 c7=d4.b
@@ -104980,7 +104980,7 @@ else e7=r
 e7=new A.eV(e5,A.k(c5),e6+" "+e7)
 e5=e7}f4.push(new A.y7(c0,h,new A.c5(e9,B.R,k),c5,d5,c9,i,j,g,f,e,d,d1,c9,l,d2,d4,e0,e1,d6,c4,e4,e5))}return f4},
 VL(a,b,c){var s,r,q,p,o,n,m,l,k,j,i,h,g
-if(a<=5)return b?B.VQ:B.Wi
+if(a<=5)return b?B.VR:B.Wi
 s=B.e.js(a/4)
 r=B.f.ol(a,s)
 q=B.f.bb(a,s)
@@ -105858,9 +105858,9 @@ s.toString
 if(A.b8(s,B.aX,t.w).w.ax){r.U(new A.aG6(r))
 return}if(r.a.c){s=r.gwC()
 s.e=B.cg
-r.e=A.b42(s,B.X7)}else{s=r.gwC()
+r.e=A.b42(s,B.X8)}else{s=r.gwC()
 s.e=B.nD
-r.e=A.b42(s,B.VL)}r.gwC().fA(0)},
+r.e=A.b42(s,B.VM)}r.gwC().fA(0)},
 l(){this.gwC().l()
 this.agZ()},
 J(a){return A.et(this.gwC(),new A.aG5(this),this.a.d)}}
@@ -105921,7 +105921,7 @@ ag(){return new A.LI(B.eD)}}
 A.LI.prototype={
 YW(){var s=$.b40
 $.b40=s+1
-return this.w=B.Vt[B.f.bb(s,1)]},
+return this.w=B.Vu[B.f.bb(s,1)]},
 a_w(){var s,r,q;++this.x
 s=this.gbi()
 r=s.aM($.bE(),t.E)
@@ -107040,9 +107040,9 @@ gSL(){return"On: words appear with the pictures. Children aged 3-5 do not read y
 ga9V(){return"Vibration"},
 ga9W(){return"A soft tick when your child touches a card, an island or a thing to drag, and a slightly stronger one for a right answer. Never for a wrong answer."},
 ga8p(){return"Privacy statement"},
-ga8q(){return B.Xe},
+ga8q(){return B.Xf},
 gQX(){return"Terms of use"},
-ga9o(){return B.Vr},
+ga9o(){return B.Vs},
 ga9a(){return"Reset progress"},
 ga9d(){return"Tap again to reset"},
 ga6a(){return"Welcome to Pompie"},
@@ -107052,10 +107052,10 @@ ga8u(){return"All on this device"},
 ga69(){return"Get started"},
 gSG(){return"How old is your child?"},
 Dc(a){return""+a+" years"},
-ga3H(){return"My child is colour blind"},
-ga3I(){return"Pompie then never shows hard-to-tell colours, like red and green, together."},
+ga3H(){return"My child is color blind"},
+ga3I(){return"Pompie then never shows hard-to-tell colors, like red and green, together."},
 gRH(){return"years"},
-gNj(){return"Which colour?"},
+gNj(){return"Which color?"},
 gi1(){return"Next"},
 ga8H(){return"Turn the sound on"},
 ga9p(){return"Test the sound"},
@@ -107064,7 +107064,7 @@ ga9B(){return"Today"},
 ga9q(){return"Last 7 days"},
 aaj(a){return"MTWTFSS"[a-1]},
 Rx(a,b){return""+a+" min in total, "+b+" min a day on average"},
-aai(a,b){return B.UT[a-1]+": "+b+" minutes"},
+aai(a,b){return B.US[a-1]+": "+b+" minutes"},
 a9F(a){return""+a+" min played"},
 a9E(a){return"of "+a+" min"},
 ga9D(){return"No limit set"},
@@ -107079,7 +107079,7 @@ ga9c(){return"Erases what your child has learned. Your settings stay."},
 ga9e(){return"This cannot be undone."},
 gnL(){return"More information"},
 ga58(){return"Questions"},
-ga57(){return B.UQ},
+ga57(){return B.WJ},
 gH7(){return"School group"},
 gSp(){return"Optional. The school group tells Pompie which words to start with. Words your child already knows pass by quickly."},
 H2(a){var s
@@ -107105,12 +107105,12 @@ case"orange":s="Orange"
 break
 case"yellow":s="Yellow"
 break
-default:s="Grey"
+default:s="Gray"
 break}return s},
 ga7s(){return"How old is the child?"},
 ga4T(){return"Done"},
 gyc(){return"Stop"},
-ga3G(){return"Colour"},
+ga3G(){return"Color"},
 gG6(){return"Remove child"},
 ga8W(){return"Tap again to remove"},
 ga8V(){return"Erases this child and everything they learned from this device."},
@@ -107156,9 +107156,9 @@ gSL(){return"Aan: bij de plaatjes staan ook woorden. Kinderen van 3-5 lezen nog 
 ga9V(){return"Trillen"},
 ga9W(){return"Een zacht tikje als je kind een kaart, een eiland of iets om te slepen aanraakt, en een iets sterkere bij een goed antwoord. Nooit bij een fout antwoord."},
 ga8p(){return"Privacyverklaring"},
-ga8q(){return B.X3},
+ga8q(){return B.X4},
 gQX(){return"Gebruiksvoorwaarden"},
-ga9o(){return B.UZ},
+ga9o(){return B.UY},
 ga9a(){return"Voortgang wissen"},
 ga9d(){return"Tik nogmaals om te wissen"},
 ga6a(){return"Welkom bij Pompie"},
@@ -107180,7 +107180,7 @@ ga9B(){return"Vandaag"},
 ga9q(){return"Afgelopen 7 dagen"},
 aaj(a){return"MDWDVZZ"[a-1]},
 Rx(a,b){return"Samen "+a+" min, gemiddeld "+b+" min per dag"},
-aai(a,b){return B.X4[a-1]+": "+b+" minuten"},
+aai(a,b){return B.X5[a-1]+": "+b+" minuten"},
 a9F(a){return""+a+" min gespeeld"},
 a9E(a){return"van "+a+" min"},
 ga9D(){return"Geen limiet ingesteld"},
@@ -107802,7 +107802,7 @@ s=new A.aH2(j,i)
 r=new A.aH3()
 i=t.p
 q=A.a([],i)
-for(p=t.O,o=0;o<3;++o){n=B.Xo[o]
+for(p=t.O,o=0;o<3;++o){n=B.Xp[o]
 m=A.a([],i)
 for(l=B.b.gV(n);l.t();){k=l.gK()
 m.push(s.$3$k(k,new A.aH0(j,k),new A.aA("gate-"+k,p)))}q.push(r.$1(m))}q.push(r.$1(A.a([s.$4$icon$k(null,j.d,B.Sr,B.aoh),s.$3$k("0",new A.aH1(j),B.ao1),s.$4$k$main(j.f,j.e,B.anP,!0)],i)))
@@ -108826,9 +108826,9 @@ a0=g.$1("Actions")
 s=A.AZ(B.cD,A.a([f.$2("blink",new A.aKC(i)),f.$2("wink left",new A.aKD(i)),f.$2("wink right",new A.aKO(i)),f.$2("fall asleep",new A.aKZ(i)),f.$2("wake up",new A.aL3(i)),f.$2("swap screen",new A.aL4(i))],a),0,0)
 r=g.$1("Say something")
 q=A.cy(A.a([A.ig(new A.JB(i.r,B.HH,B.H9,B.Ha,new A.aL5(i),!0,B.anY),1),B.dS,f.$2("say it",new A.aL6(i))],a),B.K,B.C,B.J,0,h)
-p=g.$1("Colour")
+p=g.$1("Color")
 o=A.a([],a)
-for(n=0;n<5;++n){m=B.V0[n]
+for(n=0;n<5;++n){m=B.V_[n]
 o.push(f.$3$on(m,new A.aL7(i,m),m===i.e))}o=A.AZ(B.cD,o,0,0)
 l=g.$1("Speed")
 k=$.dP()
@@ -109761,7 +109761,7 @@ e.b=B.aF
 e.c=3
 e.d=B.dm
 e.e=B.iD
-for(d=6.283185307179586*a2,a2=d*2,p=d*3,s-=30,n=d*5,l=d*70,m=0;m<3;++m){k=B.VC[m].a
+for(d=6.283185307179586*a2,a2=d*2,p=d*3,s-=30,n=d*5,l=d*70,m=0;m<3;++m){k=B.VD[m].a
 g=r+k[0]+26*Math.sin(a2+k[1])
 c=k[3]+7*Math.sin(p+k[1]*1.7)
 if(g<0||g>s)continue
@@ -109819,7 +109819,7 @@ return'<circle cx="'+B.f.a8(r,2)+'" cy="168.4" r="'+B.e.a8(22*p,2)+'" fill="#152
 $S:47}
 A.alY.prototype={
 $0(){var s,r,q,p=A.q(t.Ve,t.Yd)
-for(s=this.a,r=0;r<17;++r){q=B.VD[r]
+for(s=this.a,r=0;r<17;++r){q=B.VE[r]
 p.n(0,q,A.bex(q,s))}return p},
 $S:727}
 A.alX.prototype={
@@ -110233,7 +110233,7 @@ s.toString
 s=A.bD(s,A.a([B.ac,B.pq,B.an],t.f),B.o)
 break A}if(B.qZ===q){r=A.cm(a,900,200)
 B:{if(r==null)break B
-s=A.bD(r,A.a([B.ac,B.a9W,B.an],t.f),B.o)
+s=A.bD(r,A.a([B.ac,B.a9X,B.an],t.f),B.o)
 break B}break A}if(B.r0===q){s=A.cm(a,1600,0)
 s.toString
 s=A.bD(s,B.w1,B.o)
@@ -110254,7 +110254,7 @@ s.toString
 s=A.bD(s,A.aYa(B.w_),B.ax)
 break A}if(B.If===q){s=A.cm(a,1600,0)
 s.toString
-s=A.bD(s,A.a([B.ac,B.a8k,B.an],t.f),B.o)
+s=A.bD(s,A.a([B.ac,B.a8l,B.an],t.f),B.o)
 break A}if(B.r_===q||B.qQ===q||B.qR===q||B.qS===q||B.qT===q||B.qU===q||B.qV===q||B.qW===q||B.qX===q)break A
 s=null}return s},
 $S:1}
@@ -110396,7 +110396,7 @@ switch(b1.a){case 9:s=0
 break
 case 8:if(a9){s=A.cm(a5.l3("eyes"),4000,0)
 s.toString
-s=A.bD(s,B.V6,B.o)}else s=0.72
+s=A.bD(s,B.V5,B.o)}else s=0.72
 break
 default:s=1
 break}n=new A.aqH()
@@ -110462,7 +110462,7 @@ h=j<i||s-b3.ch<i
 if(h){b3.as=Math.max(b3.as,s+600)
 if(s-b3.ax>q.c+q.d+q.e)b3.ax=-1e9}if(A.aY9(b5).a[3]&&!h){if(s>=b3.as){b3.ax=s
 i=++b3.at
-b3.as=s+(i%5===0?320:q.f+B.V1[i%6])}}else if(!h)b3.as=s+q.f*0.6
+b3.as=s+(i%5===0?320:q.f+B.V0[i%6])}}else if(!h)b3.as=s+q.f*0.6
 g=A.aXU(s-b3.ax,q.c,q.d,q.e)
 f=A.aXU(j,p,o,l)
 e=A.aXU(s-b3.ch,p,o,l)
@@ -110471,7 +110471,7 @@ c=s-b3.fr
 b4.a=null
 if(d<b3.dx+220)b=new A.f(A.aY8(b3.cy,d,!1),B.o.Y(B.e.am((s-b3.dy)/140,0,1))*B.o.Y(B.e.am((b3.dx+220-d)/220,0,1)))
 else if(b5===B.dg){p=new A.f(A.aY8($.aZk(),b3.l3("talk"),!0),B.o.Y(B.e.am(b3.l3("talk")/200,0,1)))
-b=p}else{p=c<220?new A.f(A.aY8($.aZk(),b3.fx+c,!0),B.o.Y(B.e.am(1-c/220,0,1))):B.a9J
+b=p}else{p=c<220?new A.f(A.aY8($.aZk(),b3.fx+c,!0),B.o.Y(B.e.am(1-c/220,0,1))):B.a9K
 b=p}a=b.a
 a0=b.b
 b4.a=a0
@@ -110536,7 +110536,7 @@ A.aqL.prototype={
 $2(a,b){return a<0||a>=500?1:A.bD(a/500,b,B.ax)},
 $S:746}
 A.aqJ.prototype={
-$1(a){return a<0||a>=700?0:A.bD(a/700,A.a([B.ac,B.a7I,B.a6U,B.a70,B.an],t.f),B.ax)},
+$1(a){return a<0||a>=700?0:A.bD(a/700,A.a([B.ac,B.a7J,B.a6U,B.a70,B.an],t.f),B.ax)},
 $S:1}
 A.aqM.prototype={
 $2(a,b){return a+(b-a)*this.a},
@@ -110753,7 +110753,7 @@ if(p.c!=null){s=p.a.d
 s=!(s===B.am||s===B.fK)}else s=!0
 if(s)return
 if(p.w==null){if(p.as===1)r=B.FA
-else{s=A.a([B.a85,B.a84,B.a86],t._B)
+else{s=A.a([B.a86,B.a85,B.a87],t._B)
 if(p.as>1)s.push(B.FA)
 q=$.aUE()
 r=s[q.ei(p.as>1?4:3)]}++p.as
@@ -113073,7 +113073,7 @@ s.r=A.b7(b).gp()
 if(a!==0)s.a=B.UA[a]
 if(e!=null)s.sod(this.z[e])
 if(d===1){s.b=B.aF
-if(f!=null&&f!==0)s.d=B.Xi[f]
+if(f!=null&&f!==0)s.d=B.Xj[f]
 if(g!=null&&g!==0)s.e=B.Xz[g]
 if(h!=null&&h!==4)s.as=h
 if(i!=null&&i!==0)s.c=i}this.x.push(s)},
@@ -113653,7 +113653,7 @@ if((c3&4)!==0)c7.push(B.HC)
 c8=A.boJ(c5)
 c=A.uv(c8)
 b6=c8.length>1?B.b.fZ(c8,1):e0
-n.push(new A.a7C(c6,c,b6,a0,a,B.w6[c2],A.bhB(c7),B.VK[c4],A.b7(a1)))
+n.push(new A.a7C(c6,c,b6,a0,a,B.w6[c2],A.bhB(c7),B.VL[c4],A.b7(a1)))
 continue A
 case 44:a=r.getUint16(s.b,!0)
 a0=r.getUint16(s.b+=2,!0)
@@ -113758,7 +113758,7 @@ r=a.kL(s)
 q=a.H1(0)
 p=c?this.ali(a.S7(q)):a.Af(q)
 o=new A.bN($.X().r,B.M,null,null,A.a([],t.v))
-o.sz_(B.Vs[e])
+o.sz_(B.Vt[e])
 b.y.push(o)
 b.ch=o
 A:for(n=0,m=0;n<s;++n)switch(r[n]){case 0:l=p[m]
@@ -114538,7 +114538,7 @@ $S:8}
 A.aED.prototype={
 $1(a0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=this,a=null
 if(a0==="SourceGraphic")return B.UI
-if(a0==="SourceAlpha")return B.Xh
+if(a0==="SourceAlpha")return B.Xi
 s=b.a
 if(s.m(0,a0))return a
 r=b.b.h(0,a0)
@@ -116464,7 +116464,7 @@ return A.aWC(new A.aR(s,B.F,s,t.vo),0,9007199254740991,t.wG)},
 aBn(){var s=this,r=s.gw4(),q=t.WV,p=s.glq(),o=s.gaBo(),n=t.N,m=t._0
 return A.vy(A.l0(new A.aR(r,B.F,r,q),new A.aR(p,B.F,p,q),new A.aR(o,B.F,o,t.VJ),n,n,m),new A.aAH(s),n,n,m,t.wG)},
 aBp(){var s=this.gw5(),r=t.WV,q=this.gqJ(),p=t.N,o=t._0
-return new A.lq(B.aag,A.asy(A.aUg(new A.aR(s,B.F,s,r),A.ch("="),new A.aR(s,B.F,s,r),new A.aR(q,B.F,q,t.VJ),p,p,p,o),new A.aAD(),p,p,p,o,o),t.Tq)},
+return new A.lq(B.aah,A.asy(A.aUg(new A.aR(s,B.F,s,r),A.ch("="),new A.aR(s,B.F,s,r),new A.aR(q,B.F,q,t.VJ),p,p,p,o),new A.aAD(),p,p,p,o,o),t.Tq)},
 aBq(){var s=this.gaBr(),r=t.VJ,q=this.gaBv(),p=this.gaBt()
 return A.nE(A.a([new A.aR(s,B.F,s,r),new A.aR(q,B.F,q,r),new A.aR(p,B.F,p,r)],t.m5),null,t._0)},
 aBs(){var s=t.N
@@ -120433,8 +120433,8 @@ B.RQ=new A.ED(0,"noOpinion")
 B.RR=new A.ED(1,"enabled")
 B.hL=new A.ED(2,"disabled")
 B.RS=new A.Tm(null)
-B.VJ=s([0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.2126,0.7152,0.0722,0,0],t.n)
-B.RT=new A.q3(null,null,B.VJ,B.ti)
+B.VK=s([0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.2126,0.7152,0.0722,0,0],t.n)
+B.RT=new A.q3(null,null,B.VK,B.ti)
 B.nG=new A.u3(B.by,3)
 B.uK=new A.c9(0,"incrementable")
 B.nH=new A.c9(1,"scrollable")
@@ -120703,9 +120703,9 @@ B.TB=s([B.aoC,B.aoD,B.I1],A.a1("r<ru>"))
 B.fo=s(["home","town","nature","picnic","ocean"],t.s)
 B.TD=s([192,193,194],t.t)
 B.W6=s([1373.2198709594231,-1100.4251190754821,-7.278681089101213],t.n)
-B.Vv=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
+B.Vw=s([-271.815969077903,559.6580465940733,-32.46047482791194],t.n)
 B.XB=s([1.9622899599665666,-57.173814538844006,308.7233197812385],t.n)
-B.TE=s([B.W6,B.Vv,B.XB],t.zg)
+B.TE=s([B.W6,B.Vw,B.XB],t.zg)
 B.vF=s(["text","multiline","number","phone","datetime","emailAddress","url","visiblePassword","name","address","none","webSearch","twitter"],t.s)
 B.TH=s([2,4,0],t.t)
 B.TJ=s([3,4,5],t.t)
@@ -120713,14 +120713,14 @@ B.ox=s([3,4,6],t.t)
 B.kj=s([3,5,10,20],t.t)
 B.TM=s([40,36,32],t.n)
 B.U6=s([4,9,14,19],t.t)
-B.X6=s([137,80,78,71,13,10,26,10],t.Z)
+B.X7=s([137,80,78,71,13,10,26,10],t.Z)
 B.SU=new A.qi(0,"png")
 B.T2=new A.mp(B.SU,!1,0,"png")
-B.SS=new A.o8(B.X6,B.T2,0,"png")
-B.Xa=s([71,73,70,56,55,97],t.Z)
-B.SR=new A.o8(B.Xa,B.kd,1,"gif87a")
-B.VX=s([71,73,70,56,57,97],t.Z)
-B.SQ=new A.o8(B.VX,B.kd,2,"gif89a")
+B.SS=new A.o8(B.X7,B.T2,0,"png")
+B.Xb=s([71,73,70,56,55,97],t.Z)
+B.SR=new A.o8(B.Xb,B.kd,1,"gif87a")
+B.VY=s([71,73,70,56,57,97],t.Z)
+B.SQ=new A.o8(B.VY,B.kd,2,"gif89a")
 B.TF=s([255,216,255],t.Z)
 B.SV=new A.qi(2,"jpeg")
 B.T6=new A.mp(B.SV,!1,3,"jpeg")
@@ -120736,32 +120736,32 @@ B.Ua=s([52,42,34],t.n)
 B.rd=new A.ND(0,"named")
 B.IE=new A.ND(1,"anonymous")
 B.Ui=s([B.rd,B.IE],A.a1("r<ND>"))
-B.Vx=s([0.41233895,0.35762064,0.18051042],t.n)
+B.Vy=s([0.41233895,0.35762064,0.18051042],t.n)
 B.UM=s([0.2126,0.7152,0.0722],t.n)
-B.Xt=s([0.01932141,0.11916382,0.95034478],t.n)
-B.Uk=s([B.Vx,B.UM,B.Xt],t.zg)
+B.Xu=s([0.01932141,0.11916382,0.95034478],t.n)
+B.Uk=s([B.Vy,B.UM,B.Xu],t.zg)
 B.vG=s([0,4,12,1,5,13,3,7,15],t.t)
 B.vH=s([64,54,46],t.n)
 B.aU=new A.f(0,1)
-B.a7f=new A.f(0.3,0.66)
-B.a7T=new A.f(0.45,0.6)
+B.a7g=new A.f(0.3,0.66)
+B.a7U=new A.f(0.45,0.6)
 B.a5X=new A.f(0.52,0.7)
 B.a72=new A.f(0.62,0.62)
-B.a8J=new A.f(0.7,0)
+B.a8L=new A.f(0.7,0)
 B.an=new A.f(1,0)
-B.Uu=s([B.aU,B.a7f,B.a7T,B.a5X,B.a72,B.a8J,B.an],t.f)
+B.Uu=s([B.aU,B.a7g,B.a7U,B.a5X,B.a72,B.a8L,B.an],t.f)
 B.ac=new A.f(0,0)
-B.a9K=new A.f(0.07,-8)
-B.a8c=new A.f(0.19,112)
-B.a8F=new A.f(0.3,96)
+B.a9L=new A.f(0.07,-8)
+B.a8d=new A.f(0.19,112)
+B.a8H=new A.f(0.3,96)
 B.a58=new A.f(0.33,82)
-B.a7B=new A.f(0.44,114)
-B.aa1=new A.f(0.54,96)
+B.a7D=new A.f(0.44,114)
+B.aa2=new A.f(0.54,96)
 B.a75=new A.f(0.58,78)
-B.a80=new A.f(0.7,-6)
-B.a7e=new A.f(0.76,3)
-B.a8_=new A.f(0.82,0)
-B.vI=s([B.ac,B.a9K,B.a8c,B.a8F,B.a58,B.a7B,B.aa1,B.a75,B.a80,B.a7e,B.a8_,B.an],t.f)
+B.a81=new A.f(0.7,-6)
+B.a7f=new A.f(0.76,3)
+B.a80=new A.f(0.82,0)
+B.vI=s([B.ac,B.a9L,B.a8d,B.a8H,B.a58,B.a7D,B.aa2,B.a75,B.a81,B.a7f,B.a80,B.an],t.f)
 B.bc=s(["nul","\xe9\xe9n","twee","drie","vier","vijf","zes","zeven","acht","negen","tien","elf","twaalf","dertien","veertien","vijftien","zestien","zeventien","achttien","negentien","twintig"],t.s)
 B.auR=new A.jg(0,1)
 B.auW=new A.jg(0.5,1)
@@ -120782,18 +120782,18 @@ B.iE=new A.oW(3,"justify")
 B.bg=new A.oW(4,"start")
 B.lG=new A.oW(5,"end")
 B.Ux=s([B.cV,B.eJ,B.cb,B.iE,B.bg,B.lG],A.a1("r<oW>"))
-B.V7=s([2,1.13276676],t.n)
+B.V6=s([2,1.13276676],t.n)
 B.TK=s([2.18349805,1.20311921],t.n)
-B.WL=s([2.33888662,1.28698796],t.n)
-B.WP=s([2.48660575,1.36351941],t.n)
+B.WM=s([2.33888662,1.28698796],t.n)
+B.WQ=s([2.48660575,1.36351941],t.n)
 B.UF=s([2.62226596,1.44717976],t.n)
-B.UU=s([2.7514899,1.53385819],t.n)
-B.VV=s([3.36298265,1.98288283],t.n)
+B.UT=s([2.7514899,1.53385819],t.n)
+B.VW=s([3.36298265,1.98288283],t.n)
 B.Ve=s([4.08649929,2.23811846],t.n)
-B.VG=s([4.85481134,2.47563463],t.n)
+B.VH=s([4.85481134,2.47563463],t.n)
 B.UL=s([5.62945551,2.72948597],t.n)
-B.V9=s([6.43023796,2.98020421],t.n)
-B.vJ=s([B.V7,B.TK,B.WL,B.WP,B.UF,B.UU,B.VV,B.Ve,B.VG,B.UL,B.V9],t.zg)
+B.V8=s([6.43023796,2.98020421],t.n)
+B.vJ=s([B.V6,B.TK,B.WM,B.WQ,B.UF,B.UT,B.VW,B.Ve,B.VH,B.UL,B.V8],t.zg)
 B.JD=new A.d6(0,"clear")
 B.JE=new A.d6(1,"src")
 B.JT=new A.d6(2,"dst")
@@ -120831,58 +120831,49 @@ B.UI=s([B.ahj],t.FQ)
 B.vK=s(["BlinkMacSystemFont"],t.s)
 B.UK=s([18,15,10,12,15,18,15,12,12],t.n)
 B.UP=s([0.22,0.3],t.n)
-B.a7D=new A.f("What is Pompie, exactly?","Think of a picture book that plays along. With Pompie, a little friend, your child explores words, numbers, colours and letters at their own pace. It is made for children aged 3 to 6.")
-B.a9V=new A.f("Why did you make Pompie?","We started Pompie for our own little brothers. We wanted a game we could hand over with a clear conscience: no ads, no tricks to keep them playing, and nothing about them sold. Your child\u2019s wellbeing always comes first.")
-B.a94=new A.f("Why is it so calm?","Because young children learn best without pressure. So: soft colours, slow movement and one thing at a time. No scores, no streaks, no countdown and no endless rewards. A mistake is just another try, and Pompie helps. Pompie can stand in for a book, never for time with you.")
-B.aaj=new A.f("What will my child learn?","New words, counting, recognising numbers, colours and their first letters. Pompie says everything out loud, so your child does not need to read yet.")
-B.aah=new A.f("Won\u2019t it be too easy, or too hard?","Pompie starts at the age you chose and keeps an eye on how it goes. After a few good days, things get a little harder; after a tricky game, a little easier. Numbers follow the age: up to 3 at age 3, up to 5 at 4, up to 10 at 5 and up to 20 at 6.")
-B.aae=new A.f("How long should my child play?","That is up to you: pick the minutes per day above. When the time is up, Pompie falls asleep and the game stops. A few more minutes? Tap the lock at the bottom of the sleep screen and add 10.")
-B.a7l=new A.f("My child keeps leaving the app. Can I stop that?","Yes, your phone can lock one app in place. iPhone and iPad: Settings > Accessibility > Guided Access. Android: Settings > Security > App pinning.")
-B.a7M=new A.f("What do you know about my child?","Nothing. Everything Pompie remembers stays on this device: no accounts, no ads, no tracking. The privacy statement below has the details.")
-B.UQ=s([B.a7D,B.a9V,B.a94,B.aaj,B.aah,B.aae,B.a7l,B.a7M],t.Wy)
 B.Qi=new A.T0(0,"portraitUp")
-B.US=s([B.Qi],t.UW)
-B.UT=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
+B.UR=s([B.Qi],t.UW)
+B.US=s(["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],t.s)
 B.IV=new A.tn(0,"defaultPolicy")
 B.IW=new A.tn(1,"longFormAudio")
 B.IX=new A.tn(2,"longFormVideo")
 B.IY=new A.tn(3,"independent")
-B.UV=s([B.IV,B.IW,B.IX,B.IY],A.a1("r<tn>"))
+B.UU=s([B.IV,B.IW,B.IX,B.IY],A.a1("r<tn>"))
 B.dL=new A.hd(0,"idle")
 B.kX=new A.hd(1,"loading")
 B.a3R=new A.hd(2,"buffering")
 B.kY=new A.hd(3,"ready")
 B.Fk=new A.hd(4,"completed")
-B.UW=s([B.dL,B.kX,B.a3R,B.kY,B.Fk],A.a1("r<hd>"))
+B.UV=s([B.dL,B.kX,B.a3R,B.kY,B.Fk],A.a1("r<hd>"))
 B.c_=new A.nb(0,"label")
 B.bw=new A.nb(1,"avatar")
 B.cX=new A.nb(2,"deleteIcon")
-B.UX=s([B.c_,B.bw,B.cX],A.a1("r<nb>"))
-B.UY=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
+B.UW=s([B.c_,B.bw,B.cX],A.a1("r<nb>"))
+B.UX=s(["Noto Color Emoji","Noto Sans Symbols","Noto Sans SC","Noto Sans TC","Noto Sans HK","Noto Sans JP","Noto Sans KR"],t.s)
 B.bd=s(["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen","twenty"],t.s)
-B.a9t=new A.f("Pompie gebruiken","Je mag Pompie gebruiken op je eigen toestellen, voor je gezin, niet zakelijk. Voor je download gelden ook de voorwaarden van de App Store of Google Play.")
-B.a9I=new A.f("Voor kinderen, met een volwassene","Pompie is gemaakt voor kinderen van 3 tot 6 jaar. Een volwassene stelt het in, kiest de speeltijd en houdt de ouderhoek voor zichzelf.")
-B.a7n=new A.f("Kopen","Wat je in Pompie koopt, betaal je via de App Store of Google Play, onder hun voorwaarden. Terugbetalen gaat ook via hen.")
-B.a9Y=new A.f("Wat Pompie is en niet is","Pompie is een rustig leerspel. Het vervangt geen school, juf of meester, of professioneel advies. We doen ons best om het goed en veilig te maken, maar we kunnen niet beloven dat er nooit een fout in zit.")
-B.a7V=new A.f("Wijzigingen","Updates kunnen Pompie en deze voorwaarden veranderen. De nieuwste versie staat altijd hier in de app.")
-B.a9_=new A.f("Vragen","Mail naar hello@pompieworld.com. We lezen elk bericht.")
-B.UZ=s([B.a9t,B.a9I,B.a7n,B.a9Y,B.a7V,B.a9_],t.Wy)
-B.V_=s([B.cj,B.fk,B.k7,B.cj,B.ol,B.cj,B.fk,B.k7,B.on,B.oo],t.Vp)
-B.V0=s(["orange","blue","green","yellow","grey"],t.s)
-B.V1=s([0,1400,-900,600,2200,-300],t.n)
-B.a9A=new A.f(-20,1)
+B.a9u=new A.f("Pompie gebruiken","Je mag Pompie gebruiken op je eigen toestellen, voor je gezin, niet zakelijk. Voor je download gelden ook de voorwaarden van de App Store of Google Play.")
+B.a9J=new A.f("Voor kinderen, met een volwassene","Pompie is gemaakt voor kinderen van 3 tot 6 jaar. Een volwassene stelt het in, kiest de speeltijd en houdt de ouderhoek voor zichzelf.")
+B.a7p=new A.f("Kopen","Wat je in Pompie koopt, betaal je via de App Store of Google Play, onder hun voorwaarden. Terugbetalen gaat ook via hen.")
+B.a9Z=new A.f("Wat Pompie is en niet is","Pompie is een rustig leerspel. Het vervangt geen school, juf of meester, of professioneel advies. We doen ons best om het goed en veilig te maken, maar we kunnen niet beloven dat er nooit een fout in zit.")
+B.a7W=new A.f("Wijzigingen","Updates kunnen Pompie en deze voorwaarden veranderen. De nieuwste versie staat altijd hier in de app.")
+B.a91=new A.f("Vragen","Mail naar hello@pompieworld.com. We lezen elk bericht.")
+B.UY=s([B.a9u,B.a9J,B.a7p,B.a9Z,B.a7W,B.a91],t.Wy)
+B.UZ=s([B.cj,B.fk,B.k7,B.cj,B.ol,B.cj,B.fk,B.k7,B.on,B.oo],t.Vp)
+B.V_=s(["orange","blue","green","yellow","grey"],t.s)
+B.V0=s([0,1400,-900,600,2200,-300],t.n)
+B.a9B=new A.f(-20,1)
 B.Fm=new A.f(0,2)
 B.a5p=new A.f(20,2)
 B.a66=new A.f(40,1)
-B.V3=s([B.a9A,B.Fm,B.a5p,B.a66],t.f)
-B.a8S=new A.f(0,0.72)
-B.a8V=new A.f(0.3,0.72)
-B.a9e=new A.f(0.42,0.6)
+B.V2=s([B.a9B,B.Fm,B.a5p,B.a66],t.f)
+B.a8U=new A.f(0,0.72)
+B.a8X=new A.f(0.3,0.72)
+B.a9f=new A.f(0.42,0.6)
 B.Fr=new A.f(0.48,0)
 B.Fu=new A.f(0.76,0)
-B.a8h=new A.f(0.82,0.72)
-B.a8q=new A.f(1,0.72)
-B.V6=s([B.a8S,B.a8V,B.a9e,B.Fr,B.Fu,B.a8h,B.a8q],t.f)
+B.a8i=new A.f(0.82,0.72)
+B.a8r=new A.f(1,0.72)
+B.V5=s([B.a8U,B.a8X,B.a9f,B.Fr,B.Fu,B.a8i,B.a8r],t.f)
 B.vL=s(["pig","chick","duck","goat","cow"],t.s)
 B.b1=new A.hs(0,"icon")
 B.bx=new A.hs(1,"input")
@@ -120895,7 +120886,7 @@ B.bq=new A.hs(7,"suffixIcon")
 B.cE=new A.hs(8,"helperError")
 B.cF=new A.hs(9,"counter")
 B.e0=new A.hs(10,"container")
-B.Vb=s([B.b1,B.bx,B.az,B.bI,B.bJ,B.bK,B.aL,B.bq,B.cE,B.cF,B.e0],A.a1("r<hs>"))
+B.Va=s([B.b1,B.bx,B.az,B.bI,B.bJ,B.bK,B.aL,B.bq,B.cE,B.cF,B.e0],A.a1("r<hs>"))
 B.dp=new A.wm(0,"clamp")
 B.qv=new A.wm(1,"repeated")
 B.HN=new A.wm(2,"mirror")
@@ -120906,7 +120897,7 @@ B.oy=s([B.XD],t.ss)
 B.vN=s([0,41,61,101,131,181,251,301,360],t.n)
 B.pM=new A.IJ(0,"none")
 B.pN=new A.IJ(1,"all")
-B.Vc=s([B.pM,B.pN],A.a1("r<IJ>"))
+B.Vb=s([B.pM,B.pN],A.a1("r<IJ>"))
 B.auI=new A.pf(0,0)
 B.auN=new A.pf(1,0.05)
 B.auL=new A.pf(3,0.08)
@@ -120921,7 +120912,7 @@ B.IR=new A.kc(5,"videoChat")
 B.IS=new A.kc(6,"videoRecording")
 B.IT=new A.kc(7,"voiceChat")
 B.IU=new A.kc(8,"voicePrompt")
-B.Vd=s([B.rj,B.IO,B.IP,B.IQ,B.rk,B.IR,B.IS,B.IT,B.IU],A.a1("r<kc>"))
+B.Vc=s([B.rj,B.IO,B.IP,B.IQ,B.rk,B.IR,B.IS,B.IT,B.IU],A.a1("r<kc>"))
 B.bB=s([-0.4,0,-0.15,0.32],t.n)
 B.H7=new A.jV("things",0,"things")
 B.H3=new A.jV("actions",1,"actions")
@@ -120935,17 +120926,17 @@ B.Vm=s([B.H7,B.H3,B.afS,B.H6,B.H4,B.H5,B.afQ,B.afR],A.a1("r<jV>"))
 B.vP=s([B.rl,B.rm,B.rn],A.a1("r<tq>"))
 B.vQ=s([0,21,51,121,151,191,271,321,360],t.n)
 B.aao=new A.f("Using Pompie","You may use Pompie on your own devices, for your family, not for business. The App Store or Google Play terms also apply to your download.")
-B.a9l=new A.f("For children, with a grown-up","Pompie is made for children aged 3 to 6. A grown-up sets it up, chooses the play time and keeps the parents\u2019 corner to themselves.")
+B.a9m=new A.f("For children, with a grown-up","Pompie is made for children aged 3 to 6. A grown-up sets it up, chooses the play time and keeps the parents\u2019 corner to themselves.")
 B.a5T=new A.f("Buying","Anything you buy in Pompie is paid through the App Store or Google Play, under their terms. Refunds go through them too.")
-B.a8g=new A.f("What Pompie is and is not","Pompie is a calm learning game. It does not replace school, a teacher or professional advice. We work hard to make it right and safe, but we cannot promise it is free of every mistake.")
-B.a9C=new A.f("Changes","Updates can change Pompie and these terms. The latest version is always here in the app.")
-B.a7d=new A.f("Questions","Write to hello@pompieworld.com. We read every message.")
-B.Vr=s([B.aao,B.a9l,B.a5T,B.a8g,B.a9C,B.a7d],t.Wy)
+B.a8h=new A.f("What Pompie is and is not","Pompie is a calm learning game. It does not replace school, a teacher or professional advice. We work hard to make it right and safe, but we cannot promise it is free of every mistake.")
+B.a9D=new A.f("Changes","Updates can change Pompie and these terms. The latest version is always here in the app.")
+B.a7e=new A.f("Questions","Write to hello@pompieworld.com. We read every message.")
+B.Vs=s([B.aao,B.a9m,B.a5T,B.a8h,B.a9D,B.a7e],t.Wy)
 B.M=new A.GP(0,"nonZero")
 B.BI=new A.GP(1,"evenOdd")
-B.Vs=s([B.M,B.BI],A.a1("r<GP>"))
+B.Vt=s([B.M,B.BI],A.a1("r<GP>"))
 B.eD=new A.dB(12,"proud")
-B.Vt=s([B.eD],A.a1("r<dB>"))
+B.Vu=s([B.eD],A.a1("r<dB>"))
 B.qt=new A.f6(2,"eat")
 B.aaS=new A.bv("sheep",B.qt,B.nw)
 B.fU=new A.f6(1,"sleep")
@@ -120964,18 +120955,18 @@ B.Kf=new A.Rt(2,"outer")
 B.tM=new A.C(0.09803921568627451,0,0,0,B.h)
 B.j=new A.i(0,0)
 B.Kz=new A.dv(0.2,B.Kf,B.tM,B.j,11)
-B.Vw=s([B.Kz],t.e)
-B.Vy=s(["sh","ch","th","wh","ph","kn","wr"],t.s)
+B.Vx=s([B.Kz],t.e)
+B.Vz=s(["sh","ch","th","wh","ph","kn","wr"],t.s)
 B.lj=new A.lC(0,"pop")
 B.dR=new A.lC(1,"correct")
 B.is=new A.lC(2,"wrong")
 B.pJ=new A.lC(3,"win")
 B.pK=new A.lC(4,"sail")
-B.Vz=s([B.lj,B.dR,B.is,B.pJ,B.pK],t.oQ)
+B.VA=s([B.lj,B.dR,B.is,B.pJ,B.pK],t.oQ)
 B.abl=new A.BR([-70,0,1,104])
-B.abe=new A.BR([-38,2.1,0.8,124])
-B.abo=new A.BR([90,4,0.7,92])
-B.VC=s([B.abl,B.abe,B.abo],A.a1("r<+dx,phase,s,y(o,o,o,o)>"))
+B.abd=new A.BR([-38,2.1,0.8,124])
+B.abp=new A.BR([90,4,0.7,92])
+B.VD=s([B.abl,B.abd,B.abp],A.a1("r<+dx,phase,s,y(o,o,o,o)>"))
 B.oZ=new A.dA(0,"feet")
 B.ft=new A.dA(1,"antennae")
 B.Bl=new A.dA(2,"armLeft")
@@ -120993,12 +120984,12 @@ B.kA=new A.dA(13,"blush")
 B.kB=new A.dA(14,"z1")
 B.kC=new A.dA(15,"z2")
 B.kD=new A.dA(16,"z3")
-B.VD=s([B.oZ,B.ft,B.Bl,B.Bm,B.i5,B.kE,B.p0,B.p1,B.p2,B.fv,B.fu,B.p_,B.kz,B.kA,B.kB,B.kC,B.kD],t.BA)
+B.VE=s([B.oZ,B.ft,B.Bl,B.Bm,B.i5,B.kE,B.p0,B.p1,B.p2,B.fv,B.fu,B.p_,B.kz,B.kA,B.kB,B.kC,B.kD],t.BA)
 B.Hi=new A.Jh(0,"left")
 B.Hj=new A.Jh(1,"right")
-B.VE=s([B.Hi,B.Hj],A.a1("r<Jh>"))
+B.VF=s([B.Hi,B.Hj],A.a1("r<Jh>"))
 B.ak=new A.Jv(0,"upstream")
-B.VH=s([B.ak,B.m],A.a1("r<Jv>"))
+B.VI=s([B.ak,B.m],A.a1("r<Jv>"))
 B.aD=new A.Jz(0,"rtl")
 B.a3=new A.Jz(1,"ltr")
 B.oA=s([B.aD,B.a3],A.a1("r<Jz>"))
@@ -121007,26 +120998,26 @@ B.Hy=new A.rj(1,"double")
 B.Hz=new A.rj(2,"dotted")
 B.ahI=new A.rj(3,"dashed")
 B.ahK=new A.rj(4,"wavy")
-B.VK=s([B.ahE,B.Hy,B.Hz,B.ahI,B.ahK],A.a1("r<rj>"))
+B.VL=s([B.ahE,B.Hy,B.Hz,B.ahI,B.ahK],A.a1("r<rj>"))
 B.ab1=new A.bv(1.07,1.13,30)
 B.aaE=new A.bv(1.13,0.96,40)
 B.aaB=new A.bv(0.96,1,30)
-B.VL=s([B.ab1,B.aaE,B.aaB],t.bi)
+B.VM=s([B.ab1,B.aaE,B.aaB],t.bi)
 B.a5N=new A.f(26,136)
 B.a4A=new A.f(148,150)
 B.a5P=new A.f(272,140)
 B.a6a=new A.f(40,280)
 B.a5s=new A.f(214,276)
-B.VQ=s([B.a5N,B.a4A,B.a5P,B.a6a,B.a5s],t.f)
+B.VR=s([B.a5N,B.a4A,B.a5P,B.a6a,B.a5s],t.f)
 B.M6=new A.xL(0,"auto")
 B.M7=new A.xL(1,"full")
 B.M8=new A.xL(2,"chromium")
-B.VR=s([B.M6,B.M7,B.M8],A.a1("r<xL>"))
+B.VS=s([B.M6,B.M7,B.M8],A.a1("r<xL>"))
 B.e1=new A.lT(0,"leading")
 B.co=new A.lT(1,"title")
 B.e2=new A.lT(2,"subtitle")
 B.h7=new A.lT(3,"trailing")
-B.VT=s([B.e1,B.co,B.e2,B.h7],A.a1("r<lT>"))
+B.VU=s([B.e1,B.co,B.e2,B.h7],A.a1("r<lT>"))
 B.l5=new A.mT(0,"peuter")
 B.l6=new A.mT(1,"groep1")
 B.l7=new A.mT(2,"groep2")
@@ -121037,7 +121028,7 @@ B.B0=new A.yZ(1,"one")
 B.B1=new A.yZ(2,"all")
 B.vT=s([B.B_,B.B0,B.B1],A.a1("r<yZ>"))
 B.bX=new A.i2(1,"fuchsia")
-B.VY=s([B.ay,B.bX,B.a0,B.bF,B.b8,B.bG],A.a1("r<i2>"))
+B.VZ=s([B.ay,B.bX,B.a0,B.bF,B.b8,B.bG],A.a1("r<i2>"))
 B.Ih=new A.Bc(0,"topLeft")
 B.Ik=new A.Bc(3,"bottomRight")
 B.auA=new A.pe(B.Ih,B.Ik)
@@ -121078,15 +121069,15 @@ B.a5L=new A.f(262,168)
 B.a6t=new A.f(60,262)
 B.a5x=new A.f(230,262)
 B.Wi=s([B.a68,B.a4C,B.a5L,B.a6t,B.a5x],t.f)
-B.a9n=new A.f("Wat is Pompie eigenlijk?","Een prentenboek dat meespeelt. Samen met Pompie, een klein vriendje, ontdekt je kind woorden, getallen, kleuren en letters, in zijn eigen tempo. Gemaakt voor kinderen van 3 tot 6 jaar.")
-B.a7L=new A.f("Waarom hebben jullie Pompie gemaakt?","We begonnen met Pompie voor onze eigen kleine broertjes. We wilden een spel dat we met een gerust hart konden geven: geen advertenties, geen trucjes om ze aan het scherm te houden en niets over hen dat verkocht wordt. Het welzijn van je kind gaat altijd voor.")
-B.a7b=new A.f("Waarom is Pompie zo rustig?","Omdat jonge kinderen het best leren zonder druk. Dus: zachte kleuren, langzame bewegingen en \xe9\xe9n ding tegelijk. Geen scores, geen reeksen, geen aftellende klok en geen eindeloze beloningen. Een fout is gewoon een nieuwe poging, en Pompie helpt. Pompie mag een boek vervangen, nooit de tijd met jou.")
-B.a7a=new A.f("Wat leert mijn kind?","Nieuwe woorden, tellen, getallen herkennen, kleuren en de eerste letters. Pompie zegt alles hardop, dus lezen hoeft nog niet.")
-B.a7w=new A.f("Wordt het niet te makkelijk, of te moeilijk?","Pompie begint bij de leeftijd die je koos en houdt in de gaten hoe het gaat. Gaat het een paar dagen goed, dan wordt het iets moeilijker; was een spelletje lastig, dan iets makkelijker. Getallen passen bij de leeftijd: tot 3 bij 3 jaar, tot 5 bij 4, tot 10 bij 5 en tot 20 bij 6.")
-B.a8P=new A.f("Hoe lang mag mijn kind spelen?","Dat bepaal jij: kies hierboven het aantal minuten per dag. Is de tijd om, dan valt Pompie in slaap en stopt het spel. Toch nog even? Tik onderaan het slaapscherm op het slotje en geef 10 minuten extra.")
-B.a9N=new A.f("Mijn kind klikt steeds de app weg. Kan ik dat voorkomen?","Ja, je telefoon kan \xe9\xe9n app vastzetten. iPhone en iPad: Instellingen > Toegankelijkheid > Begeleide toegang. Android: Instellingen > Beveiliging > App vastzetten.")
-B.a8f=new A.f("Wat weten jullie over mijn kind?","Niets. Alles wat Pompie onthoudt, blijft op dit toestel: geen accounts, geen advertenties, geen tracking. De details staan in de privacyverklaring hieronder.")
-B.Wj=s([B.a9n,B.a7L,B.a7b,B.a7a,B.a7w,B.a8P,B.a9N,B.a8f],t.Wy)
+B.a9o=new A.f("Wat is Pompie eigenlijk?","Een prentenboek dat meespeelt. Samen met Pompie, een klein vriendje, ontdekt je kind woorden, getallen, kleuren en letters, in zijn eigen tempo. Gemaakt voor kinderen van 3 tot 6 jaar.")
+B.a7M=new A.f("Waarom hebben jullie Pompie gemaakt?","We begonnen met Pompie voor onze eigen kleine broertjes. We wilden een spel dat we met een gerust hart konden geven: geen advertenties, geen trucjes om ze aan het scherm te houden en niets over hen dat verkocht wordt. Het welzijn van je kind gaat altijd voor.")
+B.a7c=new A.f("Waarom is Pompie zo rustig?","Omdat jonge kinderen het best leren zonder druk. Dus: zachte kleuren, langzame bewegingen en \xe9\xe9n ding tegelijk. Geen scores, geen reeksen, geen aftellende klok en geen eindeloze beloningen. Een fout is gewoon een nieuwe poging, en Pompie helpt. Pompie mag een boek vervangen, nooit de tijd met jou.")
+B.a7b=new A.f("Wat leert mijn kind?","Nieuwe woorden, tellen, getallen herkennen, kleuren en de eerste letters. Pompie zegt alles hardop, dus lezen hoeft nog niet.")
+B.a7y=new A.f("Wordt het niet te makkelijk, of te moeilijk?","Pompie begint bij de leeftijd die je koos en houdt in de gaten hoe het gaat. Gaat het een paar dagen goed, dan wordt het iets moeilijker; was een spelletje lastig, dan iets makkelijker. Getallen passen bij de leeftijd: tot 3 bij 3 jaar, tot 5 bij 4, tot 10 bij 5 en tot 20 bij 6.")
+B.a8R=new A.f("Hoe lang mag mijn kind spelen?","Dat bepaal jij: kies hierboven het aantal minuten per dag. Is de tijd om, dan valt Pompie in slaap en stopt het spel. Toch nog even? Tik onderaan het slaapscherm op het slotje en geef 10 minuten extra.")
+B.a9O=new A.f("Mijn kind klikt steeds de app weg. Kan ik dat voorkomen?","Ja, je telefoon kan \xe9\xe9n app vastzetten. iPhone en iPad: Instellingen > Toegankelijkheid > Begeleide toegang. Android: Instellingen > Beveiliging > App vastzetten.")
+B.a8g=new A.f("Wat weten jullie over mijn kind?","Niets. Alles wat Pompie onthoudt, blijft op dit toestel: geen accounts, geen advertenties, geen tracking. De details staan in de privacyverklaring hieronder.")
+B.Wj=s([B.a9o,B.a7M,B.a7c,B.a7b,B.a7y,B.a8R,B.a9O,B.a8g],t.Wy)
 B.WA=s([],A.a1("r<baY>"))
 B.WD=s([],t.QP)
 B.vW=s([],t.e)
@@ -121125,30 +121116,39 @@ B.vY=s([],t.ee)
 B.F=s([],t.ef)
 B.WF=s([],t.XS)
 B.vX=s([],t.OX)
+B.a8y=new A.f("What is Pompie, exactly?","Think of a picture book that plays along. With Pompie, a little friend, your child explores words, numbers, colors and letters at their own pace. It is made for children aged 3 to 6.")
+B.a9W=new A.f("Why did you make Pompie?","We started Pompie for our own little brothers. We wanted a game we could hand over with a clear conscience: no ads, no tricks to keep them playing, and nothing about them sold. Your child\u2019s wellbeing always comes first.")
+B.a79=new A.f("Why is it so calm?","Because young children learn best without pressure. So: soft colors, slow movement and one thing at a time. No scores, no streaks, no countdown and no endless rewards. A mistake is just another try, and Pompie helps. Pompie can stand in for a book, never for time with you.")
+B.a7l=new A.f("What will my child learn?","New words, counting, recognizing numbers, colors and their first letters. Pompie says everything out loud, so your child does not need to read yet.")
+B.aai=new A.f("Won\u2019t it be too easy, or too hard?","Pompie starts at the age you chose and keeps an eye on how it goes. After a few good days, things get a little harder; after a tricky game, a little easier. Numbers follow the age: up to 3 at age 3, up to 5 at 4, up to 10 at 5 and up to 20 at 6.")
+B.aaf=new A.f("How long should my child play?","That is up to you: pick the minutes per day above. When the time is up, Pompie falls asleep and the game stops. A few more minutes? Tap the lock at the bottom of the sleep screen and add 10.")
+B.a7n=new A.f("My child keeps leaving the app. Can I stop that?","Yes, your phone can lock one app in place. iPhone and iPad: Settings > Accessibility > Guided Access. Android: Settings > Security > App pinning.")
+B.a7N=new A.f("What do you know about my child?","Nothing. Everything Pompie remembers stays on this device: no accounts, no ads, no tracking. The privacy statement below has the details.")
+B.WJ=s([B.a8y,B.a9W,B.a79,B.a7l,B.aai,B.aaf,B.a7n,B.a7N],t.Wy)
 B.Fn=new A.f(0,-3)
-B.a8R=new A.f(0.14,18)
-B.aa3=new A.f(0.3,-1)
-B.a9d=new A.f(0.45,0)
-B.w_=s([B.Fn,B.a8R,B.aa3,B.a9d,B.an],t.f)
+B.a8T=new A.f(0.14,18)
+B.aa4=new A.f(0.3,-1)
+B.a9e=new A.f(0.45,0)
+B.w_=s([B.Fn,B.a8T,B.aa4,B.a9e,B.an],t.f)
 B.Ja=new A.pE(3,"movie")
 B.Jb=new A.pE(4,"sonification")
-B.WM=s([B.rp,B.rq,B.rr,B.Ja,B.Jb],A.a1("r<pE>"))
+B.WN=s([B.rp,B.rq,B.rr,B.Ja,B.Jb],A.a1("r<pE>"))
 B.fL=new A.dB(7,"wow")
-B.a87=new A.f(B.fL,2400)
+B.a88=new A.f(B.fL,2400)
 B.kQ=new A.dB(14,"dance")
-B.a82=new A.f(B.kQ,3000)
+B.a83=new A.f(B.kQ,3000)
 B.kR=new A.dB(16,"danceTwist")
-B.a83=new A.f(B.kR,3000)
-B.w0=s([B.a87,B.a82,B.a83],t._B)
+B.a84=new A.f(B.kR,3000)
+B.w0=s([B.a88,B.a83,B.a84],t._B)
 B.By=new A.i(0,2)
 B.Ky=new A.dv(0.75,B.by,B.tM,B.By,1.5)
-B.WQ=s([B.Ky],t.e)
-B.a9H=new A.f(0.08,-4)
-B.a9i=new A.f(0.22,62)
+B.WR=s([B.Ky],t.e)
+B.a9I=new A.f(0.08,-4)
+B.a9j=new A.f(0.22,62)
 B.aan=new A.f(0.36,8)
-B.a9X=new A.f(0.46,-3)
+B.a9Y=new A.f(0.46,-3)
 B.a6q=new A.f(0.54,0)
-B.w1=s([B.ac,B.a9H,B.a9i,B.aan,B.a9X,B.a6q,B.an],t.f)
+B.w1=s([B.ac,B.a9I,B.a9j,B.aan,B.a9Y,B.a6q,B.an],t.f)
 B.hT=s([B.e3,B.cI,B.iU,B.iV,B.ms],t.QP)
 B.aaq=new A.bv(0,0,0)
 B.aas=new A.bv(2600,-1,0.1)
@@ -121163,52 +121163,52 @@ B.Fi=new A.qU(1,"loading")
 B.kW=new A.qU(2,"buffering")
 B.pn=new A.qU(3,"ready")
 B.Fj=new A.qU(4,"completed")
-B.X1=s([B.eE,B.Fi,B.kW,B.pn,B.Fj],A.a1("r<qU>"))
-B.X2=s(["nl","en"],t.s)
-B.a7j=new A.f("Wat Pompie bewaart","Alleen op dit toestel: de leeftijd en taal die je koos, welke woorden je kind heeft geoefend en hoeveel er is gespeeld. Dit verlaat het toestel nooit.")
-B.a9F=new A.f("Wat Pompie niet doet","Pompie heeft geen accounts, geen advertenties, geen tracking en geen statistieken. Pompie verstuurt geen gegevens en deelt niets met anderen.")
-B.a95=new A.f("Toegang op je toestel","Pompie vraagt geen toegang tot camera, microfoon, foto's, contacten of locatie.")
-B.a8E=new A.f("Gegevens wissen","\u201cVoortgang wissen\u201d in de ouderhoek wist de voortgang van je kind. Pompie van je toestel verwijderen wist alles wat Pompie bewaart. De eigen back-up van je telefoon (iCloud of Google) kan een kopie van dat bestand bewaren, zodat de voortgang op een nieuwe telefoon terugkomt; Pompie zelf ontvangt het nooit.")
-B.a89=new A.f("Kinderen","Pompie is gemaakt voor kinderen van 3 tot 6 jaar. De ouderhoek zit achter een eenvoudige som die je moet oplossen, zodat kinderen er niet per ongeluk in komen.")
+B.X2=s([B.eE,B.Fi,B.kW,B.pn,B.Fj],A.a1("r<qU>"))
+B.X3=s(["nl","en"],t.s)
+B.a7k=new A.f("Wat Pompie bewaart","Alleen op dit toestel: de leeftijd en taal die je koos, welke woorden je kind heeft geoefend en hoeveel er is gespeeld. Dit verlaat het toestel nooit.")
+B.a9G=new A.f("Wat Pompie niet doet","Pompie heeft geen accounts, geen advertenties, geen tracking en geen statistieken. Pompie verstuurt geen gegevens en deelt niets met anderen.")
+B.a96=new A.f("Toegang op je toestel","Pompie vraagt geen toegang tot camera, microfoon, foto's, contacten of locatie.")
+B.a8G=new A.f("Gegevens wissen","\u201cVoortgang wissen\u201d in de ouderhoek wist de voortgang van je kind. Pompie van je toestel verwijderen wist alles wat Pompie bewaart. De eigen back-up van je telefoon (iCloud of Google) kan een kopie van dat bestand bewaren, zodat de voortgang op een nieuwe telefoon terugkomt; Pompie zelf ontvangt het nooit.")
+B.a8a=new A.f("Kinderen","Pompie is gemaakt voor kinderen van 3 tot 6 jaar. De ouderhoek zit achter een eenvoudige som die je moet oplossen, zodat kinderen er niet per ongeluk in komen.")
 B.a78=new A.f("Vragen","Mail naar hello@pompieworld.com.")
-B.X3=s([B.a7j,B.a9F,B.a95,B.a8E,B.a89,B.a78],t.Wy)
-B.X4=s(["maandag","dinsdag","woensdag","donderdag","vrijdag","zaterdag","zondag"],t.s)
+B.X4=s([B.a7k,B.a9G,B.a96,B.a8G,B.a8a,B.a78],t.Wy)
+B.X5=s(["maandag","dinsdag","woensdag","donderdag","vrijdag","zaterdag","zondag"],t.s)
 B.kt=new A.mz(0,"off")
 B.B2=new A.mz(1,"one")
 B.B3=new A.mz(2,"all")
-B.X5=s([B.kt,B.B2,B.B3],A.a1("r<mz>"))
+B.X6=s([B.kt,B.B2,B.B3],A.a1("r<mz>"))
 B.aaK=new A.bv(1,0.93,35)
 B.aaM=new A.bv(0.93,1.07,65)
-B.X7=s([B.aaK,B.aaM],t.bi)
+B.X8=s([B.aaK,B.aaM],t.bi)
 B.a6r=new A.f(0.18,0.96)
-B.a7o=new A.f(0.5,1.015)
-B.a79=new A.f(0.75,0.995)
+B.a7q=new A.f(0.5,1.015)
+B.a7a=new A.f(0.75,0.995)
 B.b6=new A.f(1,1)
-B.w2=s([B.aU,B.a6r,B.a7o,B.a79,B.b6],t.f)
+B.w2=s([B.aU,B.a6r,B.a7q,B.a7a,B.b6],t.f)
 B.Up=s([0.001200833568784504,0.002389694492170889,0.0002795742885861124],t.n)
 B.Wg=s([0.0005891086651375999,0.0029785502573438758,0.0003270666104008398],t.n)
 B.UJ=s([0.00010146692491640572,0.0005364214359186694,0.0032979401770712076],t.n)
-B.Xd=s([B.Up,B.Wg,B.UJ],t.zg)
-B.a6z=new A.f("What Pompie keeps","Only on this device: the age and language you chose, which words your child has practised and how much was played. This never leaves the device.")
-B.a9w=new A.f("What Pompie does not do","Pompie has no accounts, no ads, no tracking and no analytics. Pompie sends no data and shares nothing with anyone.")
-B.a7X=new A.f("Access on your device","Pompie does not ask for access to the camera, microphone, photos, contacts or location.")
+B.Xe=s([B.Up,B.Wg,B.UJ],t.zg)
+B.a6z=new A.f("What Pompie keeps","Only on this device: the age and language you chose, which words your child has practiced and how much was played. This never leaves the device.")
+B.a9x=new A.f("What Pompie does not do","Pompie has no accounts, no ads, no tracking and no analytics. Pompie sends no data and shares nothing with anyone.")
+B.a7Y=new A.f("Access on your device","Pompie does not ask for access to the camera, microphone, photos, contacts or location.")
 B.a6k=new A.f("Deleting data","\u201cReset progress\u201d in the parents\u2019 corner clears your child\u2019s progress. Removing Pompie from your device clears everything Pompie keeps. Your phone\u2019s own backup (iCloud or Google) may hold a copy of that file, so progress can come back on a new phone; Pompie itself never receives it.")
-B.a9s=new A.f("Children","Pompie is made for children aged 3 to 6. The parents\u2019 corner sits behind a simple sum you have to answer, so children do not end up there by accident.")
-B.a7R=new A.f("Questions","Write to hello@pompieworld.com.")
-B.Xe=s([B.a6z,B.a9w,B.a7X,B.a6k,B.a9s,B.a7R],t.Wy)
-B.Xf=s([45,95,45,20,45,90,45,45,45],t.n)
-B.Xg=s([120,120,20,45,20,15,20,120,120],t.n)
+B.a9t=new A.f("Children","Pompie is made for children aged 3 to 6. The parents\u2019 corner sits behind a simple sum you have to answer, so children do not end up there by accident.")
+B.a7S=new A.f("Questions","Write to hello@pompieworld.com.")
+B.Xf=s([B.a6z,B.a9x,B.a7Y,B.a6k,B.a9t,B.a7S],t.Wy)
+B.Xg=s([45,95,45,20,45,90,45,45,45],t.n)
+B.Xh=s([120,120,20,45,20,15,20,120,120],t.n)
 B.ahk=new A.jX(!0,0,0,0,0)
-B.Xh=s([B.ahk],t.FQ)
-B.a7G=new A.f(0.18,1.03)
+B.Xi=s([B.ahk],t.FQ)
+B.a7H=new A.f(0.18,1.03)
 B.pr=new A.f(0.5,0.99)
-B.a8x=new A.f(0.75,1.005)
-B.w3=s([B.aU,B.a7G,B.pr,B.a8x,B.b6],t.f)
+B.a8z=new A.f(0.75,1.005)
+B.w3=s([B.aU,B.a7H,B.pr,B.a8z,B.b6],t.f)
 B.dT=new A.Ar(0,"butt")
 B.dm=new A.Ar(1,"round")
 B.aha=new A.Ar(2,"square")
-B.Xi=s([B.dT,B.dm,B.aha],A.a1("r<Ar>"))
-B.Xk=s(["sch","ch"],t.s)
+B.Xj=s([B.dT,B.dm,B.aha],A.a1("r<Ar>"))
+B.Xl=s(["sch","ch"],t.s)
 B.fy=new A.jH(0,"controlModifier")
 B.fz=new A.jH(1,"shiftModifier")
 B.fA=new A.jH(2,"altModifier")
@@ -121239,35 +121239,35 @@ B.a0r={d:0,t:1}
 B.aev=new A.ar(B.a0r,2,t.M)
 B.a0x={g:0,k:1}
 B.adR=new A.ar(B.a0x,2,t.M)
-B.Xm=s([B.aeo,B.aee,B.adp,B.aej,B.ad3,B.aex,B.adJ,B.adK,B.aev,B.adR],t.Bu)
+B.Xn=s([B.aeo,B.aee,B.adp,B.aej,B.ad3,B.aex,B.adJ,B.adK,B.aev,B.adR],t.Bu)
 B.ub=new A.hE("wit","white",4,"white")
 B.ab3=new A.de(["horse","white",B.ub,"horse"])
 B.Pu=new A.hE("zwart","black",5,"black")
-B.abp=new A.de(["horse","black",B.Pu,"horse"])
+B.abq=new A.de(["horse","black",B.Pu,"horse"])
 B.n9=new A.hE("bruin","brown",3,"brown")
-B.abd=new A.de(["horse","brown",B.n9,"horse"])
+B.abc=new A.de(["horse","brown",B.n9,"horse"])
 B.Pt=new A.hE("roze","pink",7,"pink")
 B.abt=new A.de(["pig",null,B.Pt,"pig"])
 B.hz=new A.hE("geel","yellow",1,"yellow")
-B.abq=new A.de(["chick",null,B.hz,"chick"])
-B.w5=s([B.ab3,B.abp,B.abd,B.abt,B.abq],t.aU)
+B.abr=new A.de(["chick",null,B.hz,"chick"])
+B.w5=s([B.ab3,B.abq,B.abc,B.abt,B.abr],t.aU)
 B.oF=s([!0,!1],t.HZ)
-B.VZ=s(["1","2","3"],t.s)
-B.VI=s(["4","5","6"],t.s)
-B.V8=s(["7","8","9"],t.s)
-B.Xo=s([B.VZ,B.VI,B.V8],A.a1("r<P<h>>"))
+B.W_=s(["1","2","3"],t.s)
+B.VJ=s(["4","5","6"],t.s)
+B.V7=s(["7","8","9"],t.s)
+B.Xp=s([B.W_,B.VJ,B.V7],A.a1("r<P<h>>"))
 B.h1=new A.p7(0,"fresh")
 B.eO=new A.p7(1,"learning")
 B.dw=new A.p7(2,"almost")
 B.dZ=new A.p7(3,"known")
 B.h2=new A.p7(4,"secure")
-B.Xp=s([B.h1,B.eO,B.dw,B.dZ,B.h2],A.a1("r<p7>"))
+B.Xq=s([B.h1,B.eO,B.dw,B.dZ,B.h2],A.a1("r<p7>"))
 B.Oz=new A.C(0.14901960784313725,0,0,0,B.h)
 B.pd=new A.i(0,3)
 B.KA=new A.dv(0,B.by,B.Oz,B.pd,8)
 B.Pp=new A.C(0.058823529411764705,0,0,0,B.h)
 B.KB=new A.dv(0,B.by,B.Pp,B.pd,1)
-B.Xq=s([B.KA,B.KB],t.e)
+B.Xr=s([B.KA,B.KB],t.e)
 B.a0Z={car:0,suv:1,taxi:2,policecar:3,ambulance:4}
 B.aen=new A.ar(B.a0Z,5,t.M)
 B.a_B={bus:0,van:1,truck:2}
@@ -121410,7 +121410,7 @@ B.a16={swimsuit:0,bikini:1}
 B.adG=new A.ar(B.a16,2,t.M)
 B.a13={seal:0,otter:1}
 B.ad_=new A.ar(B.a13,2,t.M)
-B.Xr=s([B.aen,B.aez,B.ad2,B.aeg,B.adg,B.adr,B.aem,B.aet,B.adt,B.adl,B.ad1,B.adm,B.adw,B.adB,B.adk,B.ae3,B.aey,B.aef,B.ae7,B.adZ,B.adn,B.ad8,B.ae_,B.ae2,B.aeh,B.ad6,B.ade,B.ae0,B.adC,B.adi,B.ada,B.adb,B.adA,B.add,B.adH,B.ael,B.adc,B.ae9,B.aer,B.adu,B.aec,B.adE,B.adS,B.adO,B.adq,B.aea,B.adN,B.adM,B.ad7,B.adV,B.adP,B.ads,B.aew,B.aeq,B.adx,B.ae4,B.adh,B.adL,B.ad0,B.aei,B.adf,B.aep,B.adD,B.adT,B.aek,B.adz,B.adv,B.ady,B.ad5,B.adG,B.ad_],t.Bu)
+B.Xs=s([B.aen,B.aez,B.ad2,B.aeg,B.adg,B.adr,B.aem,B.aet,B.adt,B.adl,B.ad1,B.adm,B.adw,B.adB,B.adk,B.ae3,B.aey,B.aef,B.ae7,B.adZ,B.adn,B.ad8,B.ae_,B.ae2,B.aeh,B.ad6,B.ade,B.ae0,B.adC,B.adi,B.ada,B.adb,B.adA,B.add,B.adH,B.ael,B.adc,B.ae9,B.aer,B.adu,B.aec,B.adE,B.adS,B.adO,B.adq,B.aea,B.adN,B.adM,B.ad7,B.adV,B.adP,B.ads,B.aew,B.aeq,B.adx,B.ae4,B.adh,B.adL,B.ad0,B.aei,B.adf,B.aep,B.adD,B.adT,B.aek,B.adz,B.adv,B.ady,B.ad5,B.adG,B.ad_],t.Bu)
 B.ap8=new A.t(!1,null,!1,!1,"wei","meadow","de",null,null)
 B.a6c=new A.f(40,70)
 B.a4k=new A.f(120,58)
@@ -121418,8 +121418,8 @@ B.a5g=new A.f(200,70)
 B.a6L=new A.f(80,104)
 B.a4Q=new A.f(170,100)
 B.a5C=new A.f(246,100)
-B.WY=s([B.a6c,B.a4k,B.a5g,B.a6L,B.a4Q,B.a5C],t.f)
-B.PM=new A.ec(null,!1,"meadow","nature","cow","pig",B.ap8,"Zet","Put","in","in",30,372,330,210,B.WY,84)
+B.WZ=s([B.a6c,B.a4k,B.a5g,B.a6L,B.a4Q,B.a5C],t.f)
+B.PM=new A.ec(null,!1,"meadow","nature","cow","pig",B.ap8,"Zet","Put","in","in",30,372,330,210,B.WZ,84)
 B.arE=new A.t(!1,null,!1,!1,"modder","mud","de",null,null)
 B.a6m=new A.f(52,72)
 B.a4l=new A.f(124,64)
@@ -121447,16 +121447,16 @@ B.a5u=new A.f(222,64)
 B.a6J=new A.f(78,78)
 B.a4o=new A.f(128,80)
 B.a4W=new A.f(178,78)
-B.X9=s([B.a5Z,B.a6w,B.a6Z,B.a4n,B.a4I,B.a55,B.a5u,B.a6J,B.a4o,B.a4W],t.f)
-B.Pz=new A.ec(null,!1,"candles","home","candle","spoon",B.I5,"Zet","Put","op","on",45,376,300,220,B.X9,44)
+B.Xa=s([B.a5Z,B.a6w,B.a6Z,B.a4n,B.a4I,B.a55,B.a5u,B.a6J,B.a4o,B.a4W],t.f)
+B.Pz=new A.ec(null,!1,"candles","home","candle","spoon",B.I5,"Zet","Put","op","on",45,376,300,220,B.Xa,44)
 B.aqP=new A.t(!1,null,!1,!1,"waslijn","washing line","de",null,null)
 B.a5Q=new A.f(28,50)
 B.a6I=new A.f(78,60)
 B.a4u=new A.f(133,63)
 B.a52=new A.f(188,60)
 B.Fp=new A.f(238,50)
-B.WZ=s([B.a5Q,B.a6I,B.a4u,B.a52,B.Fp],t.f)
-B.PQ=new A.ec(null,!1,"line","home","socks","cup",B.aqP,"Hang","Hang","aan","on",30,380,330,210,B.WZ,64)
+B.X_=s([B.a5Q,B.a6I,B.a4u,B.a52,B.Fp],t.f)
+B.PQ=new A.ec(null,!1,"line","home","socks","cup",B.aqP,"Hang","Hang","aan","on",30,380,330,210,B.X_,64)
 B.asp=new A.t(!1,null,!1,!1,"bed","bed","het",null,null)
 B.a6d=new A.f(40,74)
 B.a7_=new A.f(96,70)
@@ -121474,8 +121474,8 @@ B.a4K=new A.f(164,44)
 B.a5I=new A.f(24,-12)
 B.a6Y=new A.f(94,-12)
 B.a4M=new A.f(164,-12)
-B.Vq=s([B.a5G,B.a6W,B.a4J,B.a5H,B.a6X,B.a4K,B.a5I,B.a6Y,B.a4M],t.f)
-B.PF=new A.ec(null,!0,"truck","town","parcel","ball",B.atd,"Zet","Put","op","on",30,360,330,230,B.Vq,64)
+B.Vr=s([B.a5G,B.a6W,B.a4J,B.a5H,B.a6X,B.a4K,B.a5I,B.a6Y,B.a4M],t.f)
+B.PF=new A.ec(null,!0,"truck","town","parcel","ball",B.atd,"Zet","Put","op","on",30,360,330,230,B.Vr,64)
 B.atj=new A.t(!1,null,!1,!1,"fietsenrek","bike rack","het",null,null)
 B.a4H=new A.f(15,90)
 B.a4h=new A.f(110,90)
@@ -121488,8 +121488,8 @@ B.a4m=new A.f(126,24)
 B.a5v=new A.f(226,34)
 B.a6F=new A.f(76,104)
 B.a4S=new A.f(176,104)
-B.VF=s([B.a5O,B.a4m,B.a5v,B.a6F,B.a4S],t.f)
-B.Px=new A.ec(null,!1,"sandholes","ocean","crab","shell",B.apC,"Zet","Put","in","in",35,372,320,220,B.VF,68)
+B.VG=s([B.a5O,B.a4m,B.a5v,B.a6F,B.a4S],t.f)
+B.Px=new A.ec(null,!1,"sandholes","ocean","crab","shell",B.apC,"Zet","Put","in","in",35,372,320,220,B.VG,68)
 B.atO=new A.t(!1,null,!1,!1,"ijsschots","ice floe","de",null,null)
 B.a6b=new A.f(40,62)
 B.a4a=new A.f(102,62)
@@ -121499,27 +121499,27 @@ B.a6E=new A.f(70,98)
 B.a4t=new A.f(132,98)
 B.a56=new A.f(194,98)
 B.a5J=new A.f(256,98)
-B.WT=s([B.a6b,B.a4a,B.a4L,B.a5w,B.a6E,B.a4t,B.a56,B.a5J],t.f)
-B.PB=new A.ec(null,!1,"icefloe","ocean","penguin","seal",B.atO,"Zet","Put","op","on",30,370,340,220,B.WT,56)
+B.WU=s([B.a6b,B.a4a,B.a4L,B.a5w,B.a6E,B.a4t,B.a56,B.a5J],t.f)
+B.PB=new A.ec(null,!1,"icefloe","ocean","penguin","seal",B.atO,"Zet","Put","op","on",30,370,340,220,B.WU,56)
 B.aql=new A.t(!0,null,!1,!1,"bloemen","flowers","de",null,null)
 B.a4p=new A.f(12,60)
-B.a7F=new A.f(81.6,42)
-B.a9v=new A.f(135.6,56)
+B.a7G=new A.f(81.6,42)
+B.a9w=new A.f(135.6,56)
 B.a5i=new A.f(204,40)
-B.a8Z=new A.f(253.2,58)
-B.a8e=new A.f(52.8,118)
-B.a9E=new A.f(104.4,114)
-B.aa6=new A.f(170.4,120)
+B.a90=new A.f(253.2,58)
+B.a8f=new A.f(52.8,118)
+B.a9F=new A.f(104.4,114)
+B.aa7=new A.f(170.4,120)
 B.a5t=new A.f(222,114)
-B.Uz=s([B.a4p,B.a7F,B.a9v,B.a5i,B.a8Z,B.a8e,B.a9E,B.aa6,B.a5t],t.f)
+B.Uz=s([B.a4p,B.a7G,B.a9w,B.a5i,B.a90,B.a8f,B.a9F,B.aa7,B.a5t],t.f)
 B.Py=new A.ec(null,!1,"flowers","nature","bee","butterfly",B.aql,"Zet","Put","op","on",35,362,320,234,B.Uz,44)
 B.as5=new A.t(!1,null,!1,!1,"kast","wardrobe","de",null,null)
 B.a6C=new A.f(70,52)
 B.a4g=new A.f(110,52)
 B.a4D=new A.f(150,52)
 B.a53=new A.f(190,52)
-B.X_=s([B.a6C,B.a4g,B.a4D,B.a53],t.f)
-B.PH=new A.ec(null,!1,"wardrobe","home","tshirt","cap",B.as5,"Hang","Hang","in","in",45,368,300,240,B.X_,52)
+B.X0=s([B.a6C,B.a4g,B.a4D,B.a53],t.f)
+B.PH=new A.ec(null,!1,"wardrobe","home","tshirt","cap",B.as5,"Hang","Hang","in","in",45,368,300,240,B.X0,52)
 B.aqz=new A.t(!1,null,!1,!1,"broodtrommel","lunch box","de",null,null)
 B.a5V=new A.f(30,62)
 B.a49=new A.f(100,62)
@@ -121542,16 +121542,16 @@ B.a4c=new A.f(108,122)
 B.a4F=new A.f(154,122)
 B.a5f=new A.f(200,122)
 B.a5D=new A.f(246,122)
-B.VU=s([B.a4P,B.a6v,B.a4d,B.a4G,B.a5h,B.a5F,B.a4O,B.a6u,B.a4c,B.a4F,B.a5f,B.a5D],t.f)
-B.PG=new A.ec(null,!1,"eggbox","picnic","egg","potato",B.ar6,"Leg","Put","in","in",40,380,310,220,B.VU,48)
+B.VV=s([B.a4P,B.a6v,B.a4d,B.a4G,B.a5h,B.a5F,B.a4O,B.a6u,B.a4c,B.a4F,B.a5f,B.a5D],t.f)
+B.PG=new A.ec(null,!1,"eggbox","picnic","egg","potato",B.ar6,"Leg","Put","in","in",40,380,310,220,B.VV,48)
 B.apL=new A.t(!1,null,!1,!1,"zandkasteel","sand castle","het",null,null)
 B.a6f=new A.f(41,30)
 B.a4w=new A.f(136,0)
 B.a5z=new A.f(231,30)
 B.a6G=new A.f(76,92)
 B.a50=new A.f(186,92)
-B.WS=s([B.a6f,B.a4w,B.a5z,B.a6G,B.a50],t.f)
-B.PN=new A.ec(null,!1,"sandcastle","ocean","shell","crab",B.apL,"Leg","Put","op","on",35,370,320,230,B.WS,48)
+B.WT=s([B.a6f,B.a4w,B.a5z,B.a6G,B.a50],t.f)
+B.PN=new A.ec(null,!1,"sandcastle","ocean","shell","crab",B.apL,"Leg","Put","op","on",35,370,320,230,B.WT,48)
 B.I7=new A.t(!1,null,!1,!1,"zee","sea","de",null,null)
 B.a6g=new A.f(46,46)
 B.a4j=new A.f(116,32)
@@ -121563,15 +121563,15 @@ B.a5l=new A.f(206,116)
 B.a60=new A.f(36,146)
 B.a4b=new A.f(106,156)
 B.a4T=new A.f(176,156)
-B.Xx=s([B.a6g,B.a4j,B.a5_,B.a5E,B.a6y,B.a4z,B.a5l,B.a60,B.a4b,B.a4T],t.f)
-B.PP=new A.ec("orange",!1,"underwater","ocean","fish","crab",B.I7,"Doe","Put","in","in",25,360,340,240,B.Xx,48)
+B.Xy=s([B.a6g,B.a4j,B.a5_,B.a5E,B.a6y,B.a4z,B.a5l,B.a60,B.a4b,B.a4T],t.f)
+B.PP=new A.ec("orange",!1,"underwater","ocean","fish","crab",B.I7,"Doe","Put","in","in",25,360,340,240,B.Xy,48)
 B.a5o=new A.f(20,16)
 B.a4r=new A.f(130,8)
 B.a5B=new A.f(240,16)
 B.a6D=new A.f(70,92)
 B.a54=new A.f(190,96)
-B.VB=s([B.a5o,B.a4r,B.a5B,B.a6D,B.a54],t.f)
-B.PA=new A.ec("dry",!1,"sea","ocean","sailboat","duck",B.I7,"Zet","Put","op","on",25,380,340,220,B.VB,80)
+B.VC=s([B.a5o,B.a4r,B.a5B,B.a6D,B.a54],t.f)
+B.PA=new A.ec("dry",!1,"sea","ocean","sailboat","duck",B.I7,"Zet","Put","op","on",25,380,340,220,B.VC,80)
 B.apK=new A.t(!1,null,!1,!1,"blad","leaf","het",null,null)
 B.a6l=new A.f(50,64)
 B.a4e=new A.f(110,34)
@@ -121582,8 +121582,8 @@ B.a4i=new A.f(114,156)
 B.a4U=new A.f(176,158)
 B.a5A=new A.f(234,130)
 B.a4B=new A.f(150,100)
-B.UR=s([B.a6l,B.a4e,B.a4V,B.Fp,B.a5K,B.a6n,B.a4i,B.a4U,B.a5A,B.a4B],t.f)
-B.PL=new A.ec(null,!1,"leaf","nature","ladybug","bee",B.apK,"Zet","Put","op","on",30,364,330,230,B.UR,40)
+B.UQ=s([B.a6l,B.a4e,B.a4V,B.Fp,B.a5K,B.a6n,B.a4i,B.a4U,B.a5A,B.a4B],t.f)
+B.PL=new A.ec(null,!1,"leaf","nature","ladybug","bee",B.apK,"Zet","Put","op","on",30,364,330,230,B.UQ,40)
 B.apW=new A.t(!1,null,!1,!1,"koelkast","fridge","de",null,null)
 B.a6e=new A.f(40,92)
 B.a6Q=new A.f(88,92)
@@ -121591,8 +121591,8 @@ B.a4y=new A.f(136,92)
 B.a67=new A.f(40,158)
 B.a6P=new A.f(88,158)
 B.a4x=new A.f(136,158)
-B.W_=s([B.a6e,B.a6Q,B.a4y,B.a67,B.a6P,B.a4x],t.f)
-B.PC=new A.ec(null,!1,"fridge","picnic","juicebox","ball",B.apW,"Zet","Put","in","in",40,356,310,250,B.W_,52)
+B.W0=s([B.a6e,B.a6Q,B.a4y,B.a67,B.a6P,B.a4x],t.f)
+B.PC=new A.ec(null,!1,"fridge","picnic","juicebox","ball",B.apW,"Zet","Put","in","in",40,356,310,250,B.W0,52)
 B.arM=new A.t(!1,null,!1,!1,"strand","beach","het",null,null)
 B.a5W=new A.f(30,80)
 B.a4q=new A.f(130,70)
@@ -121601,8 +121601,8 @@ B.a6M=new A.f(80,134)
 B.a4X=new A.f(180,134)
 B.Vf=s([B.a5W,B.a4q,B.a5y,B.a6M,B.a4X],t.f)
 B.PI=new A.ec(null,!1,"beach","ocean","seal","crab",B.arM,"Zet","Put","op","on",25,374,340,220,B.Vf,76)
-B.Xu=s([B.PM,B.PJ,B.PE,B.Pz,B.PQ,B.PD,B.PF,B.PK,B.Px,B.PB,B.Py,B.PH,B.PO,B.PG,B.PN,B.PP,B.PA,B.PL,B.PC,B.PI],t.Yy)
-B.Xv=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
+B.Xv=s([B.PM,B.PJ,B.PE,B.Pz,B.PQ,B.PD,B.PF,B.PK,B.Px,B.PB,B.Py,B.PH,B.PO,B.PG,B.PN,B.PP,B.PA,B.PL,B.PC,B.PI],t.Yy)
+B.Xw=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
 B.oj=new A.iT(100)
 B.S4=new A.iT(200)
 B.S5=new A.iT(300)
@@ -121617,20 +121617,20 @@ B.iD=new A.As(1,"round")
 B.ahe=new A.As(2,"bevel")
 B.Xz=s([B.dU,B.iD,B.ahe],A.a1("r<As>"))
 B.XA=s([0.015176349177441876,0.045529047532325624,0.07588174588720938,0.10623444424209313,0.13658714259697685,0.16693984095186062,0.19729253930674434,0.2276452376616281,0.2579979360165119,0.28835063437139563,0.3188300904430532,0.350925934958123,0.3848314933096426,0.42057480301049466,0.458183274052838,0.4976837250274023,0.5391024159806381,0.5824650784040898,0.6277969426914107,0.6751227633498623,0.7244668422128921,0.775853049866786,0.829304845476233,0.8848452951698498,0.942497089126609,1.0022825574869039,1.0642236851973577,1.1283421258858297,1.1946592148522128,1.2631959812511864,1.3339731595349034,1.407011200216447,1.4823302800086415,1.5599503113873272,1.6398909516233677,1.7221716113234105,1.8068114625156377,1.8938294463134073,1.9832442801866852,2.075074464868551,2.1693382909216234,2.2660538449872063,2.36523901573795,2.4669114995532007,2.5710888059345764,2.6777882626779785,2.7870270208169257,2.898822059350997,3.0131901897720907,3.1301480604002863,3.2497121605402226,3.3718988244681087,3.4967242352587946,3.624204428461639,3.754355295633311,3.887192587735158,4.022731918402185,4.160988767090289,4.301978482107941,4.445716283538092,4.592217266055746,4.741496401646282,4.893568542229298,5.048448422192488,5.20615066083972,5.3666897647573375,5.5300801301023865,5.696336044816294,5.865471690767354,6.037501145825082,6.212438385869475,6.390297286737924,6.571091626112461,6.7548350853498045,6.941541251256611,7.131223617812143,7.323895587840543,7.5195704746346665,7.7182615035334345,7.919981813454504,8.124744458384042,8.332562408825165,8.543448553206703,8.757415699253682,8.974476575321063,9.194643831691977,9.417930041841839,9.644347703669503,9.873909240696694,10.106627003236781,10.342513269534024,10.58158024687427,10.8238400726681,11.069304815507364,11.317986476196008,11.569896988756009,11.825048221409341,12.083451977536606,12.345119996613247,12.610063955123938,12.878295467455942,13.149826086772048,13.42466730586372,13.702830557985108,13.984327217668513,14.269168601521828,14.55736596900856,14.848930523210871,15.143873411576273,15.44220572664832,15.743938506781891,16.04908273684337,16.35764934889634,16.66964922287304,16.985093187232053,17.30399201960269,17.62635644741625,17.95219714852476,18.281524751807332,18.614349837764564,18.95068293910138,19.290534541298456,19.633915083172692,19.98083495742689,20.331304511189067,20.685334046541502,21.042933821039977,21.404114048223256,21.76888489811322,22.137256497705877,22.50923893145328,22.884842241736916,23.264076429332462,23.6469514538663,24.033477234264016,24.42366364919083,24.817520537484558,25.21505769858089,25.61628489293138,26.021211842414342,26.429848230738664,26.842203703840827,27.258287870275353,27.678110301598522,28.10168053274597,28.529008062403893,28.96010235337422,29.39497283293396,29.83362889318845,30.276079891419332,30.722335150426627,31.172403958865512,31.62629557157785,32.08401920991837,32.54558406207592,33.010999283389665,33.4802739966603,33.953417292456834,34.430438229418264,34.911345834551085,35.39614910352207,35.88485700094671,36.37747846067349,36.87402238606382,37.37449765026789,37.87891309649659,38.38727753828926,38.89959975977785,39.41588851594697,39.93615253289054,40.460400508064545,40.98864111053629,41.520882981230194,42.05713473317016,42.597404951718396,43.141702194811224,43.6900349931913,44.24241185063697,44.798841244188324,45.35933162437017,45.92389141541209,46.49252901546552,47.065252796817916,47.64207110610409,48.22299226451468,48.808024568002054,49.3971762874833,49.9904556690408,50.587870934119984,51.189430279724725,51.79514187861014,52.40501387947288,53.0190544071392,53.637271562750364,54.259673423945976,54.88626804504493,55.517063457223934,56.15206766869424,56.79128866487574,57.43473440856916,58.08241284012621,58.734331877617365,59.39049941699807,60.05092333227251,60.715611475655585,61.38457167773311,62.057811747619894,62.7353394731159,63.417162620860914,64.10328893648692,64.79372614476921,65.48848194977529,66.18756403501224,66.89098006357258,67.59873767827808,68.31084450182222,69.02730813691093,69.74813616640164,70.47333615344107,71.20291564160104,71.93688215501312,72.67524319850172,73.41800625771542,74.16517879925733,74.9167682708136,75.67278210128072,76.43322770089146,77.1981124613393,77.96744375590167,78.74122893956174,79.51947534912904,80.30219030335869,81.08938110306934,81.88105503125999,82.67721935322541,83.4778813166706,84.28304815182372,85.09272707154808,85.90692527145302,86.72564993000343,87.54890820862819,88.3767072518277,89.2090541872801,90.04595612594655,90.88742016217518,91.73345337380438,92.58406282226491,93.43925555268066,94.29903859396902,95.16341895893969,96.03240364439274,96.9059996312159,97.78421388448044,98.6670533535366,99.55452497210776],t.n)
-B.a96=new A.f(0.7078,8.3194)
-B.a7v=new A.f(0.7895,2.4523)
-B.aab=new A.f(0.8379,1.8528)
+B.a97=new A.f(0.7078,8.3194)
+B.a7x=new A.f(0.7895,2.4523)
+B.aac=new A.f(0.8379,1.8528)
 B.a6B=new A.f(0.8701,1.6891)
-B.a8I=new A.f(0.8932,1.5806)
-B.a7c=new A.f(0.9107,1.5043)
-B.a7q=new A.f(0.9244,1.447)
-B.a7k=new A.f(0.9355,1.4037)
-B.a8K=new A.f(0.9448,1.3701)
+B.a8K=new A.f(0.8932,1.5806)
+B.a7d=new A.f(0.9107,1.5043)
+B.a7s=new A.f(0.9244,1.447)
+B.a7m=new A.f(0.9355,1.4037)
+B.a8M=new A.f(0.9448,1.3701)
 B.a59=new A.f(0.9526,1.3431)
-B.a8b=new A.f(0.9594,1.3212)
-B.a8N=new A.f(0.9653,1.3032)
-B.a9r=new A.f(0.9705,1.288)
-B.w7=s([B.a96,B.a7v,B.aab,B.a6B,B.a8I,B.a7c,B.a7q,B.a7k,B.a8K,B.a59,B.a8b,B.a8N,B.a9r],t.f)
+B.a8c=new A.f(0.9594,1.3212)
+B.a8P=new A.f(0.9653,1.3032)
+B.a9s=new A.f(0.9705,1.288)
+B.w7=s([B.a97,B.a7x,B.aac,B.a6B,B.a8K,B.a7d,B.a7s,B.a7m,B.a8M,B.a59,B.a8c,B.a8P,B.a9s],t.f)
 B.XC=new A.FV(null,null,null,null)
 B.XE=new A.qD("und",null,null)
 B.p=new A.FX(0,"ignored")
@@ -121673,12 +121673,12 @@ B.ab_=new A.bv(0.765,817,1.83)
 B.aaT=new A.bv(0.55,412,1.4)
 B.aaZ=new A.bv(0.875,560,1.64)
 B.Za=new A.aL(B.Bv,[B.aaP,B.aaF,B.ab_,B.aaT,B.aaZ],A.a1("aL<h,+(o,o,o)>"))
-B.X8=s(["spoon","teddy","toothbrush","cup","bed","chair","ball","bath","door","clock","sofa","window","basket","socks","shoe","coat","key","book","crayon","balloon","present","drum","toilet","soap","teapot","tshirt","trousers","dress","cap","hat","gloves","scarf","backpack","brolly","tv","phone","lamp","candle","alarmclock","scissors","pencil","paintbrush","puzzle","yoyo","bowl","pan","sponge","broom","plant","bin","boot","handbag","crown","bow","plaster","mirror","toiletroll","yarn","magnet","hammer","saw","ladder","suitcase","parcel","camera","laptop","torch","lock","basketball","paint","sled","iceskate","rollerskate","guitar","trumpet","piano","flute","bell","microphone","dice"],t.s)
-B.VA=s(["bus","bike","car","shop","house","trafficlight","fireengine","policecar","ambulance","taxi","truck","train","plane","helicopter","kickscooter","motorbike","school","hospital","postbox","slide","ferriswheel","van","skateboard","rocket","petrolpump","trolley","castle","circustent","carousel","moped","wheelchair"],t.s)
-B.V4=s(["cow","sheep","goat","pig","chick","duck","horse","cat","dog","rabbit","frog","owl","hedgehog","mouse","fox","bee","tree","flower","butterfly","snail","ladybug","mushroom","hen","rooster","tractor","deer","squirrel","bird","swan","worm","ant","sunflower","turkey","goose","pigeon","eagle","caterpillar","beetle","bat","hamster","raccoon","beaver","bear","wolf","tulip","rose","firtree","seedling","clover","sun","moon","star","rainbow","snowman","bison","cricket","fly","christmastree","island","feather","fire","hut","planet","tent","volcano","log","lion","tiger","elephant","giraffe","zebra","monkey","gorilla","orangutan","hippo","rhino","crocodile","snake","lizard","parrot","flamingo","peacock","koala","kangaroo","sloth","camel","llama","leopard","dinosaur","cactus"],t.s)
+B.X9=s(["spoon","teddy","toothbrush","cup","bed","chair","ball","bath","door","clock","sofa","window","basket","socks","shoe","coat","key","book","crayon","balloon","present","drum","toilet","soap","teapot","tshirt","trousers","dress","cap","hat","gloves","scarf","backpack","brolly","tv","phone","lamp","candle","alarmclock","scissors","pencil","paintbrush","puzzle","yoyo","bowl","pan","sponge","broom","plant","bin","boot","handbag","crown","bow","plaster","mirror","toiletroll","yarn","magnet","hammer","saw","ladder","suitcase","parcel","camera","laptop","torch","lock","basketball","paint","sled","iceskate","rollerskate","guitar","trumpet","piano","flute","bell","microphone","dice"],t.s)
+B.VB=s(["bus","bike","car","shop","house","trafficlight","fireengine","policecar","ambulance","taxi","truck","train","plane","helicopter","kickscooter","motorbike","school","hospital","postbox","slide","ferriswheel","van","skateboard","rocket","petrolpump","trolley","castle","circustent","carousel","moped","wheelchair"],t.s)
+B.V3=s(["cow","sheep","goat","pig","chick","duck","horse","cat","dog","rabbit","frog","owl","hedgehog","mouse","fox","bee","tree","flower","butterfly","snail","ladybug","mushroom","hen","rooster","tractor","deer","squirrel","bird","swan","worm","ant","sunflower","turkey","goose","pigeon","eagle","caterpillar","beetle","bat","hamster","raccoon","beaver","bear","wolf","tulip","rose","firtree","seedling","clover","sun","moon","star","rainbow","snowman","bison","cricket","fly","christmastree","island","feather","fire","hut","planet","tent","volcano","log","lion","tiger","elephant","giraffe","zebra","monkey","gorilla","orangutan","hippo","rhino","crocodile","snake","lizard","parrot","flamingo","peacock","koala","kangaroo","sloth","camel","llama","leopard","dinosaur","cactus"],t.s)
 B.Uy=s(["sandwich","apple","banana","watermelon","cheese","bread","strawberry","cupcake","juice","icecream","grapes","pear","tangerine","cherries","lemon","pineapple","carrot","tomato","egg","pancake","biscuit","milk","honey","peach","kiwi","blueberries","melon","mango","coconut","avocado","broccoli","pickle","potato","corn","pepper","onion","lettuce","peas","butter","pizza","spaghetti","chips","burger","hotdog","popcorn","croissant","doughnut","cake","chocolate","lollipop","sweet","beans","juicebox","aubergine","garlic","olive","pretzel","salt"],t.s)
-B.Vu=s(["fish","shell","crab","octopus","boat","turtle","seal","bucket","whale","dolphin","umbrella","penguin","jellyfish","shark","pufferfish","lobster","shrimp","sailboat","ship","canoe","anchor","swimring","divingmask","kite","palmtree","squid","otter","coral","wave","beach","sunglasses","swimsuit","goggles","flipflop","bikini"],t.s)
-B.fr=new A.aL(B.Bv,[B.X8,B.VA,B.V4,B.Uy,B.Vu],t.AH)
+B.Vv=s(["fish","shell","crab","octopus","boat","turtle","seal","bucket","whale","dolphin","umbrella","penguin","jellyfish","shark","pufferfish","lobster","shrimp","sailboat","ship","canoe","anchor","swimring","divingmask","kite","palmtree","squid","otter","coral","wave","beach","sunglasses","swimsuit","goggles","flipflop","bikini"],t.s)
+B.fr=new A.aL(B.Bv,[B.X9,B.VB,B.V3,B.Uy,B.Vv],t.AH)
 B.Zb=new A.ca([B.fW,'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><path d="M0 88Q15 81 30 88T60 88T90 88T120 88V120H0Z" fill="#9AD3FB" opacity="0.92"/><path d="M10 98Q18 94 26 98M80 104Q88 100 96 104" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>',B.qt,'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><path d="M16 112L13 96M24 112V92M32 112L35 97" stroke="#6CB437" stroke-width="4" stroke-linecap="round"/></svg>',B.fV,'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><path d="M36 119Q46 113 56 119M70 119Q80 113 90 119" stroke="#9AD3FB" stroke-width="3" fill="none" stroke-linecap="round"/></svg>',B.fU,'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><circle cx="98" cy="20" r="16" fill="#FFFFFF" opacity="0.9"/><g fill="#4A6378" font-family="Fredoka, sans-serif" font-weight="500"><text x="88" y="27" font-size="14">z</text><text x="96" y="21" font-size="17">z</text><text x="104" y="14" font-size="12">z</text></g></svg>'],A.a1("ca<f6,h>"))
 B.a0b={animals:0}
 B.Zc=new A.aL(B.a0b,["animals.json"],t.li)
@@ -122236,8 +122236,8 @@ B.a3d=new A.c5("ball",B.R,null)
 B.agK=new A.di(B.a3d,150,372,66)
 B.a3k=new A.c5("cat",B.fU,null)
 B.agC=new A.di(B.a3k,236,352,92)
-B.WN=s([B.agS,B.agB,B.agH,B.agV,B.agI,B.agK,B.agC],t.uR)
-B.a7E=new A.f("assets/scenes/panel_home.svg",B.WN)
+B.WO=s([B.agS,B.agB,B.agH,B.agV,B.agI,B.agK,B.agC],t.uR)
+B.a7F=new A.f("assets/scenes/panel_home.svg",B.WO)
 B.a3w=new A.c5("shop",B.R,null)
 B.agF=new A.di(B.a3w,10,96,160)
 B.a3r=new A.c5("house",B.R,null)
@@ -122250,8 +122250,8 @@ B.a3c=new A.c5("ambulance",B.R,null)
 B.agG=new A.di(B.a3c,182,330,120)
 B.a3f=new A.c5("bike",B.R,null)
 B.agU=new A.di(B.a3f,112,238,72)
-B.Vp=s([B.agF,B.agX,B.agE,B.agN,B.agG,B.agU],t.uR)
-B.a5d=new A.f("assets/scenes/panel_town.svg",B.Vp)
+B.Vq=s([B.agF,B.agX,B.agE,B.agN,B.agG,B.agU],t.uR)
+B.a5d=new A.f("assets/scenes/panel_town.svg",B.Vq)
 B.a3g=new A.c5("boat",B.R,null)
 B.agz=new A.di(B.a3g,20,40,110)
 B.a3B=new A.c5("whale",B.R,null)
@@ -122267,7 +122267,7 @@ B.agJ=new A.di(B.a3v,130,380,60)
 B.a3o=new A.c5("crab",B.R,null)
 B.agy=new A.di(B.a3o,150,300,70)
 B.W4=s([B.agz,B.agM,B.agP,B.agO,B.agL,B.agJ,B.agy],t.uR)
-B.a7x=new A.f("assets/scenes/panel_beach.svg",B.W4)
+B.a7z=new A.f("assets/scenes/panel_beach.svg",B.W4)
 B.a3q=new A.c5("fence",B.R,null)
 B.agW=new A.di(B.a3q,14,96,110)
 B.a3j=new A.c5("cat",B.R,null)
@@ -122282,9 +122282,9 @@ B.a3l=new A.c5("chick",B.R,null)
 B.agR=new A.di(B.a3l,148,358,64)
 B.a3p=new A.c5("duck",B.fW,null)
 B.agT=new A.di(B.a3p,222,326,84)
-B.V5=s([B.agW,B.agQ,B.agD,B.agA,B.agY,B.agR,B.agT],t.uR)
-B.Fs=new A.f("assets/scenes/panel_farm.svg",B.V5)
-B.Zn=new A.aL(B.a11,[B.a7E,B.a5d,B.a7x,B.Fs],A.a1("aL<h,+(h,P<di>)>"))
+B.V4=s([B.agW,B.agQ,B.agD,B.agA,B.agY,B.agR,B.agT],t.uR)
+B.Fs=new A.f("assets/scenes/panel_farm.svg",B.V4)
+B.Zn=new A.aL(B.a11,[B.a7F,B.a5d,B.a7z,B.Fs],A.a1("aL<h,+(h,P<di>)>"))
 B.Zo=new A.ca([8,"\\b",9,"\\t",10,"\\n",11,"\\v",12,"\\f",13,"\\r",34,'\\"',39,"\\'",92,"\\\\"],t.TM)
 B.aaH=new A.bv(15,330,0.67)
 B.Vn=s([B.aaH],t.bi)
@@ -122367,39 +122367,39 @@ B.Zx=new A.ca([1,B.acn,2,B.act,268435456,B.acs,4,B.acz,8,B.acI,16,B.acm,32,B.acv
 B.a1n={apple:0,ball:1,balloon:2,banana:3,bath:4,bear:5,bed:6,bike:7,bird:8,biscuit:9,boat:10,book:11,bread:12,bucket:13,bus:14,cake:15,car:16,cat:17,chair:18,cheese:19,coat:20,cow:21,cup:22,dog:23,door:24,duck:25,egg:26,elephant:27,fish:28,flower:29,hat:30,hen:31,horse:32,house:33,icecream:34,juice:35,key:36,lamp:37,lion:38,milk:39,monkey:40,moon:41,mouse:42,phone:43,pig:44,plane:45,rabbit:46,sheep:47,shoe:48,socks:49,spoon:50,star:51,strawberry:52,sun:53,teddy:54,toothbrush:55,train:56,tree:57,trousers:58,truck:59,tv:60,ambulance:61,ant:62,backpack:63,beach:64,bee:65,boot:66,bowl:67,brolly:68,butterfly:69,candle:70,cap:71,carrot:72,cherries:73,chick:74,chips:75,chocolate:76,christmastree:77,clock:78,crab:79,crayon:80,crocodile:81,crown:82,cupcake:83,dolphin:84,dress:85,drum:86,fireengine:87,fox:88,frog:89,giraffe:90,gloves:91,goat:92,grapes:93,handbag:94,helicopter:95,kickscooter:96,kite:97,lemon:98,lollipop:99,motorbike:100,owl:101,paint:102,pan:103,pancake:104,pear:105,pencil:106,penguin:107,pizza:108,plaster:109,policecar:110,popcorn:111,present:112,puzzle:113,rainbow:114,rocket:115,rooster:116,sandwich:117,scarf:118,school:119,scissors:120,shark:121,shop:122,sled:123,slide:124,snail:125,snake:126,snowman:127,soap:128,sofa:129,sweet:130,taxi:131,tiger:132,toilet:133,tomato:134,tractor:135,trafficlight:136,tshirt:137,turtle:138,van:139,watermelon:140,whale:141,window:142,worm:143,zebra:144,alarmclock:145,anchor:146,basket:147,basketball:148,bat:149,beans:150,beetle:151,bikini:152,bin:153,bow:154,broccoli:155,broom:156,burger:157,butter:158,camel:159,camera:160,carousel:161,castle:162,caterpillar:163,circustent:164,corn:165,croissant:166,deer:167,dice:168,dinosaur:169,doughnut:170,feather:171,ferriswheel:172,fire:173,firtree:174,flamingo:175,flipflop:176,goggles:177,gorilla:178,guitar:179,hammer:180,hamster:181,hedgehog:182,hippo:183,honey:184,hospital:185,hotdog:186,hut:187,iceskate:188,island:189,jellyfish:190,juicebox:191,kangaroo:192,kiwi:193,koala:194,ladder:195,ladybug:196,laptop:197,lettuce:198,lobster:199,melon:200,microphone:201,mirror:202,moped:203,mushroom:204,octopus:205,onion:206,paintbrush:207,palmtree:208,parrot:209,peach:210,peas:211,pepper:212,piano:213,pickle:214,pigeon:215,pineapple:216,plant:217,postbox:218,potato:219,rhino:220,rollerskate:221,rose:222,sailboat:223,seal:224,shell:225,ship:226,skateboard:227,spaghetti:228,sponge:229,squid:230,squirrel:231,suitcase:232,sunflower:233,sunglasses:234,swan:235,swimring:236,swimsuit:237,tangerine:238,teapot:239,tent:240,trolley:241,trumpet:242,tulip:243,umbrella:244,wheelchair:245,wolf:246,yoyo:247,aubergine:248,avocado:249,beaver:250,bell:251,bison:252,blueberries:253,cactus:254,canoe:255,clover:256,coconut:257,coral:258,cricket:259,divingmask:260,eagle:261,flute:262,fly:263,garlic:264,goose:265,leopard:266,lizard:267,llama:268,lock:269,log:270,magnet:271,mango:272,olive:273,orangutan:274,otter:275,parcel:276,peacock:277,petrolpump:278,planet:279,pretzel:280,pufferfish:281,raccoon:282,salt:283,saw:284,seedling:285,shrimp:286,sloth:287,toiletroll:288,torch:289,turkey:290,volcano:291,wave:292,yarn:293}
 B.dd=new A.aL(B.a1n,[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4],t.eL)
 B.a_C={home:0,picnic:1,ocean:2,nature:3,town:4}
-B.abi=new A.de(["teddy",null,B.n9,"teddy"])
+B.abh=new A.de(["teddy",null,B.n9,"teddy"])
 B.ua=new A.hE("paars","purple",9,"purple")
 B.ab5=new A.de(["bed",null,B.ua,"bed"])
 B.jn=new A.hE("rood","red",0,"red")
 B.abs=new A.de(["clock",null,B.jn,"clock"])
 B.ab9=new A.de(["door",null,B.hz,"door"])
-B.u9=new A.hE("grijs","grey",6,"grey")
-B.abb=new A.de(["spoon",null,B.u9,"spoon"])
-B.W0=s([B.abi,B.ab5,B.abs,B.ab9,B.abb],t.aU)
-B.abn=new A.de(["apple",null,B.jn,"apple"])
+B.u9=new A.hE("grijs","gray",6,"grey")
+B.abi=new A.de(["spoon",null,B.u9,"spoon"])
+B.Vd=s([B.abh,B.ab5,B.abs,B.ab9,B.abi],t.aU)
+B.abo=new A.de(["apple",null,B.jn,"apple"])
 B.ab7=new A.de(["banana",null,B.hz,"banana"])
 B.ab4=new A.de(["grapes",null,B.ua,"grapes"])
-B.abf=new A.de(["bread",null,B.n9,"bread"])
-B.Va=s([B.abn,B.ab7,B.ab4,B.abf],t.aU)
-B.abc=new A.de(["crab",null,B.jn,"crab"])
+B.abe=new A.de(["bread",null,B.n9,"bread"])
+B.V9=s([B.abo,B.ab7,B.ab4,B.abe],t.aU)
+B.abb=new A.de(["crab",null,B.jn,"crab"])
 B.u8=new A.hE("blauw","blue",2,"blue")
 B.abk=new A.de(["whale",null,B.u8,"whale"])
 B.Ps=new A.hE("groen","green",8,"green")
-B.abg=new A.de(["turtle",null,B.Ps,"turtle"])
-B.abh=new A.de(["fish",null,B.hz,"fish"])
-B.abr=new A.de(["seal",null,B.u9,"seal"])
-B.Xy=s([B.abc,B.abk,B.abg,B.abh,B.abr],t.aU)
+B.abf=new A.de(["turtle",null,B.Ps,"turtle"])
+B.abg=new A.de(["fish",null,B.hz,"fish"])
+B.abn=new A.de(["seal",null,B.u9,"seal"])
+B.Vp=s([B.abb,B.abk,B.abf,B.abg,B.abn],t.aU)
 B.abm=new A.de(["car",null,B.jn,"car"])
 B.ab6=new A.de(["taxi",null,B.hz,"taxi"])
 B.ab8=new A.de(["suv",null,B.u8,"suv"])
 B.aba=new A.de(["ambulance",null,B.ub,"ambulance"])
-B.Xs=s([B.abm,B.ab6,B.ab8,B.aba],t.aU)
-B.Zy=new A.aL(B.a_C,[B.W0,B.Va,B.Xy,B.w5,B.Xs],A.a1("aL<h,P<+(h,h?,hE,h)>>"))
+B.Xt=s([B.abm,B.ab6,B.ab8,B.aba],t.aU)
+B.Zy=new A.aL(B.a_C,[B.Vd,B.V9,B.Vp,B.w5,B.Xt],A.a1("aL<h,P<+(h,h?,hE,h)>>"))
 B.a0Q={picnic:0,home:1,ocean:2,nature:3}
-B.WR=s(["apple","banana","pear","tangerine","lemon","peach"],t.s)
+B.WS=s(["apple","banana","pear","tangerine","lemon","peach"],t.s)
 B.W9=s(["ball"],t.s)
 B.Wd=s(["chick"],t.s)
-B.oV=new A.aL(B.a0Q,[B.WR,B.W9,B.bO,B.Wd],t.AH)
+B.oV=new A.aL(B.a0Q,[B.WS,B.W9,B.bO,B.Wd],t.AH)
 B.a1t={aliceblue:0,antiquewhite:1,aqua:2,aquamarine:3,azure:4,beige:5,bisque:6,black:7,blanchedalmond:8,blue:9,blueviolet:10,brown:11,burlywood:12,cadetblue:13,chartreuse:14,chocolate:15,coral:16,cornflowerblue:17,cornsilk:18,crimson:19,cyan:20,darkblue:21,darkcyan:22,darkgoldenrod:23,darkgray:24,darkgreen:25,darkgrey:26,darkkhaki:27,darkmagenta:28,darkolivegreen:29,darkorange:30,darkorchid:31,darkred:32,darksalmon:33,darkseagreen:34,darkslateblue:35,darkslategray:36,darkslategrey:37,darkturquoise:38,darkviolet:39,deeppink:40,deepskyblue:41,dimgray:42,dimgrey:43,dodgerblue:44,firebrick:45,floralwhite:46,forestgreen:47,fuchsia:48,gainsboro:49,ghostwhite:50,gold:51,goldenrod:52,gray:53,grey:54,green:55,greenyellow:56,honeydew:57,hotpink:58,indianred:59,indigo:60,ivory:61,khaki:62,lavender:63,lavenderblush:64,lawngreen:65,lemonchiffon:66,lightblue:67,lightcoral:68,lightcyan:69,lightgoldenrodyellow:70,lightgray:71,lightgreen:72,lightgrey:73,lightpink:74,lightsalmon:75,lightseagreen:76,lightskyblue:77,lightslategray:78,lightslategrey:79,lightsteelblue:80,lightyellow:81,lime:82,limegreen:83,linen:84,magenta:85,maroon:86,mediumaquamarine:87,mediumblue:88,mediumorchid:89,mediumpurple:90,mediumseagreen:91,mediumslateblue:92,mediumspringgreen:93,mediumturquoise:94,mediumvioletred:95,midnightblue:96,mintcream:97,mistyrose:98,moccasin:99,navajowhite:100,navy:101,oldlace:102,olive:103,olivedrab:104,orange:105,orangered:106,orchid:107,palegoldenrod:108,palegreen:109,paleturquoise:110,palevioletred:111,papayawhip:112,peachpuff:113,peru:114,pink:115,plum:116,powderblue:117,purple:118,red:119,rosybrown:120,royalblue:121,saddlebrown:122,salmon:123,sandybrown:124,seagreen:125,seashell:126,sienna:127,silver:128,skyblue:129,slateblue:130,slategray:131,slategrey:132,snow:133,springgreen:134,steelblue:135,tan:136,teal:137,thistle:138,tomato:139,transparent:140,turquoise:141,violet:142,wheat:143,white:144,whitesmoke:145,yellow:146,yellowgreen:147}
 B.NT=new A.a4(4293982463)
 B.O2=new A.a4(4294634455)
@@ -122568,57 +122568,57 @@ B.Ud=s([54,null,null,8589935158],t.Z)
 B.Ue=s([55,null,null,8589935159],t.Z)
 B.Uf=s([56,null,null,8589935160],t.Z)
 B.Uh=s([57,null,null,8589935161],t.Z)
-B.VM=s([8589934852,8589934852,8589934853,null],t.Z)
+B.VN=s([8589934852,8589934852,8589934853,null],t.Z)
 B.TP=s([4294967555,null,4294967555,null],t.Z)
 B.TQ=s([4294968065,null,null,8589935154],t.Z)
 B.TR=s([4294968066,null,null,8589935156],t.Z)
 B.TS=s([4294968067,null,null,8589935158],t.Z)
 B.TT=s([4294968068,null,null,8589935160],t.Z)
 B.TY=s([4294968321,null,null,8589935157],t.Z)
-B.VN=s([8589934848,8589934848,8589934849,null],t.Z)
+B.VO=s([8589934848,8589934848,8589934849,null],t.Z)
 B.TO=s([4294967423,null,null,8589935150],t.Z)
 B.TU=s([4294968069,null,null,8589935153],t.Z)
 B.TN=s([4294967309,null,null,8589935117],t.Z)
 B.TV=s([4294968070,null,null,8589935159],t.Z)
 B.TZ=s([4294968327,null,null,8589935152],t.Z)
-B.VO=s([8589934854,8589934854,8589934855,null],t.Z)
+B.VP=s([8589934854,8589934854,8589934855,null],t.Z)
 B.TW=s([4294968071,null,null,8589935155],t.Z)
 B.TX=s([4294968072,null,null,8589935161],t.Z)
-B.VP=s([8589934850,8589934850,8589934851,null],t.Z)
-B.Be=new A.ca(["*",B.U_,"+",B.U0,"-",B.U1,".",B.U2,"/",B.U3,"0",B.U4,"1",B.U5,"2",B.U7,"3",B.U9,"4",B.Ub,"5",B.Uc,"6",B.Ud,"7",B.Ue,"8",B.Uf,"9",B.Uh,"Alt",B.VM,"AltGraph",B.TP,"ArrowDown",B.TQ,"ArrowLeft",B.TR,"ArrowRight",B.TS,"ArrowUp",B.TT,"Clear",B.TY,"Control",B.VN,"Delete",B.TO,"End",B.TU,"Enter",B.TN,"Home",B.TV,"Insert",B.TZ,"Meta",B.VO,"PageDown",B.TW,"PageUp",B.TX,"Shift",B.VP],A.a1("ca<h,P<n?>>"))
+B.VQ=s([8589934850,8589934850,8589934851,null],t.Z)
+B.Be=new A.ca(["*",B.U_,"+",B.U0,"-",B.U1,".",B.U2,"/",B.U3,"0",B.U4,"1",B.U5,"2",B.U7,"3",B.U9,"4",B.Ub,"5",B.Uc,"6",B.Ud,"7",B.Ue,"8",B.Uf,"9",B.Uh,"Alt",B.VN,"AltGraph",B.TP,"ArrowDown",B.TQ,"ArrowLeft",B.TR,"ArrowRight",B.TS,"ArrowUp",B.TT,"Clear",B.TY,"Control",B.VO,"Delete",B.TO,"End",B.TU,"Enter",B.TN,"Home",B.TV,"Insert",B.TZ,"Meta",B.VP,"PageDown",B.TW,"PageUp",B.TX,"Shift",B.VQ],A.a1("ca<h,P<n?>>"))
 B.Ug=s([B.we,null,null,B.AV],t.L)
-B.WJ=s([B.AH,null,null,B.AW],t.L)
-B.V2=s([B.AI,null,null,B.AX],t.L)
-B.VS=s([B.AJ,null,null,B.es],t.L)
+B.WK=s([B.AH,null,null,B.AW],t.L)
+B.V1=s([B.AI,null,null,B.AX],t.L)
+B.VT=s([B.AJ,null,null,B.es],t.L)
 B.Tz=s([B.AK,null,null,B.AY],t.L)
-B.Xb=s([B.AL,null,null,B.oP],t.L)
-B.WX=s([B.AM,null,null,B.i1],t.L)
+B.Xc=s([B.AL,null,null,B.oP],t.L)
+B.WY=s([B.AM,null,null,B.i1],t.L)
 B.Uo=s([B.AN,null,null,B.et],t.L)
-B.Xn=s([B.AO,null,null,B.i2],t.L)
-B.WW=s([B.AP,null,null,B.eu],t.L)
+B.Xo=s([B.AO,null,null,B.i2],t.L)
+B.WX=s([B.AP,null,null,B.eu],t.L)
 B.Um=s([B.AQ,null,null,B.oQ],t.L)
 B.TG=s([B.AR,null,null,B.ev],t.L)
 B.UC=s([B.AS,null,null,B.i3],t.L)
-B.WK=s([B.AT,null,null,B.ew],t.L)
-B.WO=s([B.AU,null,null,B.i4],t.L)
+B.WL=s([B.AT,null,null,B.ew],t.L)
+B.WP=s([B.AU,null,null,B.i4],t.L)
 B.Uq=s([B.i_,B.i_,B.kr,null],t.L)
-B.Xc=s([B.kn,null,B.kn,null],t.L)
+B.Xd=s([B.kn,null,B.kn,null],t.L)
 B.Vg=s([B.cR,null,null,B.et],t.L)
 B.Vh=s([B.cv,null,null,B.eu],t.L)
 B.Vi=s([B.cw,null,null,B.ev],t.L)
-B.Xj=s([B.cS,null,null,B.ew],t.L)
-B.WU=s([B.oJ,null,null,B.oQ],t.L)
+B.Xk=s([B.cS,null,null,B.ew],t.L)
+B.WV=s([B.oJ,null,null,B.oQ],t.L)
 B.Ur=s([B.hZ,B.hZ,B.kq,null],t.L)
 B.W8=s([B.bu,null,null,B.es],t.L)
 B.Vj=s([B.ep,null,null,B.i1],t.L)
 B.Ul=s([B.km,null,null,B.oO],t.L)
 B.Vk=s([B.eq,null,null,B.i3],t.L)
-B.WV=s([B.hY,null,null,B.oP],t.L)
+B.WW=s([B.hY,null,null,B.oP],t.L)
 B.Us=s([B.i0,B.i0,B.ks,null],t.L)
 B.Vl=s([B.hW,null,null,B.i2],t.L)
 B.Wk=s([B.hX,null,null,B.i4],t.L)
 B.Ut=s([B.dI,B.dI,B.er,null],t.L)
-B.ZF=new A.ca(["*",B.Ug,"+",B.WJ,"-",B.V2,".",B.VS,"/",B.Tz,"0",B.Xb,"1",B.WX,"2",B.Uo,"3",B.Xn,"4",B.WW,"5",B.Um,"6",B.TG,"7",B.UC,"8",B.WK,"9",B.WO,"Alt",B.Uq,"AltGraph",B.Xc,"ArrowDown",B.Vg,"ArrowLeft",B.Vh,"ArrowRight",B.Vi,"ArrowUp",B.Xj,"Clear",B.WU,"Control",B.Ur,"Delete",B.W8,"End",B.Vj,"Enter",B.Ul,"Home",B.Vk,"Insert",B.WV,"Meta",B.Us,"PageDown",B.Vl,"PageUp",B.Wk,"Shift",B.Ut],A.a1("ca<h,P<l?>>"))
+B.ZF=new A.ca(["*",B.Ug,"+",B.WK,"-",B.V1,".",B.VT,"/",B.Tz,"0",B.Xc,"1",B.WY,"2",B.Uo,"3",B.Xo,"4",B.WX,"5",B.Um,"6",B.TG,"7",B.UC,"8",B.WL,"9",B.WP,"Alt",B.Uq,"AltGraph",B.Xd,"ArrowDown",B.Vg,"ArrowLeft",B.Vh,"ArrowRight",B.Vi,"ArrowUp",B.Xk,"Clear",B.WV,"Control",B.Ur,"Delete",B.W8,"End",B.Vj,"Enter",B.Ul,"Home",B.Vk,"Insert",B.WW,"Meta",B.Us,"PageDown",B.Vl,"PageUp",B.Wk,"Shift",B.Ut],A.a1("ca<h,P<l?>>"))
 B.pc={nl:0,en:1}
 B.KW=new A.Tg()
 B.L_=new A.Tw()
@@ -122633,20 +122633,20 @@ B.ab2=new A.bv("seal",B.fU,B.jx)
 B.aaV=new A.bv("crab",B.R,B.nx)
 B.aaw=new A.bv("dolphin",B.fV,B.jz)
 B.aaC=new A.bv("turtle",B.fW,B.jy)
-B.X0=s([B.aaG,B.ab2,B.aaV,B.aaw,B.aaC],t.Su)
-B.ZG=new A.aL(B.a0T,[B.vS,B.X0],A.a1("aL<h,P<+(h,f6,ed)>>"))
+B.X1=s([B.aaG,B.ab2,B.aaV,B.aaw,B.aaC],t.Su)
+B.ZG=new A.aL(B.a0T,[B.vS,B.X1],A.a1("aL<h,P<+(h,f6,ed)>>"))
 B.a_X={cow:0,sheep:1,pig:2,cat:3,dog:4,duck:5,chick:6,goat:7,fence:8,clock:9,window:10,sofa:11,bed:12,teddy:13,ball:14,bus:15,car:16,bike:17,trafficlight:18,shop:19,fireengine:20,house:21,shell:22,crab:23,boat:24,bucket:25,fish:26,umbrella:27,turtle:28,seal:29,whale:30,dolphin:31,octopus:32}
 B.aga=new A.cR("I spy something that says moo!","Ik zie iets dat boe zegt!","Listen: moo, moo, moo\u2026","Luister: boe, boe, boe\u2026")
 B.ag4=new A.cR("I spy something that says baa!","Ik zie iets dat mee zegt!","Listen: baa, baa, baa\u2026","Luister: mee, mee, mee\u2026")
-B.agh=new A.cR("I spy something that says oink!","Ik zie iets dat knor zegt!","Listen: oink, oink, oink\u2026","Luister: knor, knor, knor\u2026")
-B.agj=new A.cR("I spy something that says meow!","Ik zie iets dat miauw zegt!","Listen: meow, meow, meow\u2026","Luister: miauw, miauw, miauw\u2026")
+B.agg=new A.cR("I spy something that says oink!","Ik zie iets dat knor zegt!","Listen: oink, oink, oink\u2026","Luister: knor, knor, knor\u2026")
+B.agi=new A.cR("I spy something that says meow!","Ik zie iets dat miauw zegt!","Listen: meow, meow, meow\u2026","Luister: miauw, miauw, miauw\u2026")
 B.ag3=new A.cR("I spy something that says woof!","Ik zie iets dat waf zegt!","Listen: woof, woof, woof\u2026","Luister: waf, waf, waf\u2026")
 B.agc=new A.cR("I spy something that says quack!","Ik zie iets dat kwak zegt!","Listen: quack, quack, quack\u2026","Luister: kwak, kwak, kwak\u2026")
 B.agb=new A.cR("I spy something that says peep!","Ik zie iets dat piep zegt!","Listen: peep, peep, peep\u2026","Luister: piep, piep, piep\u2026")
 B.ag5=new A.cR("I spy something with two little horns!","Ik zie iets met twee kleine hoorntjes!","Look for the little horns\u2026","Zoek de kleine hoorntjes\u2026")
 B.agd=new A.cR("I spy something made of wood!","Ik zie iets van hout!","It keeps the animals in\u2026","Het houdt de dieren binnen\u2026")
 B.agr=new A.cR("I spy something that goes tick-tock!","Ik zie iets dat tik-tak zegt!","Listen: tick, tock, tick, tock\u2026","Luister: tik, tak, tik, tak\u2026")
-B.agi=new A.cR("I spy something you look through!","Ik zie iets waar je doorheen kijkt!","You can see outside with it\u2026","Je kunt er naar buiten mee kijken\u2026")
+B.agh=new A.cR("I spy something you look through!","Ik zie iets waar je doorheen kijkt!","You can see outside with it\u2026","Je kunt er naar buiten mee kijken\u2026")
 B.ag8=new A.cR("I spy something to sit on, with cushions!","Ik zie iets om op te zitten, met kussens!","Soft and big, for sitting\u2026","Zacht en groot, om op te zitten\u2026")
 B.ag7=new A.cR("I spy something where you sleep!","Ik zie iets waar je in slaapt!","Shh\u2026 it is for sleeping\u2026","Sst\u2026 het is om in te slapen\u2026")
 B.ags=new A.cR("I spy something soft to cuddle!","Ik zie iets zachts om te knuffelen!","It has two round ears\u2026","Het heeft twee ronde oren\u2026")
@@ -122660,16 +122660,16 @@ B.agk=new A.cR("I spy something that goes nee-naw!","Ik zie iets dat tatuutata z
 B.agp=new A.cR("I spy something where people live!","Ik zie iets waar mensen wonen!","It has a door and a roof\u2026","Het heeft een deur en een dak\u2026")
 B.agt=new A.cR("I spy something you can hold to your ear!","Ik zie iets dat je tegen je oor kunt houden!","Shhh\u2026 the sea is in there\u2026","Sst\u2026 de zee zit erin\u2026")
 B.agv=new A.cR("I spy something that walks sideways!","Ik zie iets dat zijwaarts loopt!","Snip, snap! It has claws\u2026","Knip, knap! Het heeft scharen\u2026")
-B.agf=new A.cR("I spy something that floats on the water!","Ik zie iets dat op het water drijft!","It has a little sail\u2026","Het heeft een klein zeiltje\u2026")
+B.age=new A.cR("I spy something that floats on the water!","Ik zie iets dat op het water drijft!","It has a little sail\u2026","Het heeft een klein zeiltje\u2026")
 B.agx=new A.cR("I spy something for carrying sand!","Ik zie iets om zand in te dragen!","It has a handle\u2026","Het heeft een hengsel\u2026")
 B.ag1=new A.cR("I spy something that swims!","Ik zie iets dat zwemt!","Blub, blub\u2026","Blub, blub\u2026")
-B.age=new A.cR("I spy something that gives shade!","Ik zie iets dat schaduw geeft!","It is round and colourful\u2026","Het is rond en kleurig\u2026")
+B.agj=new A.cR("I spy something that gives shade!","Ik zie iets dat schaduw geeft!","It is round and colorful\u2026","Het is rond en kleurig\u2026")
 B.agw=new A.cR("I spy something slow with a shell on its back!","Ik zie iets langzaams met een schild op zijn rug!","Slowly, slowly\u2026","Langzaam, langzaam\u2026")
-B.agg=new A.cR("I spy something that claps its flippers!","Ik zie iets dat met zijn vinnen klapt!","It loves fish\u2026","Het houdt van vis\u2026")
+B.agf=new A.cR("I spy something that claps its flippers!","Ik zie iets dat met zijn vinnen klapt!","It loves fish\u2026","Het houdt van vis\u2026")
 B.agl=new A.cR("I spy something very, very big in the sea!","Ik zie iets heel, heel groots in de zee!","It sprays water from its head\u2026","Het spuit water uit zijn kop\u2026")
 B.ag2=new A.cR("I spy something that jumps out of the water!","Ik zie iets dat uit het water springt!","Splash, splash\u2026","Plons, plons\u2026")
 B.agu=new A.cR("I spy something with eight arms!","Ik zie iets met acht armen!","Count the arms\u2026","Tel de armen\u2026")
-B.Bg=new A.aL(B.a_X,[B.aga,B.ag4,B.agh,B.agj,B.ag3,B.agc,B.agb,B.ag5,B.agd,B.agr,B.agi,B.ag8,B.ag7,B.ags,B.agq,B.ag9,B.agn,B.agm,B.ago,B.ag6,B.agk,B.agp,B.agt,B.agv,B.agf,B.agx,B.ag1,B.age,B.agw,B.agg,B.agl,B.ag2,B.agu],A.a1("aL<h,cR>"))
+B.Bg=new A.aL(B.a_X,[B.aga,B.ag4,B.agg,B.agi,B.ag3,B.agc,B.agb,B.ag5,B.agd,B.agr,B.agh,B.ag8,B.ag7,B.ags,B.agq,B.ag9,B.agn,B.agm,B.ago,B.ag6,B.agk,B.agp,B.agt,B.agv,B.age,B.agx,B.ag1,B.agj,B.agw,B.agf,B.agl,B.ag2,B.agu],A.a1("aL<h,cR>"))
 B.a_U={multiply:0,screen:1,overlay:2,darken:3,lighten:4,"color-dodge":5,"color-burn":6,"hard-light":7,"soft-light":8,difference:9,exclusion:10,hue:11,saturation:12,color:13,luminosity:14}
 B.K2=new A.fe(24,"multiply")
 B.JI=new A.fe(14,"screen")
@@ -122690,19 +122690,19 @@ B.ZH=new A.aL(B.a_U,[B.K2,B.JI,B.JK,B.JM,B.JO,B.JQ,B.JS,B.JV,B.JX,B.JZ,B.K0,B.K4
 B.a_P={".aac":0,".mp3":1,".ogg":2,".opus":3,".wav":4,".weba":5,".mp4":6,".m4a":7,".aif":8,".aifc":9,".aiff":10,".m3u":11}
 B.ZI=new A.aL(B.a_P,["audio/aac","audio/mpeg","audio/ogg","audio/opus","audio/wav","audio/webm","audio/mp4","audio/mp4","audio/x-aiff","audio/x-aiff","audio/x-aiff","audio/x-mpegurl"],t.li)
 B.a0U={nature:0,picnic:1}
-B.Xl=s(["strawberry","apple","banana","cupcake"],t.s)
-B.ZJ=new A.aL(B.a0U,[B.vL,B.Xl],t.AH)
+B.Xm=s(["strawberry","apple","banana","cupcake"],t.s)
+B.ZJ=new A.aL(B.a0U,[B.vL,B.Xm],t.AH)
 B.a_Z={aa:0,ee:1,ie:2,ij:3,ei:4,oo:5,ui:6,ou:7,au:8,oe:9,uu:10,eu:11,ch:12,ng:13}
 B.qK=new A.hO(7,"l")
 B.ZK=new A.aL(B.a_Z,[B.qH,B.dX,B.dX,B.dX,B.dX,B.h_,B.h_,B.h_,B.h_,B.iJ,B.iJ,B.iJ,B.qK,B.qK],t.uC)
 B.a03={car:0,bus:1,taxi:2,policecar:3,crab:4,fish:5}
-B.a8v=new A.f(0.32,0.89)
-B.a8i=new A.f(0.27,0.92)
+B.a8w=new A.f(0.32,0.89)
+B.a8j=new A.f(0.27,0.92)
 B.a41=new A.f(0.29,0.91)
-B.a8n=new A.f(0.26,0.91)
+B.a8o=new A.f(0.26,0.91)
 B.a73=new A.f(0.18,0.91)
 B.a5e=new A.f(0.24,0.91)
-B.ZL=new A.aL(B.a03,[B.a8v,B.a8i,B.a41,B.a8n,B.a73,B.a5e],A.a1("aL<h,+(o,o)>"))
+B.ZL=new A.aL(B.a03,[B.a8w,B.a8j,B.a41,B.a8o,B.a73,B.a5e],A.a1("aL<h,+(o,o)>"))
 B.a04={KeyA:0,KeyB:1,KeyC:2,KeyD:3,KeyE:4,KeyF:5,KeyG:6,KeyH:7,KeyI:8,KeyJ:9,KeyK:10,KeyL:11,KeyM:12,KeyN:13,KeyO:14,KeyP:15,KeyQ:16,KeyR:17,KeyS:18,KeyT:19,KeyU:20,KeyV:21,KeyW:22,KeyX:23,KeyY:24,KeyZ:25,Digit1:26,Digit2:27,Digit3:28,Digit4:29,Digit5:30,Digit6:31,Digit7:32,Digit8:33,Digit9:34,Digit0:35,Minus:36,Equal:37,BracketLeft:38,BracketRight:39,Backslash:40,Semicolon:41,Quote:42,Backquote:43,Comma:44,Period:45,Slash:46}
 B.Bh=new A.aL(B.a04,["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p","q","r","s","t","u","v","w","x","y","z","1","2","3","4","5","6","7","8","9","0","-","=","[","]","\\",";","'","`",",",".","/"],t.li)
 B.a18={png:0,jpeg:1,jpg:2,webp:3,gif:4,bmp:5}
@@ -123016,12 +123016,12 @@ B.aqQ=new A.t(!1,null,!1,!1,"hooi","hay","het",null,null)
 B.av=new A.aL(B.a0z,[B.aoQ,B.asy,B.apO,B.aqq,B.aqC,B.ar1,B.apa,B.arp,B.aqg,B.atC,B.aq2,B.ap_,B.apk,B.atG,B.atv,B.asV,B.aoV,B.aoZ,B.asU,B.ap4,B.asq,B.atc,B.aq3,B.apo,B.atA,B.atM,B.aqn,B.asP,B.ar9,B.as8,B.asB,B.aqa,B.arY,B.arz,B.atl,B.atN,B.aqe,B.aqT,B.atw,B.asL,B.atm,B.arR,B.I6,B.ask,B.aqD,B.apI,B.arj,B.atb,B.arP,B.I6,B.arG,B.aqp,B.atk,B.ash,B.asO,B.aqj,B.ap6,B.asA,B.as2,B.aq_,B.asd,B.apw,B.aqH,B.asS,B.atP,B.arr,B.at9,B.aqW,B.aru,B.arL,B.asE,B.ar2,B.at4,B.aqI,B.aoP,B.apV,B.aqS,B.arx,B.asJ,B.ass,B.arv,B.as7,B.arH,B.asN,B.arZ,B.atx,B.apx,B.aq8,B.arQ,B.aro,B.arf,B.apc,B.ari,B.aqO,B.ap7,B.ard,B.atg,B.aq9,B.aqm,B.ap1,B.apg,B.aoW,B.atJ,B.aps,B.aqE,B.ats,B.apS,B.aqG,B.aqu,B.apb,B.arA,B.apF,B.att,B.apE,B.asw,B.asZ,B.as9,B.atn,B.at2,B.aty,B.apl,B.asl,B.ap5,B.apJ,B.atq,B.apA,B.ars,B.aqA,B.ata,B.apH,B.apQ,B.arU,B.apt,B.at7,B.apu,B.arh,B.aqX,B.aq5,B.ary,B.asc,B.aqr,B.as_,B.aqb,B.arb,B.aqZ,B.aqs,B.arT,B.aoS,B.arq,B.asQ,B.arW,B.apn,B.ato,B.aqB,B.as3,B.aoY,B.aqV,B.ar5,B.arF,B.arN,B.are,B.arO,B.apD,B.asH,B.atL,B.asf,B.atB,B.atf,B.apZ,B.aph,B.asY,B.atE,B.aso,B.aqU,B.at0,B.asF,B.api,B.asx,B.ap0,B.aqv,B.atH,B.aqL,B.at_,B.aqK,B.aq4,B.aoU,B.arJ,B.ara,B.aq1,B.asi,B.apM,B.art,B.apP,B.at3,B.apR,B.ar0,B.aqR,B.asz,B.asr,B.at1,B.apd,B.as6,B.atD,B.apm,B.ase,B.apY,B.asC,B.asv,B.aoX,B.apr,B.aq7,B.aqw,B.ar8,B.atp,B.apU,B.asX,B.arX,B.aqY,B.apz,B.asu,B.arK,B.apX,B.aqh,B.apy,B.asI,B.asK,B.aqN,B.as1,B.arg,B.as4,B.ark,B.arl,B.ap2,B.asM,B.aqd,B.aqy,B.aqx,B.apj,B.asm,B.aoR,B.asR,B.app,B.asa,B.arB,B.as0,B.aoT,B.aqt,B.arc,B.aqi,B.asj,B.asn,B.asD,B.atz,B.ap3,B.ar7,B.arC,B.atu,B.apN,B.at6,B.at5,B.apf,B.ar4,B.atK,B.arD,B.asW,B.aqF,B.apT,B.asb,B.arV,B.arn,B.aqo,B.ar3,B.apq,B.ast,B.asg,B.ath,B.aq0,B.atF,B.arw,B.arI,B.aqf,B.aqk,B.ar_,B.ape,B.atI,B.aqM,B.arS,B.at8,B.apv,B.asG,B.ap9,B.aqc,B.atr,B.asT,B.ati,B.arm,B.apG,B.aq6,B.ate,B.apB,B.aqQ],A.a1("aL<h,t>"))
 B.a0_={"zh-Hant":0,"zh-TW":1,"zh-MO":2,"zh-HK":3,ja:4,ko:5,zh:6,"zh-Hans":7,"zh-CN":8}
 B.oz=s(["Noto Sans TC"],t.s)
-B.VW=s(["Noto Sans HK","Noto Sans TC"],t.s)
+B.VX=s(["Noto Sans HK","Noto Sans TC"],t.s)
 B.Uj=s(["Noto Sans JP"],t.s)
 B.TI=s(["Noto Sans KR"],t.s)
 B.vR=s(["Noto Sans SC"],t.s)
-B.Xw=s(["Noto Sans SC","Noto Sans TC"],t.s)
-B.kx=new A.aL(B.a0_,[B.oz,B.oz,B.oz,B.VW,B.Uj,B.TI,B.vR,B.vR,B.Xw],t.AH)
+B.Xx=s(["Noto Sans SC","Noto Sans TC"],t.s)
+B.kx=new A.aL(B.a0_,[B.oz,B.oz,B.oz,B.VX,B.Uj,B.TI,B.vR,B.vR,B.Xx],t.AH)
 B.a_V={matrix:0,translate:1,scale:2,rotate:3,skewX:4,skewY:5}
 B.ZO=new A.aL(B.a_V,[A.boZ(),A.bp3(),A.bp0(),A.bp_(),A.bp1(),A.bp2()],A.a1("aL<h,l5(P<o>,l5)>"))
 B.ZP=new A.ca([B.h1,1,B.eO,1,B.dw,3,B.dZ,14,B.h2,30],A.a1("ca<p7,n>"))
@@ -123583,137 +123583,137 @@ B.pp=new A.f(0.8,1)
 B.a76=new A.f(0.5,22)
 B.a77=new A.f(0.5,1.02)
 B.Fv=new A.f(0.44,1)
-B.a7g=new A.f(0,1.02)
-B.a7h=new A.f(0.72,1.04)
-B.a7i=new A.f(0.5,0.92)
-B.a7m=new A.f(0.08,1.04)
-B.a7p=new A.f(0.18,0.9)
-B.a7r=new A.f(0.8,0.997)
-B.a7t=new A.f(0,-1.5)
-B.a7s=new A.f(0,0.5)
-B.a7u=new A.f(0.36,1.14)
-B.a7y=new A.f(0.27,1.035)
-B.a7z=new A.f(0,1.01)
-B.a7A=new A.f(0.3,0.65)
-B.a7C=new A.f(0.56,1)
+B.a7h=new A.f(0,1.02)
+B.a7i=new A.f(0.72,1.04)
+B.a7j=new A.f(0.5,0.92)
+B.a7o=new A.f(0.08,1.04)
+B.a7r=new A.f(0.18,0.9)
+B.a7t=new A.f(0.8,0.997)
+B.a7v=new A.f(0,-1.5)
+B.a7u=new A.f(0,0.5)
+B.a7w=new A.f(0.36,1.14)
+B.a7A=new A.f(0.27,1.035)
+B.a7B=new A.f(0,1.01)
+B.a7C=new A.f(0.3,0.65)
+B.a7E=new A.f(0.56,1)
 B.Fw=new A.f(300,236.4)
-B.a7H=new A.f(0.22,1.02)
-B.a7I=new A.f(0.2,-9)
-B.a7K=new A.f(1,-1.5)
-B.a7J=new A.f(1,0.5)
+B.a7I=new A.f(0.22,1.02)
+B.a7J=new A.f(0.2,-9)
+B.a7L=new A.f(1,-1.5)
+B.a7K=new A.f(1,0.5)
 B.Fx=new A.f(0.5,3)
 B.pq=new A.f(0.5,5)
 B.Fy=new A.f(0.5,2)
-B.a7N=new A.f(0.33,1.6)
-B.a7O=new A.f(0.1,118)
-B.a7P=new A.f(0.8,0)
-B.a7Q=new A.f(1,0.98)
+B.a7O=new A.f(0.33,1.6)
+B.a7P=new A.f(0.1,118)
+B.a7Q=new A.f(0.8,0)
+B.a7R=new A.f(1,0.98)
 B.Fz=new A.f(0.5,1.5)
-B.a7S=new A.f(0.26,1.02)
-B.a7U=new A.f(0.3,1)
-B.a7W=new A.f(0.55,0.9)
-B.a7Y=new A.f(0,0.98)
-B.a7Z=new A.f(0.4,1.06)
-B.a81=new A.f(0.4,0.985)
-B.a84=new A.f(B.kS,3600)
-B.a85=new A.f(B.kT,2800)
-B.a86=new A.f(B.fJ,11e3)
+B.a7T=new A.f(0.26,1.02)
+B.a7V=new A.f(0.3,1)
+B.a7X=new A.f(0.55,0.9)
+B.a7Z=new A.f(0,0.98)
+B.a8_=new A.f(0.4,1.06)
+B.a82=new A.f(0.4,0.985)
+B.a85=new A.f(B.kS,3600)
+B.a86=new A.f(B.kT,2800)
+B.a87=new A.f(B.fJ,11e3)
 B.FA=new A.f(B.kU,3400)
-B.a88=new A.f(0.58,1)
-B.a8a=new A.f(0.68,0.98)
-B.a8d=new A.f(0.34,0)
-B.a8j=new A.f(0.5,-3)
-B.a8k=new A.f(0.5,-8)
-B.a8l=new A.f(0.12,1.2)
-B.a8m=new A.f(B.O,0)
-B.a8o=new A.f(0.5,2.5)
-B.a8p=new A.f(0.08,0.955)
-B.a8r=new A.f(0.37,-1.3)
-B.a8s=new A.f(0.55,0.84)
-B.a8t=new A.f(0.6,1)
-B.a8u=new A.f(0.5,0.975)
-B.a8w=new A.f(0.22,0.985)
+B.a89=new A.f(0.58,1)
+B.a8b=new A.f(0.68,0.98)
+B.a8e=new A.f(0.34,0)
+B.a8k=new A.f(0.5,-3)
+B.a8l=new A.f(0.5,-8)
+B.a8m=new A.f(0.12,1.2)
+B.a8n=new A.f(B.O,0)
+B.a8p=new A.f(0.5,2.5)
+B.a8q=new A.f(0.08,0.955)
+B.a8s=new A.f(0.37,-1.3)
+B.a8t=new A.f(0.55,0.84)
+B.a8u=new A.f(0.6,1)
+B.a8v=new A.f(0.5,0.975)
+B.a8x=new A.f(0.22,0.985)
 B.bZ=new A.hO(0,"rest")
-B.a8y=new A.f(B.bZ,160)
-B.a8z=new A.f(B.bZ,200)
-B.a8A=new A.f(B.bZ,340)
-B.a8B=new A.f(B.bZ,80)
-B.a8C=new A.f(B.qK,70)
+B.a8A=new A.f(B.bZ,160)
+B.a8B=new A.f(B.bZ,200)
+B.a8C=new A.f(B.bZ,340)
+B.a8D=new A.f(B.bZ,80)
+B.a8E=new A.f(B.qK,70)
 B.FB=new A.f(0.48,1)
-B.a8D=new A.f(0.2,1)
-B.a8G=new A.f(0.12,4)
-B.a8H=new A.f(0.72,0)
-B.a8L=new A.f(0.19,1)
-B.a8M=new A.f(0.5,0.985)
-B.a8O=new A.f(0.22,-28)
-B.a8Q=new A.f(0.12,0.75)
-B.a8T=new A.f(0.45,-12)
-B.a8U=new A.f(0.31,0.91)
-B.a8W=new A.f(0.37,0.5)
+B.a8F=new A.f(0.2,1)
+B.a8I=new A.f(0.12,4)
+B.a8J=new A.f(0.72,0)
+B.a8N=new A.f(0.19,1)
+B.a8O=new A.f(0.5,0.985)
+B.a8Q=new A.f(0.22,-28)
+B.a8S=new A.f(0.12,0.75)
+B.a8V=new A.f(0.45,-12)
+B.a8W=new A.f(0.31,0.91)
+B.a8Y=new A.f(0.37,0.5)
 B.lJ=new A.JJ(0,"left")
 B.lK=new A.JJ(1,"right")
-B.a8X=new A.f(B.lJ,B.lK)
-B.a8Y=new A.f(0.09,0.92)
+B.a8Z=new A.f(B.lJ,B.lK)
+B.a9_=new A.f(0.09,0.92)
 B.awg=new A.BQ(1,1)
-B.a90=new A.f(0.62,0)
-B.a91=new A.f(0.3,-4)
+B.a92=new A.f(0.62,0)
+B.a93=new A.f(0.3,-4)
 B.FC=new A.rV(null,null)
-B.a92=new A.f(B.iq,B.ir)
-B.a93=new A.f(0.6,1.15)
-B.a97=new A.f(0.5,1.03)
-B.a98=new A.f(B.ir,B.iq)
-B.a99=new A.f(0.85,1)
-B.a9a=new A.f(!1,!1)
-B.a9b=new A.f(!1,null)
-B.a9c=new A.f(!1,!0)
-B.a9f=new A.f(0.5,1.035)
-B.a9g=new A.f(0.6,0)
-B.a9h=new A.f(B.il,B.io)
+B.a94=new A.f(B.iq,B.ir)
+B.a95=new A.f(0.6,1.15)
+B.a98=new A.f(0.5,1.03)
+B.a99=new A.f(B.ir,B.iq)
+B.a9a=new A.f(0.85,1)
+B.a9b=new A.f(!1,!1)
+B.a9c=new A.f(!1,null)
+B.a9d=new A.f(!1,!0)
+B.a9g=new A.f(0.5,1.035)
+B.a9h=new A.f(0.6,0)
+B.a9i=new A.f(B.il,B.io)
 B.FD=new A.f("Find the","pairs")
-B.a9j=new A.f(0.64,0)
-B.a9k=new A.f(0.15,1)
-B.a9m=new A.f(0.74,1.012)
-B.a9o=new A.f(0.12,0.9)
+B.a9k=new A.f(0.64,0)
+B.a9l=new A.f(0.15,1)
+B.a9n=new A.f(0.74,1.012)
+B.a9p=new A.f(0.12,0.9)
 B.FE=new A.f(0.4,1)
-B.a9p=new A.f(0.38,1)
-B.a9q=new A.f(0.76,1)
+B.a9q=new A.f(0.38,1)
+B.a9r=new A.f(0.76,1)
 B.FF=new A.f(0.36,0)
-B.a9u=new A.f(184,396.4)
-B.a9x=new A.N3(-160,480)
-B.a9y=new A.f(0.18,0.75)
-B.a9z=new A.f(0.11,1.06)
-B.a9B=new A.f(0.25,-3)
-B.a9D=new A.f(0.38,0.97)
-B.a9G=new A.f(0.26,0.92)
-B.a9J=new A.f(null,0)
+B.a9v=new A.f(184,396.4)
+B.a9y=new A.N3(-160,480)
+B.a9z=new A.f(0.18,0.75)
+B.a9A=new A.f(0.11,1.06)
+B.a9C=new A.f(0.25,-3)
+B.a9E=new A.f(0.38,0.97)
+B.a9H=new A.f(0.26,0.92)
+B.a9K=new A.f(null,0)
 B.FG=new A.f(0.5,-5)
-B.a9L=new A.f(B.io,B.il)
-B.a9M=new A.f(0.5,1.012)
-B.a9O=new A.f(0.08,0.93)
-B.a9P=new A.f(0.12,1)
-B.a9Q=new A.f(0.12,0.8)
-B.a9R=new A.f(0.41,4)
-B.a9S=new A.f(0.08,4)
-B.a9T=new A.f(0.62,1.035)
-B.a9U=new A.f(0.5,-1)
-B.a9W=new A.f(0.5,-6)
+B.a9M=new A.f(B.io,B.il)
+B.a9N=new A.f(0.5,1.012)
+B.a9P=new A.f(0.08,0.93)
+B.a9Q=new A.f(0.12,1)
+B.a9R=new A.f(0.12,0.8)
+B.a9S=new A.f(0.41,4)
+B.a9T=new A.f(0.08,4)
+B.a9U=new A.f(0.62,1.035)
+B.a9V=new A.f(0.5,-1)
+B.a9X=new A.f(0.5,-6)
 B.FH=new A.f(0.55,1)
-B.a9Z=new A.f(0.86,1)
-B.aa_=new A.f(0.66,0.95)
-B.aa0=new A.f(0.26,0.98)
-B.aa2=new A.f(0.31,0.85)
-B.aa4=new A.f(!0,!1)
-B.aa5=new A.f(!0,!0)
-B.aa7=new A.f(B.lK,B.lJ)
-B.aa8=new A.f(0.12,1.04)
-B.aa9=new A.f(0.5,1.01)
-B.aaa=new A.f(0.45,1)
-B.aac=new A.f(0.38,1.03)
-B.aad=new A.f(0.4,1.02)
-B.aaf=new A.f(0.12,1.05)
+B.aa_=new A.f(0.86,1)
+B.aa0=new A.f(0.66,0.95)
+B.aa1=new A.f(0.26,0.98)
+B.aa3=new A.f(0.31,0.85)
+B.aa5=new A.f(!0,!1)
+B.aa6=new A.f(!0,!0)
+B.aa8=new A.f(B.lK,B.lJ)
+B.aa9=new A.f(0.12,1.04)
+B.aaa=new A.f(0.5,1.01)
+B.aab=new A.f(0.45,1)
+B.aad=new A.f(0.38,1.03)
+B.aae=new A.f(0.4,1.02)
+B.aag=new A.f(0.12,1.05)
 B.qP=new A.e7('"',1,"DOUBLE_QUOTE")
-B.aag=new A.f("",B.qP)
-B.aai=new A.f(184,196.4)
+B.aah=new A.f("",B.qP)
+B.aaj=new A.f(184,196.4)
 B.aak=new A.f(0.5,1.018)
 B.FI=new A.f(68,236.4)
 B.aal=new A.f(184,168.4)
