@@ -34,6 +34,7 @@
 "avos/aguas-passadas-nao-movem-moinhos": {"ms": 2691, "mouth": "00002dccddc98acdcaca4009ddb999988deeeeddb879dddb899a9830006bdddddddeedddddccdddddeeeeedb99adeeeddddddddddddccccbbaaa9875677754300000"},
 "avos/aguas-passadas": {"ms": 1411, "mouth": "0000cecddeec98cdeeedec9203cffcbbbcbabeedcdcca989a99887688889877400000"},
 "avos/as-uvas": {"ms": 1071, "mouth": "0000beffdcccccccceeeeeccb99accca9987789a998875300000"},
+"avos/bela-visita-obrigado-pela-companhia": {"ms": 2821, "mouth": "000089a98efeddddddefecbabdeeedbabbeeed7006bdba99740000000000000000000bdecbcfefedb9befededb876305deedcceeb456eedd958dedcddccbbaa9887776300000"},
 "avos/boa-noite": {"ms": 940, "mouth": "00006aa988ccddeeeedeeeddddddc9300246653200000"},
 "avos/boa-tarde": {"ms": 914, "mouth": "00008aa98ceffffe710adeedcccb98b5146664100000"},
 "avos/bom-dia": {"ms": 784, "mouth": "599aaceffeeeed9acccccbbbaa987775100000"},
@@ -88,6 +89,7 @@
 "avos/mais-vale-um-passaro-na-mao": {"ms": 1776, "mouth": "00008bcdeddddedccda88beddccca9cddddda3004dddccbb9aa98cdcabbdeeeddddcddddcdccbba98500000"},
 "avos/mexa-se-so-ate-onde-for-confortavel-pare-se-tiver-dor-tonturas-ou-falta-de-ar-se-tem-duvidas-pergunte-primeiro-ao-seu-medico": {"ms": 8699, "mouth": "0000adefffffffedeeddcdecabbbcccccccccadeeddddccba61002dec6006dffeeedddddeeeedaa98878beebb407ceeeb7789998406ddbcbaa8667999877650000000000000000008ffeeddddc78ab9bbb90028cdb879eeeecbc987ceeeefeedb5850000000007beeeeed9208acdeffeceddcaaccbb80000aedca898777addccb8207ddcb89aabdecba9987733000000000000000000079bbbc9006fffeefebaeeeedc99cddc8addcaabba960000000009fdfda9adeeeec792006ddeeeeeeeeeeddedcdddcbaaaba9cddcddddcbba977898600030121100000"},
 "avos/muito-bem-descanse-um-momento": {"ms": 2142, "mouth": "00009deeffffffeb5bbbbaacedcbbaa998610000000000000001acddfa399eeeddccddbbdddddeedddddcccaa88875038842100000"},
+"avos/muito-bem-gostei-desta-visita": {"ms": 2403, "mouth": "0aceeffffc8b888affedddeddca7421000000000000000007aa99bddbccbc9006ffeeeeebaeeedbb625eedb98bdddca99bcbba50139b98876200000"},
 "avos/nao-se-fazem-omeletas-sem-ovos": {"ms": 2429, "mouth": "00008bccddedddddababa864dedddc99aaceddeeedcddddedeeeeed90004aedc89aaa710007979aa999feedddeedddddddca87666545667654200000"},
 "avos/nao-se-fazem-omeletas": {"ms": 1672, "mouth": "0000adeeeeeeddccaaabba656dddddc999bdeeeededdddeddddcccba950045988775478887765200000"},
 "avos/o-autocarro": {"ms": 1123, "mouth": "0000bdccccffedddd985aeeec6116aeeeedccb98888888765400000"},
@@ -163,5 +165,6 @@
 "avos/vamos-ao-campo": {"ms": 1045, "mouth": "00008988adfedeeedcaceddc93069dfdccccdb1667bba820000"},
 "avos/vamos-ao-piquenique": {"ms": 1149, "mouth": "00007aa9acffddeecbbbedb700beda4364dffddddb6006312100000"},
 "avos/veja-bem-onde-esta-cada-carta": {"ms": 2351, "mouth": "00008aa999bfffeddddddeffdb987bfeddddddddcb800008ddeeddb6ccdca05ccbbb6000008acfffdaaceea20087dccaa98870024877664300000"},
-"avos/vila": {"ms": 705, "mouth": "09abbbbbcdeeffedcccccba99887300000"}
+"avos/vila": {"ms": 705, "mouth": "09abbbbbcdeeffedcccccba99887300000"},
+"avos/visita-feita-para-onde-vamos-agora": {"ms": 2560, "mouth": "00006787beeedbaaceec80affa788877dfedcba83049a77652000000000000000000000bfdcddddeeeeeecbbaaefedeeedbbcdffcaaefedbba78a9887600000"}
 }
