@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-585 0 1560 844" width="1560" height="844">
+<defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BEE2F7" />
+      <stop offset="1" stop-color="#EAF6FC" />
+    </linearGradient>
+    <radialGradient id="glow" cx="195" cy="420" r="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFBEA" stop-opacity=".95" />
+      <stop offset="1" stop-color="#FFFBEA" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="470" x2="0" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9E8A6" />
+      <stop offset="1" stop-color="#A8D88C" />
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="700" x2="0" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9D98E" />
+      <stop offset="1" stop-color="#93CC7C" />
+    </linearGradient>
+  </defs>
+
+  
+<defs><clipPath id="tileClip"><rect x="0" y="0" width="390" height="844"/></clipPath></defs>
+<g transform="translate(-780,0)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<rect width="390" height="844" fill="url(#sky)" />
+  
+<path d="M-10 420C20 380 46 352 74 352C100 352 116 380 138 392C160 360 186 340 210 344C236 348 252 380 276 384C300 356 322 338 348 340C372 342 392 372 400 392V470H-10Z" fill="#D2D3F1" />
+  
+<path d="M-10 432C26 408 56 396 86 404C112 410 126 424 150 426C176 410 208 404 236 412C262 420 280 432 304 430C330 416 360 410 400 420V470H-10Z" fill="#BFE0EA" />
+
+  
+  
+<g fill="#A6D58F">
+    <circle cx="18" cy="452" r="26" /><circle cx="48" cy="446" r="20" /><circle cx="72" cy="456" r="16" />
+    <circle cx="372" cy="450" r="26" /><circle cx="342" cy="446" r="19" /><circle cx="318" cy="456" r="15" />
+  </g>
+  
+<g fill="#93CB7C">
+    <circle cx="30" cy="464" r="18" /><circle cx="360" cy="464" r="18" />
+  </g>
+
+  
+  
+<path d="M-10 470C60 446 130 440 200 446C270 452 330 446 400 458V844H-10Z" fill="#D7EFB9" />
+  
+<path d="M-10 520C70 486 140 478 196 480C256 482 330 492 400 512V844H-10Z" fill="url(#hill)" />
+  
+  
+<ellipse cx="195" cy="508" rx="130" ry="26" fill="#E3F4C6" opacity=".8" />
+  
+<path d="M-10 720C80 694 160 690 230 698C300 706 350 716 400 712V844H-10Z" fill="url(#front)" />
+
+</g></g></g>
+<g transform="translate(0,0) scale(-1,1)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<rect width="390" height="844" fill="url(#sky)" />
+  
+<path d="M-10 420C20 380 46 352 74 352C100 352 116 380 138 392C160 360 186 340 210 344C236 348 252 380 276 384C300 356 322 338 348 340C372 342 392 372 400 392V470H-10Z" fill="#D2D3F1" />
+  
+<path d="M-10 432C26 408 56 396 86 404C112 410 126 424 150 426C176 410 208 404 236 412C262 420 280 432 304 430C330 416 360 410 400 420V470H-10Z" fill="#BFE0EA" />
+
+  
+  
+<g fill="#A6D58F">
+    <circle cx="18" cy="452" r="26" /><circle cx="48" cy="446" r="20" /><circle cx="72" cy="456" r="16" />
+    <circle cx="372" cy="450" r="26" /><circle cx="342" cy="446" r="19" /><circle cx="318" cy="456" r="15" />
+  </g>
+  
+<g fill="#93CB7C">
+    <circle cx="30" cy="464" r="18" /><circle cx="360" cy="464" r="18" />
+  </g>
+
+  
+  
+<path d="M-10 470C60 446 130 440 200 446C270 452 330 446 400 458V844H-10Z" fill="#D7EFB9" />
+  
+<path d="M-10 520C70 486 140 478 196 480C256 482 330 492 400 512V844H-10Z" fill="url(#hill)" />
+  
+  
+<ellipse cx="195" cy="508" rx="130" ry="26" fill="#E3F4C6" opacity=".8" />
+  
+<path d="M-10 720C80 694 160 690 230 698C300 706 350 716 400 712V844H-10Z" fill="url(#front)" />
+
+</g></g></g>
+<g transform="translate(780,0) scale(-1,1)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<rect width="390" height="844" fill="url(#sky)" />
+  
+<path d="M-10 420C20 380 46 352 74 352C100 352 116 380 138 392C160 360 186 340 210 344C236 348 252 380 276 384C300 356 322 338 348 340C372 342 392 372 400 392V470H-10Z" fill="#D2D3F1" />
+  
+<path d="M-10 432C26 408 56 396 86 404C112 410 126 424 150 426C176 410 208 404 236 412C262 420 280 432 304 430C330 416 360 410 400 420V470H-10Z" fill="#BFE0EA" />
+
+  
+  
+<g fill="#A6D58F">
+    <circle cx="18" cy="452" r="26" /><circle cx="48" cy="446" r="20" /><circle cx="72" cy="456" r="16" />
+    <circle cx="372" cy="450" r="26" /><circle cx="342" cy="446" r="19" /><circle cx="318" cy="456" r="15" />
+  </g>
+  
+<g fill="#93CB7C">
+    <circle cx="30" cy="464" r="18" /><circle cx="360" cy="464" r="18" />
+  </g>
+
+  
+  
+<path d="M-10 470C60 446 130 440 200 446C270 452 330 446 400 458V844H-10Z" fill="#D7EFB9" />
+  
+<path d="M-10 520C70 486 140 478 196 480C256 482 330 492 400 512V844H-10Z" fill="url(#hill)" />
+  
+  
+<ellipse cx="195" cy="508" rx="130" ry="26" fill="#E3F4C6" opacity=".8" />
+  
+<path d="M-10 720C80 694 160 690 230 698C300 706 350 716 400 712V844H-10Z" fill="url(#front)" />
+
+</g></g></g>
+<g transform="translate(780,0)"><g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<rect width="390" height="844" fill="url(#sky)" />
+  
+<path d="M-10 420C20 380 46 352 74 352C100 352 116 380 138 392C160 360 186 340 210 344C236 348 252 380 276 384C300 356 322 338 348 340C372 342 392 372 400 392V470H-10Z" fill="#D2D3F1" />
+  
+<path d="M-10 432C26 408 56 396 86 404C112 410 126 424 150 426C176 410 208 404 236 412C262 420 280 432 304 430C330 416 360 410 400 420V470H-10Z" fill="#BFE0EA" />
+
+  
+  
+<g fill="#A6D58F">
+    <circle cx="18" cy="452" r="26" /><circle cx="48" cy="446" r="20" /><circle cx="72" cy="456" r="16" />
+    <circle cx="372" cy="450" r="26" /><circle cx="342" cy="446" r="19" /><circle cx="318" cy="456" r="15" />
+  </g>
+  
+<g fill="#93CB7C">
+    <circle cx="30" cy="464" r="18" /><circle cx="360" cy="464" r="18" />
+  </g>
+
+  
+  
+<path d="M-10 470C60 446 130 440 200 446C270 452 330 446 400 458V844H-10Z" fill="#D7EFB9" />
+  
+<path d="M-10 520C70 486 140 478 196 480C256 482 330 492 400 512V844H-10Z" fill="url(#hill)" />
+  
+  
+<ellipse cx="195" cy="508" rx="130" ry="26" fill="#E3F4C6" opacity=".8" />
+  
+<path d="M-10 720C80 694 160 690 230 698C300 706 350 716 400 712V844H-10Z" fill="url(#front)" />
+
+</g></g></g>
+<g transform="translate(195.0,0) scale(1.00513,1) translate(-195.0,0)"><g clip-path="url(#tileClip)" opacity=".999">
+<rect width="390" height="844" fill="url(#sky)" />
+  
+<rect width="390" height="844" fill="url(#glow)" />
+
+
+
+  
+  
+<path d="M-10 420C20 380 46 352 74 352C100 352 116 380 138 392C160 360 186 340 210 344C236 348 252 380 276 384C300 356 322 338 348 340C372 342 392 372 400 392V470H-10Z" fill="#D2D3F1" />
+  
+<path d="M-10 432C26 408 56 396 86 404C112 410 126 424 150 426C176 410 208 404 236 412C262 420 280 432 304 430C330 416 360 410 400 420V470H-10Z" fill="#BFE0EA" />
+
+  
+  
+<g fill="#A6D58F">
+    <circle cx="18" cy="452" r="26" /><circle cx="48" cy="446" r="20" /><circle cx="72" cy="456" r="16" />
+    <circle cx="372" cy="450" r="26" /><circle cx="342" cy="446" r="19" /><circle cx="318" cy="456" r="15" />
+  </g>
+  
+<g fill="#93CB7C">
+    <circle cx="30" cy="464" r="18" /><circle cx="360" cy="464" r="18" />
+  </g>
+
+  
+  
+<path d="M-10 470C60 446 130 440 200 446C270 452 330 446 400 458V844H-10Z" fill="#D7EFB9" />
+  
+<path d="M-10 520C70 486 140 478 196 480C256 482 330 492 400 512V844H-10Z" fill="url(#hill)" />
+  
+  
+<ellipse cx="195" cy="508" rx="130" ry="26" fill="#E3F4C6" opacity=".8" />
+  
+<path d="M-10 720C80 694 160 690 230 698C300 706 350 716 400 712V844H-10Z" fill="url(#front)" />
+
+</g></g>
+</svg>

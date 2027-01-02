@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dog",
+    "icon": "dog-face",
+    "group": "pets",
+    "level": 1,
+    "words": { "nl": { "word": "hond", "article": "de" }, "en": { "word": "dog" }, "pt": { "word": "cão", "article": "o" } }
+  },
+  {
+    "id": "cat",
+    "icon": "cat-face",
+    "group": "pets",
+    "level": 1,
+    "words": { "nl": { "word": "kat", "article": "de" }, "en": { "word": "cat" }, "pt": { "word": "gato", "article": "o" } }
+  },
+  {
+    "id": "cow",
+    "icon": "cow-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "koe", "article": "de" }, "en": { "word": "cow" }, "pt": { "word": "vaca", "article": "a" } }
+  },
+  {
+    "id": "horse",
+    "icon": "horse-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "paard", "article": "het" }, "en": { "word": "horse" }, "pt": { "word": "cavalo", "article": "o" } }
+  },
+  {
+    "id": "hedgehog",
+    "icon": "hedgehog",
+    "group": "wild",
+    "level": 2,
+    "words": { "nl": { "word": "egel", "article": "de" }, "en": { "word": "hedgehog" }, "pt": { "word": "ouriço", "article": "o" } }
+  },
+  {
+    "id": "pig",
+    "icon": "pig-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "varken", "article": "het" }, "en": { "word": "pig" }, "pt": { "word": "porco", "article": "o" } }
+  },
+  {
+    "id": "sheep",
+    "icon": "sheep-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "schaap", "article": "het" }, "en": { "word": "sheep" }, "pt": { "word": "ovelha", "article": "a" } }
+  },
+  {
+    "id": "goat",
+    "icon": "goat-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "geit", "article": "de" }, "en": { "word": "goat" }, "pt": { "word": "cabra", "article": "a" } }
+  },
+  {
+    "id": "chick",
+    "icon": "chick-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "kuiken", "article": "het" }, "en": { "word": "chick" }, "pt": { "word": "pintainho", "article": "o" } }
+  },
+  {
+    "id": "duck",
+    "icon": "duck-face",
+    "group": "farm",
+    "level": 1,
+    "words": { "nl": { "word": "eend", "article": "de" }, "en": { "word": "duck" }, "pt": { "word": "pato", "article": "o" } }
+  }
+]

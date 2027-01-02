@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844">
+    <defs>
+      <linearGradient id="sea6b" x1="0" y1="230" x2="0" y2="844" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#E8F5FD"/>
+        <stop offset="1" stop-color="#9AD3FB"/>
+      </linearGradient>
+    </defs>
+    <circle cx="196" cy="160" r="30" fill="#FEF8E5"/>
+    <circle cx="196" cy="160" r="19" fill="#FBEFBE"/>
+    <path d="M0 232V196C20 150 50 150 66 182C80 132 120 128 136 178C150 160 170 164 180 196V232Z" fill="#D3ECFC"/>
+    <path d="M240 232V206C252 170 284 162 296 192C310 144 350 138 364 186C372 174 390 176 390 182V232Z" fill="#D3ECFC"/>
+    <path d="M0 232V214C14 196 40 196 54 216L62 232Z" fill="#BEE3FB"/>
+    <path d="M296 232C306 210 334 202 348 222C358 212 380 210 390 220V232Z" fill="#BEE3FB"/>
+    <rect x="0" y="230" width="390" height="614" fill="url(#sea6b)"/>
+    <g opacity="0.7" fill="#FFFFFF">
+      <ellipse cx="90" cy="232" rx="130" ry="11"/>
+      <ellipse cx="310" cy="234" rx="120" ry="9"/>
+    </g>
+    <path d="M318 300C346 380 352 470 344 540" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="0 14" fill="none" opacity="0.9"/>
+  </svg>
